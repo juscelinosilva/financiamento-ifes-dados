@@ -1,0 +1,68 @@
+# Bases de dados e notas técnicas dos modelos de financiamento das IFES
+
+Repositório: <https://github.com/juscelinosilva/financiamento-ifes-dados>
+
+Base de referência para uso geral das Instituições Federais de Ensino Superior (IFES) e da Secretaria de Educação Superior (SESu/MEC): bases de dados da graduação elaboradas a partir de fontes públicas e as notas técnicas da Diretoria de Modelos de Financiamento da Rede de IFES (DMF/SESu/MEC) que as descrevem e as aplicam aos modelos de financiamento (matrizes OCC e PNAES). A tese *Modelo Estoque-Fluxo (MEF) e Θ-Equilíbrio aplicado ao Financiamento das IFES: uma proposta para o PNAES*, de Juscelino Silva (UFCA), é uma das aplicações.
+
+As IFES podem reproduzir os cálculos, conferir os valores da sua instituição e reutilizar as bases em análises próprias. Todos os dados são **públicos e agregados** (por curso, turno, IFES, município ou UF); não há dados individuais de estudantes.
+
+Para começar, leia a nota `nt_bases_dados`, que descreve as fontes, as regras de construção e as verificações de cada base. As bases se relacionam pelos identificadores `id_ies`, `id_curso`, `id_cine_grau`, `id_municipio` e `id_uf`.
+
+## Estrutura
+
+```
+bases_elaboradas/      arquivos .csv elaborados (UTF-8, vírgula como separador, ponto decimal)
+dicionario_colunas.csv nome, tipo, nulos e valores distintos de cada coluna de cada base
+notas/                 notas técnicas em PDF
+```
+
+## Bases elaboradas
+
+Convenções: nomes de colunas em `snake_case`; identificadores com prefixo `id_`; indicadores 0/1 com o nome direto do atributo; turno com as letras N, I, M e V (noturno, integral, matutino e vespertino); chave do rótulo CINE com o grau (`id_cine_grau`).
+
+| Arquivo | Conteúdo |
+|---|---|
+| `fato_curso_ano.csv` | Censo da Educação Superior (cursos de graduação das IFES), por curso e ano, 2010 a 2025, com o rótulo-grau CINE |
+| `fato_curso_ano_turno.csv` | Vagas, ingressantes, matrículas e concluintes por curso, ano e turno |
+| `curso_ano_inicio.csv` | Ano de início de cada curso e indicador de curso novo |
+| `cine_duracao.csv` | Duração padrão por rótulo-grau CINE, com a carga horária normativa |
+| `cine_ch_ativos.csv`, `cine_ch_inativos.csv`, `cine_ch_sem_curso.csv` | Carga horária mínima normativa por rótulo CINE, segundo a situação do rótulo |
+| `parametros_vigente.csv` | Duração e retenção padrão da estimativa vigente do aluno equivalente, por rótulo CINE |
+| `cadunico_curso.csv` | Matrículas por faixa de renda *per capita* no Cadastro Único, por curso das IFES |
+| `bonus.csv` | Bônus de turno, de interiorização e de fora de sede, por IFES, município e turno |
+| `base_municipios.csv` | Municípios: Amazônia Legal, classificação REGIC e IDHM 2010 |
+| `ifes.csv` | Cadastro das IFES: sigla, município e UF da sede, região |
+| `uf.csv` | UFs com a cesta de alimentos e o aluguel de referência |
+| `fato_pof_uf.csv` | Pesquisa de Orçamentos Familiares por UF e classe de renda |
+
+A origem de cada base, as regras de construção e as verificações estão na nota `nt_bases_dados`. Os microdados do Censo e as demais fontes originais não fazem parte do repositório; as fontes são citadas nas notas.
+
+## Notas técnicas
+
+| Arquivo (`notas/`) | Tema |
+|---|---|
+| `nt_bases_dados.pdf` | Bases de dados da graduação das IFES |
+| `nt_mef_vigente.pdf` | Estimativa vigente do aluno equivalente e comparação com o MEF |
+| `nt_mef_indicadores.pdf` | Modelo de Estoque-Fluxo de Matrículas (MEF) |
+| `nt_ajuste_alimentacao_moradia.pdf` | Fator de Ajuste Alimentação–Moradia |
+| `nt_bonus_amazonia.pdf` | Bônus Amazônia |
+| `nt_bonus_turno.pdf` | Bônus de turno |
+| `nt_bonus_interiorizacao.pdf` | Bônus de interiorização |
+
+## Elaboração
+
+Diretoria de Modelos de Financiamento da Rede de IFES (DMF/SESu/MEC), com a Coordenação-Geral de Planejamento e Orçamento das Instituições Federais de Educação Superior (CGPO), coordenada por Aline Pereira Leal, e a Coordenação-Geral de Estudos e Estratégias de Financiamento (CGEEF), coordenada por Wescley de Freitas Barbosa.
+
+## Valores do PLOA 2027
+
+Os valores do PNAES enviados ao PLOA 2027 não fazem parte deste repositório.
+
+## Licença e citação
+
+Bases e notas estão sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.pt-br): o uso, a cópia e a adaptação são livres, com citação da autoria e indicação de eventuais alterações.
+
+Como citar:
+
+> SILVA, Juscelino; DMF/SESu/MEC. *Bases de dados e notas técnicas dos modelos de financiamento das IFES*. 2026. Repositório GitHub. Disponível em: https://github.com/juscelinosilva/financiamento-ifes-dados.
+
+As fontes originais das bases (Censo da Educação Superior, Cadastro Único, IBGE, entre outras) têm as suas próprias condições de uso e estão citadas na nota `nt_bases_dados`.

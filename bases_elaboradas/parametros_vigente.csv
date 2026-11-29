@@ -1,0 +1,271 @@
+id_cine,rotulo_cine_brasil,duracao_padrao_vigente,retencao_padrao_vigente
+0011A01,ABI Educação,4.0,0.1
+0011A02,ABI Artes e humanidades,4.0,0.115
+0011A03,"ABI Ciências sociais, comunicação e informação",4.0,0.12
+0011A05,"ABI Ciências naturais, matemática e estatística",4.0,0.133
+0011A07,"ABI Engenharia, produção e construção",5.0,0.082
+0011A09,ABI Saúde e bem-estar,5.0,0.066
+0111P02,Psicopedagogia,4.0,0.1
+0112E01,Educação infantil formação de professor,4.0,0.1
+0113E01,Educação do campo formação de professor,4.0,0.1
+0113E02,Educação especial formação de professor,4.0,0.1
+0113E03,Educação indígena formação de professor,4.0,0.1
+0113F01,Formação pedagógica de professor para a educação básica,4.0,0.1
+0113P01,Pedagogia,4.0,0.1
+0114A01,Artes formação de professor,4.0,0.1
+0114A02,Artes visuais formação de professor,4.0,0.1
+0114B01,Biologia formação de professor,4.0,0.1
+0114C01,Ciências agrárias formação de professor,4.0,0.1
+0114C02,Ciências naturais formação de professor,4.0,0.1
+0114C03,Ciências sociais formação de professor,4.0,0.1
+0114C04,Cinema e audiovisual formação de professor,4.0,0.1
+0114C05,Computação formação de professor,4.0,0.1
+0114D01,Dança formação de professor,4.0,0.1
+0114E02,Educação do campo em áreas de conhecimento da educação básica formação de professor,4.0,0.1
+0114E03,Educação física formação de professor,4.0,0.1
+0114E04,Educação indígena em áreas de conhecimento da educação básica formação de professor,4.0,0.1
+0114E05,Enfermagem formação de professor,4.0,0.1
+0114E06,Ensino profissionalizante em área específica formação de professor,4.0,0.1
+0114E07,Ensino religioso formação de professor,4.0,0.1
+0114F01,Filosofia formação de professor,4.0,0.1
+0114F02,Física formação de professor,4.0,0.1
+0114G01,Geografia formação de professor,4.0,0.1
+0114H01,História formação de professor,4.0,0.1
+0114M01,Matemática formação de professor,4.0,0.1
+0114M02,Música formação de professor,4.0,0.1
+0114P01,Psicologia formação de professor,4.0,0.1
+0114Q01,Química formação de professor,4.0,0.1
+0114T01,Teatro formação de professor,4.0,0.1
+0115L01,Letras alemão formação de professor,4.0,0.1
+0115L02,Letras espanhol formação de professor,4.0,0.1
+0115L03,Letras francês formação de professor,4.0,0.1
+0115L04,Letras inglês formação de professor,4.0,0.1
+0115L05,Letras italiano formação de professor,4.0,0.1
+0115L06,Letras japonês formação de professor,4.0,0.1
+0115L07,Letras língua brasileira de sinais formação de professor,4.0,0.1
+0115L08,Letras línguas estrangeiras clássicas formação de professor,4.0,0.1
+0115L10,Letras outras línguas estrangeiras modernas formação de professor,4.0,0.1
+0115L11,Letras português alemão formação de professor,4.0,0.1
+0115L12,Letras português espanhol formação de professor,4.0,0.1
+0115L13,Letras português formação de professor,4.0,0.1
+0115L14,Letras português francês formação de professor,4.0,0.1
+0115L15,Letras português inglês formação de professor,4.0,0.1
+0115L16,Letras português italiano formação de professor,4.0,0.1
+0115L17,Letras português japonês formação de professor,4.0,0.1
+0115L18,Letras português língua brasileira de sinais formação de professor,4.0,0.1
+0115L19,Letras português línguas estrangeiras clássicas formação de professor,4.0,0.1
+0115L20,Letras português outras línguas estrangeiras modernas formação de professor,4.0,0.1
+0188P01,Programas interdisciplinares abrangendo educação,4.0,0.1
+0211A01,Animação,4.0,0.115
+0211C01,Cinema e audiovisual,4.0,0.115
+0211D01,Design gráfico,4.0,0.115
+0211P01,Produção audiovisual,4.0,0.115
+0211P02,Produção cênica,2.0,0.082
+0211P03,Produção cultural,4.0,0.115
+0211P04,Produção fonográfica,2.0,0.082
+0211P05,Produção multimídia,2.0,0.082
+0212D01,Desenho industrial,4.0,0.115
+0212D02,Design,4.0,0.115
+0212D03,Design de interiores,4.0,0.115
+0212D04,Design de produto,4.0,0.115
+0212M01,Moda,4.0,0.115
+0213A01,Artes,4.0,0.115
+0213A02,Artes plásticas,4.0,0.115
+0213A03,Artes visuais,4.0,0.115
+0213H01,História da arte,4.0,0.115
+0214F01,Fabricação de instrumentos musicais não industrial,2.0,0.082
+0215A01,Artes cênicas,4.0,0.115
+0215D01,Dança,4.0,0.115
+0215M01,Música,4.0,0.115
+0215T01,Teatro,4.0,0.115
+0221C01,Ciências da religião,4.0,0.1
+0222A01,Arqueologia,4.0,0.1
+0222C01,Conservação e restauro,4.0,0.1
+0222H01,História,4.0,0.1
+0223F01,Filosofia,4.0,0.1
+0231L01,Letras alemão,4.0,0.115
+0231L03,Letras espanhol,4.0,0.115
+0231L04,Letras francês,4.0,0.115
+0231L05,Letras inglês,4.0,0.115
+0231L06,Letras italiano,4.0,0.115
+0231L07,Letras japonês,4.0,0.115
+0231L08,Letras língua brasileira de sinais,4.0,0.115
+0231L09,Letras línguas estrangeiras clássicas,4.0,0.115
+0231L10,Letras linguística,4.0,0.115
+0231L11,Letras outras línguas estrangeiras modernas,4.0,0.115
+0231L12,Letras português,4.0,0.115
+0231L13,Letras português alemão,4.0,0.115
+0231L14,Letras português espanhol,4.0,0.115
+0231L15,Letras português francês,4.0,0.115
+0231L16,Letras português inglês,4.0,0.115
+0231L17,Letras português italiano,4.0,0.115
+0231L18,Letras português japonês,4.0,0.115
+0231L19,Letras português língua brasileira de sinais,4.0,0.115
+0231L20,Letras português línguas estrangeiras clássicas,4.0,0.115
+0231L21,Letras português outras línguas estrangeiras modernas,4.0,0.115
+0231L22,Letras tradutor e intérprete,4.0,0.115
+0288P01,Programas interdisciplinares abrangendo artes e humanidades,4.0,0.1
+0311E01,Economia,4.0,0.12
+0312A01,Antropologia,4.0,0.12
+0312C01,Ciência política,4.0,0.12
+0312C02,Ciências sociais,4.0,0.12
+0312G01,Geografia,4.0,0.12
+0312R01,Relações internacionais,4.0,0.12
+0312S01,Sociologia,4.0,0.12
+0313P01,Psicologia,5.0,0.1
+0321C01,Comunicação social,4.0,0.12
+0321J01,Jornalismo,4.0,0.12
+0321P01,Produção editorial,4.0,0.12
+0321R01,"Rádio, TV e internet",4.0,0.12
+0322A01,Arquivologia,4.0,0.12
+0322B01,Biblioteconomia,4.0,0.12
+0322G01,Gestão da informação,4.0,0.12
+0322M01,Museologia,4.0,0.12
+0388P01,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação",4.0,0.1
+0411C01,Contabilidade,4.0,0.12
+0412G01,Gestão financeira,4.0,0.12
+0413A01,Administração,4.0,0.12
+0413A02,Administração pública,4.0,0.12
+0413C01,Comércio exterior,4.0,0.12
+0413E01,Empreendedorismo,4.0,0.12
+0413G02,Gestão da qualidade,2.0,0.082
+0413G03,Gestão da saúde,4.0,0.12
+0413G04,Gestão de cooperativas,2.0,0.082
+0413G05,Gestão de negócios,2.0,0.082
+0413G09,Gestão do agronegócio,3.0,0.082
+0413G11,Gestão hospitalar,3.0,0.082
+0413G12,Gestão pública,4.0,0.12
+0413L01,Logística,2.0,0.082
+0414P01,Publicidade e propaganda,4.0,0.12
+0414R01,Relações públicas,4.0,0.12
+0415S01,Secretariado,4.0,0.12
+0416N01,Negócios imobiliários,4.0,0.12
+0421D01,Direito,5.0,0.12
+0488P01,"Programas interdisciplinares abrangendo negócios, administração e direito",4.0,0.1
+0511B01,Biologia,4.0,0.125
+0512B01,Bioquímica,4.0,0.125
+0512B02,Biotecnologia,4.0,0.125
+0512T01,Toxicologia,3.0,0.082
+0521C01,Ciências ambientais,4.0,0.133
+0521E01,Ecologia,4.0,0.133
+0531Q01,Química,4.0,0.133
+0531Q02,Química industrial e tecnológica,4.0,0.133
+0532G01,Geofísica,4.0,0.133
+0532G02,Geologia,4.0,0.133
+0532G03,Geoprocessamento,3.0,0.082
+0532M01,Meteorologia,4.0,0.133
+0532O01,Oceanografia,4.0,0.133
+0533A01,Astronomia,4.0,0.133
+0533F01,Física,4.0,0.133
+0533F02,Física aplicada,4.0,0.133
+0533F03,Física médica,4.0,0.133
+0541M01,Matemática,4.0,0.133
+0541M02,Matemática aplicada e computacional,4.0,0.133
+0542C01,Ciências atuariais,4.0,0.133
+0542E01,Estatística,4.0,0.133
+0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística",4.0,0.1
+0612R01,Redes de computadores,2.5,0.082
+0612S01,Segurança da informação,2.5,0.082
+0613C01,Ciência da computação,4.0,0.133
+0613E01,Engenharia de software,4.0,0.133
+0613I01,Inteligência artificial,4.0,0.133
+0613S01,Sistemas de informação,4.0,0.133
+0613S02,Sistemas para internet,2.5,0.082
+0614I01,Inteligência artificial,4.0,0.133
+0615S01,Segurança da informação,2.5,0.082
+0681C01,Ciência de dados,4.0,0.133
+0681C02,Computação e Tecnologias da Informação e Comunicação (TIC) em biociências e saúde,4.0,0.133
+0681C03,Criação digital,4.0,0.133
+0688P01,Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC),4.0,0.1
+0710E01,Engenharia,5.0,0.082
+0711E01,Engenharia bioquímica,5.0,0.082
+0711E02,Engenharia de bioprocessos,5.0,0.082
+0711E03,Engenharia de biotecnologia,5.0,0.082
+0711E05,Engenharia química,5.0,0.082
+0712E01,Engenharia ambiental,5.0,0.082
+0712E02,Engenharia ambiental e sanitária,5.0,0.082
+0712G01,Gestão ambiental,2.0,0.082
+0712S01,Saneamento ambiental,2.0,0.082
+0713E01,Eletrotécnica industrial,3.0,0.082
+0713E04,Engenharia de energia,5.0,0.082
+0713E05,Engenharia elétrica,5.0,0.082
+0713E06,Engenharia nuclear,5.0,0.082
+0714A01,Automação industrial,3.0,0.082
+0714E01,Eletrônica industrial,3.0,0.082
+0714E02,Engenharia acústica,5.0,0.082
+0714E03,Engenharia biomédica,5.0,0.082
+0714E04,Engenharia de computação,5.0,0.082
+0714E05,Engenharia de controle e automação,5.0,0.082
+0714E06,Engenharia de informação,5.0,0.082
+0714E07,Engenharia de telecomunicações,5.0,0.082
+0714E08,Engenharia eletrônica,5.0,0.082
+0714E09,Engenharia mecatrônica,5.0,0.082
+0714M01,Mecatrônica industrial,3.0,0.082
+0714S02,Sistemas de telecomunicações,3.0,0.082
+0715E01,Engenharia física,5.0,0.082
+0715E02,Engenharia mecânica,5.0,0.082
+0715E03,Engenharia metalúrgica,5.0,0.082
+0715F01,Fabricação mecânica,3.0,0.082
+0715M01,Manutenção industrial,3.0,0.082
+0716E01,Engenharia aeroespacial,5.0,0.082
+0716E02,Engenharia aeronáutica,5.0,0.082
+0716E03,Engenharia automotiva,5.0,0.082
+0716E04,Engenharia ferroviária e metroviária,5.0,0.082
+0716E05,Engenharia naval,5.0,0.082
+0721A01,Alimentos,5.0,0.082
+0721E01,Engenharia de alimentos,5.0,0.082
+0721L01,Laticínios,5.0,0.082
+0721P03,Produção sucroalcooleira,3.0,0.082
+0722E01,Engenharia de materiais,5.0,0.082
+0723E01,Engenharia têxtil,5.0,0.082
+0724E01,Engenharia de minas,5.0,0.082
+0724E02,Engenharia de petróleo,5.0,0.082
+0724M01,Mineração,3.0,0.082
+0725E02,Engenharia de produção,5.0,0.082
+0725E03,Engenharia industrial,5.0,0.082
+0731A02,Arquitetura e urbanismo,5.0,0.12
+0731E01,Engenharia cartográfica,5.0,0.082
+0731E02,Engenharia de agrimensura,5.0,0.082
+0731E03,Engenharia de agrimensura e cartográfica,5.0,0.082
+0732C01,Construção de edifícios,3.0,0.082
+0732E01,Engenharia civil,5.0,0.082
+0732E02,Engenharia de recursos hídricos,5.0,0.082
+0732E03,Engenharia de transportes,5.0,0.082
+0788P01,"Programas interdisciplinares abrangendo engenharia, produção e construção",5.0,0.082
+0811A01,Agroecologia,5.0,0.05
+0811A02,Agroindústria,5.0,0.05
+0811A04,Agronomia,5.0,0.05
+0811E01,Engenharia agrícola,5.0,0.05
+0811E02,Engenharia de biossistemas,5.0,0.05
+0811F01,Fruticultura,3.0,0.082
+0811V01,Viticultura e enologia,5.0,0.05
+0811Z01,Zootecnia,5.0,0.065
+0821E01,Engenharia florestal,5.0,0.05
+0831A01,Aquicultura,5.0,0.05
+0831E01,Engenharia de pesca,5.0,0.05
+0841M01,Medicina veterinária,5.0,0.065
+0888P01,"Programas interdisciplinares abrangendo agricultura, silvicultura, pesca e veterinária",5.0,0.1
+0911O01,Odontologia,5.0,0.065
+0912M01,Medicina,6.0,0.065
+0913E01,Enfermagem,5.0,0.066
+0914B01,Biomedicina,5.0,0.066
+0914O01,Oftálmica,3.0,0.082
+0914R01,Radiologia,3.0,0.082
+0915E01,Educação física,5.0,0.066
+0915F01,Fisioterapia,5.0,0.066
+0915F02,Fonoaudiologia,5.0,0.066
+0915N01,Nutrição,5.0,0.066
+0915T01,Terapia ocupacional,5.0,0.066
+0916F01,Farmácia,5.0,0.066
+0917M01,Musicoterapia,4.0,0.066
+0918S01,Saúde coletiva,4.0,0.066
+0921G01,Gerontologia,4.0,0.066
+0923S01,Serviço social,5.0,0.066
+0988P01,Programas interdisciplinares abrangendo saúde e bem-estar,4.0,0.1
+1011E01,Economia doméstica,4.0,0.12
+1013G01,Gastronomia,4.0,0.066
+1015E01,Eventos,2.0,0.082
+1015H01,Hotelaria,4.0,0.12
+1015T01,Turismo,4.0,0.12
+1032S03,Segurança pública,4.0,0.12
+1041T02,Transporte terrestre,2.0,0.082

@@ -1,0 +1,294 @@
+id_cine,rotulo_cine_brasil,grau,id_cine_grau,situacao,carga_horaria_minima_normativa_h,norma,id_origem_grau,origem_grau,n_cursos_censo_2024,n_ies_censo_2024,primeiro_ano_censo,ultimo_ano_censo
+0011A01,ABI Educação,N,0011A01N,ativo_ifes,,,7.0,neutro_abi,16,12,2009,2024
+0011A02,ABI Artes e humanidades,N,0011A02N,ativo_ifes,,,7.0,neutro_abi,64,18,2010,2024
+0011A03,"ABI Ciências sociais, comunicação e informação",N,0011A03N,ativo_ifes,,,7.0,neutro_abi,32,17,2010,2024
+0011A05,"ABI Ciências naturais, matemática e estatística",N,0011A05N,ativo_ifes,,,7.0,neutro_abi,37,16,2009,2024
+0011A06,ABI Computação e Tecnologias da Informação e Comunicação (TIC),N,0011A06N,ativo_ifes,,,7.0,neutro_abi,0,0,2025,2025
+0011A07,"ABI Engenharia, produção e construção",N,0011A07N,ativo_ifes,,,7.0,neutro_abi,5,5,2010,2024
+0011A09,ABI Saúde e bem-estar,N,0011A09N,ativo_ifes,,,7.0,neutro_abi,18,16,2010,2024
+0111P02,Psicopedagogia,B,0111P02B,ativo_ifes,,,5.0,censo_2024,1,1,2009,2024
+0112E01,Educação infantil formação de professor,L,0112E01L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,1,1,2010,2024
+0113E01,Educação do campo formação de professor,L,0113E01L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,17,16,2009,2024
+0113E02,Educação especial formação de professor,L,0113E02L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,17,13,2009,2024
+0113E03,Educação indígena formação de professor,L,0113E03L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,26,22,2009,2024
+0113E04,Educação bilíngue de surdos formação de professor,L,0113E04L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,0,0,2025,2025
+0113E05,Educação quilombola formação de professor,L,0113E05L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,0,0,2025,2025
+0113F01,Formação pedagógica de professor para a educação básica,L,0113F01L,ativo_ifes,1600.0,Resolução CNE/CP nº 4/2024 (formação pedagógica para graduados não licenciados),1.0,norma,2,2,2009,2024
+0113P01,Pedagogia,L,0113P01L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,1.0,norma,119,60,2009,2024
+0114A01,Artes formação de professor,L,0114A01L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,6,3,2009,2024
+0114A02,Artes visuais formação de professor,L,0114A02L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,32,29,2009,2024
+0114B01,Biologia formação de professor,L,0114B01L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,102,62,2009,2024
+0114C01,Ciências agrárias formação de professor,L,0114C01L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,3,3,2009,2024
+0114C02,Ciências naturais formação de professor,L,0114C02L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,43,20,2009,2024
+0114C03,Ciências sociais formação de professor,L,0114C03L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,51,44,2009,2024
+0114C04,Cinema e audiovisual formação de professor,L,0114C04L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,1,1,2012,2024
+0114C05,Computação formação de professor,L,0114C05L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,13,11,2009,2024
+0114D01,Dança formação de professor,L,0114D01L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,15,15,2009,2024
+0114E02,Educação do campo em áreas de conhecimento da educação básica formação de professor,L,0114E02L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,36,24,2009,2024
+0114E03,Educação física formação de professor,L,0114E03L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,56,46,2009,2024
+0114E04,Educação indígena em áreas de conhecimento da educação básica formação de professor,L,0114E04L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,8,3,2009,2024
+0114E05,Enfermagem formação de professor,L,0114E05L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,3,3,2009,2024
+0114E06,Ensino profissionalizante em área específica formação de professor,L,0114E06L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,2,2,2010,2024
+0114E07,Ensino religioso formação de professor,L,0114E07L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,3,3,2009,2024
+0114F01,Filosofia formação de professor,L,0114F01L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,46,43,2009,2024
+0114F02,Física formação de professor,L,0114F02L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,87,58,2009,2024
+0114G01,Geografia formação de professor,L,0114G01L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,71,52,2009,2024
+0114H01,História formação de professor,L,0114H01L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,80,58,2009,2024
+0114M01,Matemática formação de professor,L,0114M01L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,111,63,2009,2024
+0114M02,Música formação de professor,L,0114M02L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,39,35,2009,2024
+0114P01,Psicologia formação de professor,L,0114P01L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,5,5,2009,2024
+0114Q01,Química formação de professor,L,0114Q01L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,89,60,2009,2024
+0114T01,Teatro formação de professor,L,0114T01L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,27,24,2009,2024
+0115L01,Letras alemão formação de professor,L,0115L01L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,3,3,2009,2024
+0115L02,Letras espanhol formação de professor,L,0115L02L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,23,19,2009,2024
+0115L03,Letras francês formação de professor,L,0115L03L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,12,12,2009,2024
+0115L04,Letras inglês formação de professor,L,0115L04L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,37,31,2009,2024
+0115L05,Letras italiano formação de professor,L,0115L05L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,3,3,2009,2024
+0115L06,Letras japonês formação de professor,L,0115L06L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,2,2,2009,2024
+0115L07,Letras língua brasileira de sinais formação de professor,L,0115L07L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,23,23,2009,2024
+0115L08,Letras línguas estrangeiras clássicas formação de professor,L,0115L08L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,3,2,2009,2024
+0115L10,Letras outras línguas estrangeiras modernas formação de professor,L,0115L10L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,3,3,2009,2024
+0115L11,Letras português alemão formação de professor,L,0115L11L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,4,4,2009,2024
+0115L12,Letras português espanhol formação de professor,L,0115L12L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,27,22,2009,2024
+0115L13,Letras português formação de professor,L,0115L13L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,84,51,2009,2024
+0115L14,Letras português francês formação de professor,L,0115L14L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,16,15,2009,2024
+0115L15,Letras português inglês formação de professor,L,0115L15L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,29,25,2009,2024
+0115L16,Letras português italiano formação de professor,L,0115L16L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,3,3,2009,2024
+0115L17,Letras português japonês formação de professor,L,0115L17L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,2,2,2009,2024
+0115L18,Letras português língua brasileira de sinais formação de professor,L,0115L18L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,5,5,2010,2024
+0115L19,Letras português línguas estrangeiras clássicas formação de professor,L,0115L19L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,2,1,2009,2024
+0115L20,Letras português outras línguas estrangeiras modernas formação de professor,L,0115L20L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,7,4,2009,2024
+0188P01,Programas interdisciplinares abrangendo educação,L,0188P01L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,5.0,censo_2024,25,6,2010,2024
+0211A01,Animação,B,0211A01B,ativo_ifes,,,5.0,censo_2024,3,3,2009,2024
+0211C01,Cinema e audiovisual,B,0211C01B,ativo_ifes,2700.0,"Resolução CNE/CES nº 2/2007 (Anexo, grupo 'Cinema e Audiovisual/Comunicação Social')",1.0,norma,16,16,2009,2024
+0211D01,Design gráfico,B,0211D01B,ativo_ifes,,,5.0,censo_2024,4,3,2009,2024
+0211D01,Design gráfico,T,0211D01T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2009,2024
+0211P01,Produção audiovisual,B,0211P01B,ativo_ifes,,,5.0,censo_2024,1,1,2023,2024
+0211P02,Produção cênica,T,0211P02T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,3,3,2009,2024
+0211P03,Produção cultural,B,0211P03B,ativo_ifes,,,5.0,censo_2024,5,4,2009,2024
+0211P03,Produção cultural,T,0211P03T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2019,2024
+0211P04,Produção fonográfica,T,0211P04T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2023,2024
+0211P05,Produção multimídia,B,0211P05B,ativo_ifes,,,5.0,censo_2024,1,1,2009,2024
+0211P05,Produção multimídia,T,0211P05T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2013,2024
+0212D01,Desenho industrial,B,0212D01B,ativo_ifes,2400.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Design'; por equivalência de denominação)",3.0,equivalencia,2,2,2009,2024
+0212D02,Design,B,0212D02B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,24,21,2009,2024
+0212D03,Design de interiores,B,0212D03B,ativo_ifes,,,5.0,censo_2024,2,2,2009,2024
+0212D04,Design de produto,B,0212D04B,ativo_ifes,,,5.0,censo_2024,4,4,2009,2024
+0212D04,Design de produto,T,0212D04T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2010,2024
+0212M01,Moda,B,0212M01B,ativo_ifes,2700.0,Resolução CNE/CES nº 3/2026 (art. 11),1.0,norma,6,6,2009,2024
+0212M01,Moda,T,0212M01T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2009,2024
+0213A01,Artes,B,0213A01B,ativo_ifes,,,5.0,censo_2024,5,3,2009,2024
+0213A02,Artes plásticas,B,0213A02B,ativo_ifes,2400.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Design (Artes Visuais)'; por equivalência de denominação)",3.0,equivalencia,4,4,2009,2024
+0213A03,Artes visuais,B,0213A03B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,18,17,2009,2024
+0213H01,História da arte,B,0213H01B,ativo_ifes,,,5.0,censo_2024,4,4,2009,2024
+0214F01,Fabricação de instrumentos musicais não industrial,T,0214F01T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Luteria",5.0,censo_2024,1,1,2009,2024
+0215A01,Artes cênicas,B,0215A01B,ativo_ifes,2400.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Teatro/Dança'; por equivalência de denominação)",3.0,equivalencia,14,10,2009,2024
+0215D01,Dança,B,0215D01B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,7,6,2009,2024
+0215M01,Música,B,0215M01B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,75,21,2009,2024
+0215T01,Teatro,B,0215T01B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,8,7,2009,2024
+0221C01,Ciências da religião,B,0221C01B,ativo_ifes,,,5.0,censo_2024,2,2,2012,2024
+0222A01,Arqueologia,B,0222A01B,ativo_ifes,,,5.0,censo_2024,9,9,2009,2024
+0222C01,Conservação e restauro,B,0222C01B,ativo_ifes,,,5.0,censo_2024,4,4,2009,2024
+0222H01,História,B,0222H01B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,37,33,2009,2024
+0223F01,Filosofia,B,0223F01B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,30,28,2009,2024
+0231L01,Letras alemão,B,0231L01B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,2,2,2009,2024
+0231L02,Letras escrita criativa,T,0231L02T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",8.0,inep,0,0,2025,2025
+0231L03,Letras espanhol,B,0231L03B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,2,2,2009,2024
+0231L04,Letras francês,B,0231L04B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,4,4,2009,2024
+0231L05,Letras inglês,B,0231L05B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,3,3,2009,2024
+0231L06,Letras italiano,B,0231L06B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,3,3,2009,2024
+0231L07,Letras japonês,B,0231L07B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,1,1,2009,2024
+0231L08,Letras língua brasileira de sinais,B,0231L08B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,4,4,2009,2024
+0231L09,Letras línguas estrangeiras clássicas,B,0231L09B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,1,1,2009,2024
+0231L10,Letras linguística,B,0231L10B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,2,2,2009,2024
+0231L11,Letras outras línguas estrangeiras modernas,B,0231L11B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,6,5,2010,2024
+0231L12,Letras português,B,0231L12B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,17,15,2009,2024
+0231L13,Letras português alemão,B,0231L13B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,1,1,2009,2024
+0231L14,Letras português espanhol,B,0231L14B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,2,2,2009,2024
+0231L15,Letras português francês,B,0231L15B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,2,2,2009,2024
+0231L16,Letras português inglês,B,0231L16B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,2,2,2009,2024
+0231L17,Letras português italiano,B,0231L17B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,1,1,2009,2024
+0231L18,Letras português japonês,B,0231L18B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,1,1,2009,2024
+0231L19,Letras português língua brasileira de sinais,B,0231L19B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,2,2,2014,2024
+0231L20,Letras português línguas estrangeiras clássicas,B,0231L20B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,3,1,2009,2024
+0231L21,Letras português outras línguas estrangeiras modernas,B,0231L21B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,2,1,2009,2024
+0231L22,Letras tradutor e intérprete,B,0231L22B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,10,7,2009,2024
+0288P01,Programas interdisciplinares abrangendo artes e humanidades,B,0288P01B,ativo_ifes,,,5.0,censo_2024,12,8,2009,2024
+0311E01,Economia,B,0311E01B,ativo_ifes,3000.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,62,50,2009,2024
+0312A01,Antropologia,B,0312A01B,ativo_ifes,2400.0,"Resolução CNE/CES nº 17/2002 (art. 3º) c/c Resolução CNE/CES nº 2/2007 (Anexo, 'Ciências Sociais')",1.0,norma,12,12,2009,2024
+0312C01,Ciência política,B,0312C01B,ativo_ifes,2400.0,"Resolução CNE/CES nº 17/2002 (art. 3º) c/c Resolução CNE/CES nº 2/2007 (Anexo, 'Ciências Sociais')",1.0,norma,9,9,2009,2024
+0312C02,Ciências sociais,B,0312C02B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,50,44,2009,2024
+0312G01,Geografia,B,0312G01B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,50,45,2009,2024
+0312R01,Relações internacionais,B,0312R01B,ativo_ifes,,Sem norma nacional que defina a carga horária mínima,1.0,norma,25,24,2009,2024
+0312S01,Sociologia,B,0312S01B,ativo_ifes,2400.0,"Resolução CNE/CES nº 17/2002 (art. 3º) c/c Resolução CNE/CES nº 2/2007 (Anexo, 'Ciências Sociais')",1.0,norma,1,1,2011,2024
+0313P01,Psicologia,B,0313P01B,ativo_ifes,4000.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,57,47,2009,2024
+0321C01,Comunicação social,B,0321C01B,ativo_ifes,2700.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Comunicação Social')",1.0,norma,4,3,2009,2024
+0321J01,Jornalismo,B,0321J01B,ativo_ifes,3000.0,Resolução CNE/CES nº 1/2013,1.0,norma,46,40,2009,2024
+0321P01,Produção editorial,B,0321P01B,ativo_ifes,,,5.0,censo_2024,3,3,2009,2024
+0321R01,"Rádio, TV e internet",B,0321R01B,ativo_ifes,2700.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Comunicação Social')",1.0,norma,7,6,2009,2024
+0322A01,Arquivologia,B,0322A01B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,13,13,2009,2024
+0322B01,Biblioteconomia,B,0322B01B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,27,24,2009,2024
+0322G01,Gestão da informação,B,0322G01B,ativo_ifes,,,5.0,censo_2024,4,4,2009,2024
+0322M01,Museologia,B,0322M01B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,14,13,2009,2024
+0388P01,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação",B,0388P01B,ativo_ifes,,,5.0,censo_2024,15,12,2009,2024
+0411C01,Contabilidade,B,0411C01B,ativo_ifes,3000.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,67,45,2009,2024
+0412G01,Gestão financeira,B,0412G01B,ativo_ifes,,,5.0,censo_2024,2,1,2010,2024
+0413A01,Administração,B,0413A01B,ativo_ifes,3000.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,105,58,2009,2024
+0413A02,Administração pública,B,0413A02B,ativo_ifes,3000.0,Resolução CNE/CES nº 1/2014 (art. 11),1.0,norma,21,17,2009,2024
+0413C01,Comércio exterior,B,0413C01B,ativo_ifes,,,5.0,censo_2024,1,1,2015,2024
+0413C01,Comércio exterior,T,0413C01T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2023,2024
+0413E01,Empreendedorismo,B,0413E01B,ativo_ifes,,,5.0,censo_2024,1,1,2009,2024
+0413G02,Gestão da qualidade,T,0413G02T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,2,2,2009,2024
+0413G03,Gestão da saúde,B,0413G03B,ativo_ifes,,,5.0,censo_2024,1,1,2014,2024
+0413G04,Gestão de cooperativas,B,0413G04B,ativo_ifes,,,5.0,censo_2024,1,1,2009,2024
+0413G04,Gestão de cooperativas,T,0413G04T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,5,5,2009,2024
+0413G05,Gestão de negócios,T,0413G05T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Processos Gerenciais",1.0,norma,3,3,2009,2024
+0413G09,Gestão do agronegócio,B,0413G09B,ativo_ifes,,,5.0,censo_2024,3,2,2009,2024
+0413G09,Gestão do agronegócio,T,0413G09T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,3,3,2009,2024
+0413G11,Gestão hospitalar,T,0413G11T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2011,2024
+0413G12,Gestão pública,B,0413G12B,ativo_ifes,,,5.0,censo_2024,6,6,2009,2024
+0413G12,Gestão pública,T,0413G12T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,5,5,2009,2024
+0413L01,Logística,T,0413L01T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2009,2024
+0414P01,Publicidade e propaganda,B,0414P01B,ativo_ifes,2700.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Comunicação Social')",1.0,norma,21,18,2009,2024
+0414R01,Relações públicas,B,0414R01B,ativo_ifes,2700.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Comunicação Social')",1.0,norma,13,11,2009,2024
+0414R01,Relações públicas,T,0414R01T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Comunicação Institucional",5.0,censo_2024,1,1,2009,2024
+0415S01,Secretariado,B,0415S01B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,9,9,2009,2024
+0415S01,Secretariado,T,0415S01T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Secretariado",5.0,censo_2024,2,2,2009,2024
+0416N01,Negócios imobiliários,B,0416N01B,ativo_ifes,,,5.0,censo_2024,1,1,2009,2024
+0416N01,Negócios imobiliários,T,0416N01T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,2,1,2009,2024
+0421D01,Direito,B,0421D01B,ativo_ifes,3700.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,71,48,2009,2024
+0488P01,"Programas interdisciplinares abrangendo negócios, administração e direito",B,0488P01B,ativo_ifes,,,5.0,censo_2024,2,1,2009,2024
+0511B01,Biologia,B,0511B01B,ativo_ifes,3200.0,Resolução CNE/CES nº 4/2009,1.0,norma,83,58,2009,2024
+0512B01,Bioquímica,B,0512B01B,ativo_ifes,,,5.0,censo_2024,2,2,2009,2024
+0512B02,Biotecnologia,B,0512B02B,ativo_ifes,3200.0,Analogia ao bacharelado de Ciências Biológicas (Resolução CNE/CES nº 4/2009),5.0,censo_2024,23,20,2009,2024
+0512B02,Biotecnologia,T,0512B02T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,2,2,2009,2024
+0512T01,Toxicologia,T,0512T01T,ativo_ifes,,,5.0,censo_2024,2,2,2009,2024
+0521C01,Ciências ambientais,B,0521C01B,ativo_ifes,,,5.0,censo_2024,9,9,2009,2024
+0521E01,Ecologia,B,0521E01B,ativo_ifes,,,5.0,censo_2024,6,6,2009,2024
+0531Q01,Química,B,0531Q01B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,49,41,2009,2024
+0531Q02,Química industrial e tecnológica,B,0531Q02B,ativo_ifes,,,5.0,censo_2024,26,24,2009,2024
+0531Q02,Química industrial e tecnológica,T,0531Q02T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Cosméticos e Processos Químicos",5.0,censo_2024,3,3,2009,2024
+0532G01,Geofísica,B,0532G01B,ativo_ifes,,,5.0,censo_2024,7,7,2009,2024
+0532G02,Geologia,B,0532G02B,ativo_ifes,3600.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,27,27,2009,2024
+0532G03,Geoprocessamento,T,0532G03T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,3,3,2009,2024
+0532M01,Meteorologia,B,0532M01B,ativo_ifes,3000.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,10,10,2009,2024
+0532O01,Oceanografia,B,0532O01B,ativo_ifes,3000.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,11,11,2009,2024
+0533A01,Astronomia,B,0533A01B,ativo_ifes,,,5.0,censo_2024,2,2,2009,2024
+0533F01,Física,B,0533F01B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,42,41,2009,2024
+0533F02,Física aplicada,B,0533F02B,ativo_ifes,2400.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Física'; por equivalência de denominação)",3.0,equivalencia,1,1,2023,2024
+0533F03,Física médica,B,0533F03B,ativo_ifes,2400.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Física'; por equivalência de denominação)",3.0,equivalencia,5,5,2009,2024
+0541M01,Matemática,B,0541M01B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,38,34,2009,2024
+0541M02,Matemática aplicada e computacional,B,0541M02B,ativo_ifes,2400.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Matemática'; por equivalência de denominação)",3.0,equivalencia,13,13,2009,2024
+0542C01,Ciências atuariais,B,0542C01B,ativo_ifes,,,5.0,censo_2024,11,11,2009,2024
+0542E01,Estatística,B,0542E01B,ativo_ifes,3000.0,"Resolução CNE/CES nº 2/2007 (Anexo); DCN: Parecer CNE/CES nº 1/2026, homologado em 10/11/2026",1.0,norma,26,26,2009,2024
+0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística",B,0588P01B,ativo_ifes,,,5.0,censo_2024,45,22,2009,2024
+0612R01,Redes de computadores,T,0612R01T,ativo_ifes,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,2,2,2009,2024
+0612S01,Segurança da informação,T,0612S01T,ativo_ifes,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2024,2024
+0613C01,Ciência da computação,B,0613C01B,ativo_ifes,3200.0,"Resolução CNE/CES nº 5/2016, art. 11, II",1.0,norma,69,54,2012,2024
+0613E01,Engenharia de software,B,0613E01B,ativo_ifes,3200.0,"Resolução CNE/CES nº 5/2016, art. 11, II",1.0,norma,12,10,2009,2024
+0613I01,Inteligência artificial,B,0613I01B,ativo_ifes,3000.0,"DCN de Estatística por equivalência (Parecer CNE/CES nº 1/2026, homologado em 10/11/2026)",3.0,equivalencia,1,1,2024,2024
+0613S01,Sistemas de informação,B,0613S01B,ativo_ifes,3000.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Sistema de Informação')",1.0,norma,55,39,2014,2024
+0613S01,Sistemas de informação,T,0613S01T,ativo_ifes,,,5.0,censo_2024,7,5,2024,2024
+0613S02,Sistemas para internet,T,0613S02T,ativo_ifes,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,4,3,2010,2024
+0681C01,Ciência de dados,B,0681C01B,ativo_ifes,3000.0,"DCN de Estatística por equivalência (Parecer CNE/CES nº 1/2026, homologado em 10/11/2026)",3.0,equivalencia,4,3,2024,2024
+0681C01,Ciência de dados,T,0681C01T,ativo_ifes,,,5.0,censo_2024,1,1,2024,2024
+0681C02,Computação e Tecnologias da Informação e Comunicação (TIC) em biociências e saúde,B,0681C02B,ativo_ifes,,,5.0,censo_2024,2,2,2024,2024
+0681C02,Computação e Tecnologias da Informação e Comunicação (TIC) em biociências e saúde,T,0681C02T,ativo_ifes,,,5.0,censo_2024,1,1,2024,2024
+0681C03,Criação digital,B,0681C03B,ativo_ifes,,,5.0,censo_2024,3,1,2024,2024
+0688P01,Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC),B,0688P01B,ativo_ifes,,,5.0,censo_2024,3,3,2009,2024
+0711E01,Engenharia bioquímica,B,0711E01B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,1,1,2010,2024
+0711E02,Engenharia de bioprocessos,B,0711E02B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,10,7,2009,2024
+0711E03,Engenharia de biotecnologia,B,0711E03B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,2,2,2009,2024
+0711E05,Engenharia química,B,0711E05B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,48,42,2009,2024
+0712E01,Engenharia ambiental,B,0712E01B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,29,28,2009,2024
+0712E02,Engenharia ambiental e sanitária,B,0712E02B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,36,27,2009,2024
+0712G01,Gestão ambiental,B,0712G01B,ativo_ifes,,,5.0,censo_2024,13,13,2009,2024
+0712G01,Gestão ambiental,T,0712G01T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,8,6,2009,2024
+0712S01,Saneamento ambiental,T,0712S01T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2011,2024
+0713E04,Engenharia de energia,B,0713E04B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,17,16,2009,2024
+0713E05,Engenharia elétrica,B,0713E05B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,68,48,2009,2024
+0713E06,Engenharia nuclear,B,0713E06B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,1,1,2010,2024
+0714A01,Automação industrial,T,0714A01T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,2,1,2009,2024
+0714E01,Eletrônica industrial,T,0714E01T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2009,2024
+0714E02,Engenharia acústica,B,0714E02B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,1,1,2009,2024
+0714E03,Engenharia biomédica,B,0714E03B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,6,6,2009,2024
+0714E04,Engenharia de computação,B,0714E04B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,53,39,2009,2024
+0714E05,Engenharia de controle e automação,B,0714E05B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,27,22,2009,2024
+0714E06,Engenharia de informação,B,0714E06B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,1,1,2010,2024
+0714E07,Engenharia de telecomunicações,B,0714E07B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,11,11,2009,2024
+0714E08,Engenharia eletrônica,B,0714E08B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,16,11,2009,2024
+0714E09,Engenharia mecatrônica,B,0714E09B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,7,6,2009,2024
+0714S02,Sistemas de telecomunicações,T,0714S02T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2009,2024
+0715E01,Engenharia física,B,0715E01B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,10,10,2009,2024
+0715E02,Engenharia mecânica,B,0715E02B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,64,46,2009,2024
+0715E03,Engenharia metalúrgica,B,0715E03B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,8,8,2009,2024
+0715F01,Fabricação mecânica,T,0715F01T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,2,2,2009,2024
+0715M01,Manutenção industrial,T,0715M01T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,3,1,2009,2024
+0716E01,Engenharia aeroespacial,B,0716E01B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,6,6,2009,2024
+0716E02,Engenharia aeronáutica,B,0716E02B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,1,1,2010,2024
+0716E03,Engenharia automotiva,B,0716E03B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,2,2,2010,2024
+0716E04,Engenharia ferroviária e metroviária,B,0716E04B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,2,2,2013,2024
+0716E05,Engenharia naval,B,0716E05B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,4,4,2009,2024
+0721A01,Alimentos,B,0721A01B,ativo_ifes,,,5.0,censo_2024,7,7,2009,2024
+0721A01,Alimentos,T,0721A01T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,10,7,2009,2024
+0721E01,Engenharia de alimentos,B,0721E01B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,41,36,2009,2024
+0721L01,Laticínios,B,0721L01B,ativo_ifes,,,5.0,censo_2024,1,1,2009,2024
+0721P03,Produção sucroalcooleira,T,0721P03T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2011,2024
+0722E01,Engenharia de materiais,B,0722E01B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,31,29,2009,2024
+0723E01,Engenharia têxtil,B,0723E01B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,3,3,2009,2024
+0724E01,Engenharia de minas,B,0724E01B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,14,14,2009,2024
+0724E02,Engenharia de petróleo,B,0724E02B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,15,14,2009,2024
+0724M01,Mineração,T,0724M01T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2009,2024
+0725E02,Engenharia de produção,B,0725E02B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,78,46,2009,2024
+0725E03,Engenharia industrial,B,0725E03B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,4,4,2009,2024
+0731A02,Arquitetura e urbanismo,B,0731A02B,ativo_ifes,3600.0,Resolução CNE/CES nº 1/2025,1.0,norma,45,39,2009,2024
+0731E01,Engenharia cartográfica,B,0731E01B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,1,1,2009,2024
+0731E02,Engenharia de agrimensura,B,0731E02B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,2,2,2009,2024
+0731E03,Engenharia de agrimensura e cartográfica,B,0731E03B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,9,9,2009,2024
+0732E01,Engenharia civil,B,0732E01B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,85,58,2009,2024
+0732E02,Engenharia de recursos hídricos,B,0732E02B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,6,6,2009,2024
+0732E03,Engenharia de transportes,B,0732E03B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,8,8,2009,2024
+0788P01,"Programas interdisciplinares abrangendo engenharia, produção e construção",B,0788P01B,ativo_ifes,,,5.0,censo_2024,4,4,2010,2024
+0811A01,Agroecologia,B,0811A01B,ativo_ifes,,,5.0,censo_2024,6,5,2009,2024
+0811A01,Agroecologia,T,0811A01T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,8,7,2009,2024
+0811A02,Agroindústria,B,0811A02B,ativo_ifes,,,5.0,censo_2024,2,2,2009,2024
+0811A02,Agroindústria,T,0811A02T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,2,2,2009,2024
+0811A04,Agronomia,B,0811A04B,ativo_ifes,3600.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,80,50,2009,2024
+0811E01,Engenharia agrícola,B,0811E01B,ativo_ifes,3600.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,21,21,2009,2024
+0811E02,Engenharia de biossistemas,B,0811E02B,ativo_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,1,1,2009,2024
+0811F01,Fruticultura,T,0811F01T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2022,2024
+0811V01,Viticultura e enologia,B,0811V01B,ativo_ifes,,,5.0,censo_2024,1,1,2011,2024
+0811Z01,Zootecnia,B,0811Z01B,ativo_ifes,3600.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,51,41,2009,2024
+0821E01,Engenharia florestal,B,0821E01B,ativo_ifes,3600.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,42,36,2009,2024
+0831A01,Aquicultura,B,0831A01B,ativo_ifes,,,5.0,censo_2024,10,9,2009,2024
+0831A01,Aquicultura,T,0831A01T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,2,2,2009,2024
+0831E01,Engenharia de pesca,B,0831E01B,ativo_ifes,3600.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,14,13,2009,2024
+0841M01,Medicina veterinária,B,0841M01B,ativo_ifes,4000.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,47,41,2009,2024
+0888P01,"Programas interdisciplinares abrangendo agricultura, silvicultura, pesca e veterinária",B,0888P01B,ativo_ifes,,,5.0,censo_2024,2,2,2009,2024
+0911O01,Odontologia,B,0911O01B,ativo_ifes,4000.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,32,28,2009,2024
+0912M01,Medicina,B,0912M01B,ativo_ifes,7200.0,Resolução CNE/CES nº 3/2025,1.0,norma,82,60,2009,2024
+0913E01,Enfermagem,B,0913E01B,ativo_ifes,4000.0,Resolução CNE/CES nº 1/2026,1.0,norma,74,51,2009,2024
+0914B01,Biomedicina,B,0914B01B,ativo_ifes,3200.0,Resolução CNE/CES nº 4/2009,1.0,norma,22,20,2009,2024
+0914O01,Oftálmica,T,0914O01T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2009,2024
+0914R01,Radiologia,T,0914R01T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,3,3,2009,2024
+0915E01,Educação física,B,0915E01B,ativo_ifes,3200.0,Resolução CNE/CES nº 4/2009 / Resolução CNE/CES nº 6/2018,1.0,norma,39,35,2009,2024
+0915F01,Fisioterapia,B,0915F01B,ativo_ifes,4000.0,Resolução CNE/CES nº 4/2009,1.0,norma,35,31,2009,2024
+0915F02,Fonoaudiologia,B,0915F02B,ativo_ifes,3200.0,Resolução CNE/CES nº 4/2009,1.0,norma,16,15,2009,2024
+0915N01,Nutrição,B,0915N01B,ativo_ifes,3200.0,Resolução CNE/CES nº 4/2009,1.0,norma,53,42,2009,2024
+0915T01,Terapia ocupacional,B,0915T01B,ativo_ifes,3200.0,Resolução CNE/CES nº 4/2009,1.0,norma,15,15,2009,2024
+0916F01,Farmácia,B,0916F01B,ativo_ifes,4000.0,Resolução CNE/CES nº 4/2009,1.0,norma,50,40,2009,2024
+0917M01,Musicoterapia,B,0917M01B,ativo_ifes,,,4.0,ppc,2,2,2009,2024
+0918S01,Saúde coletiva,B,0918S01B,ativo_ifes,3200.0,"Resolução CNE/CES nº 2/2022, art. 28",1.0,norma,14,13,2009,2024
+0921G01,Gerontologia,B,0921G01B,ativo_ifes,,,4.0,ppc,1,1,2009,2024
+0923S01,Serviço social,B,0923S01B,ativo_ifes,3000.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,41,35,2009,2024
+0988P01,Programas interdisciplinares abrangendo saúde e bem-estar,B,0988P01B,ativo_ifes,,,5.0,censo_2024,7,5,2009,2024
+1013G01,Gastronomia,B,1013G01B,ativo_ifes,,,5.0,censo_2024,6,6,2009,2024
+1013G01,Gastronomia,T,1013G01T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,2,2,2010,2024
+1015E01,Eventos,T,1015E01T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2014,2024
+1015H01,Hotelaria,B,1015H01B,ativo_ifes,,,5.0,censo_2024,5,5,2009,2024
+1015H01,Hotelaria,T,1015H01T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,2,2,2011,2024
+1015T01,Turismo,B,1015T01B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,24,22,2009,2024
+1015T01,Turismo,T,1015T01T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Gestão de Turismo",5.0,censo_2024,6,6,2009,2024
+1032S03,Segurança pública,B,1032S03B,ativo_ifes,,,5.0,censo_2024,1,1,2009,2024
+1041T02,Transporte terrestre,T,1041T02T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,2,2,2010,2024
+1088P01,Programas interdisciplinares abrangendo serviços,B,1088P01B,ativo_ifes,,,9.0,censo_2025,0,0,2025,2025

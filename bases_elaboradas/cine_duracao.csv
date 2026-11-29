@@ -1,0 +1,403 @@
+id_cine_grau,id_cine,rotulo_cine_brasil,grau,id_area_geral,area_geral,ch_normativa_h,norma_ch,duracao_padrao_anos,origem_duracao
+0011A01N,0011A01,ABI Educação,N,0,Programas básicos,,,,sem_referencia
+0011A02N,0011A02,ABI Artes e humanidades,N,0,Programas básicos,,,,sem_referencia
+0011A03N,0011A03,"ABI Ciências sociais, comunicação e informação",N,0,Programas básicos,,,,sem_referencia
+0011A04N,0011A04,"ABI Negócios, administração e direito",N,0,Programas básicos,,,,sem_referencia
+0011A05N,0011A05,"ABI Ciências naturais, matemática e estatística",N,0,Programas básicos,,,,sem_referencia
+0011A06N,0011A06,ABI Computação e Tecnologias da Informação e Comunicação (TIC),N,0,Programas básicos,,,,sem_referencia
+0011A07N,0011A07,"ABI Engenharia, produção e construção",N,0,Programas básicos,,,,sem_referencia
+0011A08N,0011A08,"ABI Agricultura, silvicultura, pesca e veterinária",N,0,Programas básicos,,,,sem_referencia
+0011A09N,0011A09,ABI Saúde e bem-estar,N,0,Programas básicos,,,,sem_referencia
+0011A10N,0011A10,ABI Serviços,N,0,Programas básicos,,,,sem_referencia
+0111P01T,0111P01,Processos escolares,T,1,Educação,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0111P02B,0111P02,Psicopedagogia,B,1,Educação,3200.0,Igual a Pedagogia (Resolução CNE/CP nº 4/2024),4.0,igual_pedagogia
+0112E01L,0112E01,Educação infantil formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0113E01L,0113E01,Educação do campo formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0113E02L,0113E02,Educação especial formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0113E03L,0113E03,Educação indígena formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0113E04L,0113E04,Educação bilíngue de surdos formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,ch_800_teto
+0113E05L,0113E05,Educação quilombola formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,ch_800_teto
+0113F01L,0113F01,Formação pedagógica de professor para a educação básica,L,1,Educação,1600.0,Resolução CNE/CP nº 4/2024 (formação pedagógica para graduados não licenciados),4.0,anexo_dcn
+0113P01L,0113P01,Pedagogia,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114A01L,0114A01,Artes formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114A02L,0114A02,Artes visuais formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114B01L,0114B01,Biologia formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114C01L,0114C01,Ciências agrárias formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114C02L,0114C02,Ciências naturais formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114C03L,0114C03,Ciências sociais formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114C04L,0114C04,Cinema e audiovisual formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114C05L,0114C05,Computação formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114D01L,0114D01,Dança formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114E01L,0114E01,Economia doméstica formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,ch_800_teto
+0114E02L,0114E02,Educação do campo em áreas de conhecimento da educação básica formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114E03L,0114E03,Educação física formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114E04L,0114E04,Educação indígena em áreas de conhecimento da educação básica formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114E05L,0114E05,Enfermagem formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114E06L,0114E06,Ensino profissionalizante em área específica formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114E07L,0114E07,Ensino religioso formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114E08L,0114E08,Estatística formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,ch_800_teto
+0114F01L,0114F01,Filosofia formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114F02L,0114F02,Física formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114G01L,0114G01,Geografia formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114H01L,0114H01,História formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114M01L,0114M01,Matemática formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114M02L,0114M02,Música formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114P01L,0114P01,Psicologia formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114Q01L,0114Q01,Química formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0114T01L,0114T01,Teatro formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L01L,0115L01,Letras alemão formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L02L,0115L02,Letras espanhol formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L03L,0115L03,Letras francês formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L04L,0115L04,Letras inglês formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L05L,0115L05,Letras italiano formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L06L,0115L06,Letras japonês formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L07L,0115L07,Letras língua brasileira de sinais formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L08L,0115L08,Letras línguas estrangeiras clássicas formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L09L,0115L09,Letras linguística formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,ch_800_teto
+0115L10L,0115L10,Letras outras línguas estrangeiras modernas formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L11L,0115L11,Letras português alemão formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L12L,0115L12,Letras português espanhol formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L13L,0115L13,Letras português formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L14L,0115L14,Letras português francês formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L15L,0115L15,Letras português inglês formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L16L,0115L16,Letras português italiano formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L17L,0115L17,Letras português japonês formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L18L,0115L18,Letras português língua brasileira de sinais formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L19L,0115L19,Letras português línguas estrangeiras clássicas formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L20L,0115L20,Letras português outras línguas estrangeiras modernas formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0115L21L,0115L21,Letras tradutor e intérprete formação de professor,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,ch_800_teto
+0188P01L,0188P01,Programas interdisciplinares abrangendo educação,L,1,Educação,3200.0,Resolução CNE/CP nº 4/2024,4.0,anexo_dcn
+0211A01B,0211A01,Animação,B,2,Artes e humanidades,,,4.0,mediana_area_geral
+0211C01B,0211C01,Cinema e audiovisual,B,2,Artes e humanidades,2700.0,"Resolução CNE/CES nº 2/2007 (Anexo, grupo 'Cinema e Audiovisual/Comunicação Social')",4.0,anexo_dcn
+0211C02T,0211C02,Comunicação assistiva,T,2,Artes e humanidades,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0211D01B,0211D01,Design gráfico,B,2,Artes e humanidades,,,4.0,anexo_dcn
+0211D01T,0211D01,Design gráfico,T,2,Artes e humanidades,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0211F01T,0211F01,Fotografia,T,2,Artes e humanidades,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0211P01B,0211P01,Produção audiovisual,B,2,Artes e humanidades,,,4.0,mediana_area_geral
+0211P01T,0211P01,Produção audiovisual,T,2,Artes e humanidades,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0211P02T,0211P02,Produção cênica,T,2,Artes e humanidades,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,anexo_dcn
+0211P03B,0211P03,Produção cultural,B,2,Artes e humanidades,,,4.0,mediana_area_geral
+0211P03T,0211P03,Produção cultural,T,2,Artes e humanidades,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0211P04T,0211P04,Produção fonográfica,T,2,Artes e humanidades,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,anexo_dcn
+0211P05B,0211P05,Produção multimídia,B,2,Artes e humanidades,,,4.0,mediana_area_geral
+0211P05T,0211P05,Produção multimídia,T,2,Artes e humanidades,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,anexo_dcn
+0212D01B,0212D01,Desenho industrial,B,2,Artes e humanidades,2400.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Design'; por equivalência de denominação)",4.0,anexo_dcn
+0212D02B,0212D02,Design,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0212D03B,0212D03,Design de interiores,B,2,Artes e humanidades,,,4.0,anexo_dcn
+0212D03T,0212D03,Design de interiores,T,2,Artes e humanidades,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0212D04B,0212D04,Design de produto,B,2,Artes e humanidades,,,4.0,anexo_dcn
+0212D04T,0212D04,Design de produto,T,2,Artes e humanidades,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0212M01B,0212M01,Moda,B,2,Artes e humanidades,2700.0,Resolução CNE/CES nº 3/2026 (art. 11),4.0,ch_800_teto
+0212M01T,0212M01,Moda,T,2,Artes e humanidades,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0213A01B,0213A01,Artes,B,2,Artes e humanidades,,,4.0,mediana_area_geral
+0213A02B,0213A02,Artes plásticas,B,2,Artes e humanidades,2400.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Design (Artes Visuais)'; por equivalência de denominação)",4.0,anexo_dcn
+0213A03B,0213A03,Artes visuais,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0213H01B,0213H01,História da arte,B,2,Artes e humanidades,,,4.0,mediana_area_geral
+0214F01T,0214F01,Fabricação de instrumentos musicais não industrial,T,2,Artes e humanidades,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Luteria",2.0,anexo_dcn
+0215A01B,0215A01,Artes cênicas,B,2,Artes e humanidades,2400.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Teatro/Dança'; por equivalência de denominação)",4.0,ch_800_teto
+0215D01B,0215D01,Dança,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0215M01B,0215M01,Música,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0215T01B,0215T01,Teatro,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0221C01B,0221C01,Ciências da religião,B,2,Artes e humanidades,,,4.0,mediana_area_geral
+0221T01B,0221T01,Teologia,B,2,Artes e humanidades,,,4.0,mediana_area_geral
+0222A01B,0222A01,Arqueologia,B,2,Artes e humanidades,,,4.0,mediana_area_geral
+0222C01B,0222C01,Conservação e restauro,B,2,Artes e humanidades,,,4.0,mediana_area_geral
+0222C01T,0222C01,Conservação e restauro,T,2,Artes e humanidades,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0222H01B,0222H01,História,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0223F01B,0223F01,Filosofia,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L01B,0231L01,Letras alemão,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L02T,0231L02,Letras escrita criativa,T,2,Artes e humanidades,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0231L03B,0231L03,Letras espanhol,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L04B,0231L04,Letras francês,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L05B,0231L05,Letras inglês,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L06B,0231L06,Letras italiano,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L07B,0231L07,Letras japonês,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L08B,0231L08,Letras língua brasileira de sinais,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L09B,0231L09,Letras línguas estrangeiras clássicas,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L10B,0231L10,Letras linguística,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L11B,0231L11,Letras outras línguas estrangeiras modernas,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L12B,0231L12,Letras português,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L13B,0231L13,Letras português alemão,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L14B,0231L14,Letras português espanhol,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L15B,0231L15,Letras português francês,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L16B,0231L16,Letras português inglês,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L17B,0231L17,Letras português italiano,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L18B,0231L18,Letras português japonês,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L19B,0231L19,Letras português língua brasileira de sinais,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L20B,0231L20,Letras português línguas estrangeiras clássicas,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L21B,0231L21,Letras português outras línguas estrangeiras modernas,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0231L22B,0231L22,Letras tradutor e intérprete,B,2,Artes e humanidades,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0288P01B,0288P01,Programas interdisciplinares abrangendo artes e humanidades,B,2,Artes e humanidades,,,4.0,mediana_area_geral
+0311E01B,0311E01,Economia,B,3,"Ciências sociais, comunicação e informação",3000.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0312A01B,0312A01,Antropologia,B,3,"Ciências sociais, comunicação e informação",2400.0,"Resolução CNE/CES nº 17/2002 (art. 3º) c/c Resolução CNE/CES nº 2/2007 (Anexo, 'Ciências Sociais')",4.0,anexo_dcn
+0312C01B,0312C01,Ciência política,B,3,"Ciências sociais, comunicação e informação",2400.0,"Resolução CNE/CES nº 17/2002 (art. 3º) c/c Resolução CNE/CES nº 2/2007 (Anexo, 'Ciências Sociais')",4.0,anexo_dcn
+0312C02B,0312C02,Ciências sociais,B,3,"Ciências sociais, comunicação e informação",2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0312G01B,0312G01,Geografia,B,3,"Ciências sociais, comunicação e informação",2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0312R01B,0312R01,Relações internacionais,B,3,"Ciências sociais, comunicação e informação",,Sem norma nacional que defina a carga horária mínima,4.0,mediana_area_geral
+0312S01B,0312S01,Sociologia,B,3,"Ciências sociais, comunicação e informação",2400.0,"Resolução CNE/CES nº 17/2002 (art. 3º) c/c Resolução CNE/CES nº 2/2007 (Anexo, 'Ciências Sociais')",4.0,anexo_dcn
+0313P01B,0313P01,Psicologia,B,3,"Ciências sociais, comunicação e informação",4000.0,Resolução CNE/CES nº 2/2007 (Anexo),5.0,anexo_dcn
+0321C01B,0321C01,Comunicação social,B,3,"Ciências sociais, comunicação e informação",2700.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Comunicação Social')",4.0,anexo_dcn
+0321J01B,0321J01,Jornalismo,B,3,"Ciências sociais, comunicação e informação",3000.0,Resolução CNE/CES nº 1/2013,4.0,anexo_dcn
+0321P01B,0321P01,Produção editorial,B,3,"Ciências sociais, comunicação e informação",,,4.0,mediana_area_geral
+0321R01B,0321R01,"Rádio, TV e internet",B,3,"Ciências sociais, comunicação e informação",2700.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Comunicação Social')",4.0,ch_800_teto
+0322A01B,0322A01,Arquivologia,B,3,"Ciências sociais, comunicação e informação",2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0322B01B,0322B01,Biblioteconomia,B,3,"Ciências sociais, comunicação e informação",2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0322G01B,0322G01,Gestão da informação,B,3,"Ciências sociais, comunicação e informação",,,4.0,mediana_area_geral
+0322M01B,0322M01,Museologia,B,3,"Ciências sociais, comunicação e informação",2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0388P01B,0388P01,"Programas interdisciplinares abrangendo ciências sociais, comunicação e informação",B,3,"Ciências sociais, comunicação e informação",,,4.0,mediana_area_geral
+0411C01B,0411C01,Contabilidade,B,4,"Negócios, administração e direito",3000.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0411G01T,0411G01,Gestão fiscal e tributária,T,4,"Negócios, administração e direito",,,2.0,mediana_area_geral
+0412G01B,0412G01,Gestão financeira,B,4,"Negócios, administração e direito",,,4.0,mediana_area_geral
+0412G01T,0412G01,Gestão financeira,T,4,"Negócios, administração e direito",1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0412S01T,0412S01,Seguros,T,4,"Negócios, administração e direito",,,2.0,mediana_area_geral
+0413A01B,0413A01,Administração,B,4,"Negócios, administração e direito",3000.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0413A02B,0413A02,Administração pública,B,4,"Negócios, administração e direito",3000.0,Resolução CNE/CES nº 1/2014 (art. 11),4.0,ch_800_teto
+0413C01B,0413C01,Comércio exterior,B,4,"Negócios, administração e direito",,,4.0,mediana_area_geral
+0413C01T,0413C01,Comércio exterior,T,4,"Negócios, administração e direito",1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0413E01B,0413E01,Empreendedorismo,B,4,"Negócios, administração e direito",,,4.0,mediana_area_geral
+0413G01T,0413G01,Gestão da produção,T,4,"Negócios, administração e direito",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0413G02T,0413G02,Gestão da qualidade,T,4,"Negócios, administração e direito",1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,anexo_dcn
+0413G03B,0413G03,Gestão da saúde,B,4,"Negócios, administração e direito",,,4.0,mediana_area_geral
+0413G04B,0413G04,Gestão de cooperativas,B,4,"Negócios, administração e direito",,,4.0,mediana_area_geral
+0413G04T,0413G04,Gestão de cooperativas,T,4,"Negócios, administração e direito",1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,anexo_dcn
+0413G05T,0413G05,Gestão de negócios,T,4,"Negócios, administração e direito",1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Processos Gerenciais",2.0,anexo_dcn
+0413G06B,0413G06,Gestão de negócios internacionais,B,4,"Negócios, administração e direito",,,4.0,mediana_area_geral
+0413G07T,0413G07,Gestão de pessoas,T,4,"Negócios, administração e direito",1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0413G08T,0413G08,Gestão de serviços,T,4,"Negócios, administração e direito",,"Grau T por equivalência de perfil (UFAM, Administração Universitária: 2.100 h, 3 anos, autorização 2001); sem norma ou PPC localizado",2.0,mediana_area_geral
+0413G09B,0413G09,Gestão do agronegócio,B,4,"Negócios, administração e direito",,,4.0,mediana_area_geral
+0413G09T,0413G09,Gestão do agronegócio,T,4,"Negócios, administração e direito",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,anexo_dcn
+0413G10T,0413G10,Gestão estratégica,T,4,"Negócios, administração e direito",,,2.0,mediana_area_geral
+0413G11T,0413G11,Gestão hospitalar,T,4,"Negócios, administração e direito",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,anexo_dcn
+0413G12B,0413G12,Gestão pública,B,4,"Negócios, administração e direito",,,4.0,mediana_area_geral
+0413G12T,0413G12,Gestão pública,T,4,"Negócios, administração e direito",1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0413L01T,0413L01,Logística,T,4,"Negócios, administração e direito",1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,anexo_dcn
+0414M01T,0414M01,Marketing,T,4,"Negócios, administração e direito",1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0414P01B,0414P01,Publicidade e propaganda,B,4,"Negócios, administração e direito",2700.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Comunicação Social')",4.0,anexo_dcn
+0414R01B,0414R01,Relações públicas,B,4,"Negócios, administração e direito",2700.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Comunicação Social')",4.0,anexo_dcn
+0414R01T,0414R01,Relações públicas,T,4,"Negócios, administração e direito",1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Comunicação Institucional",2.0,ch_800_teto
+0415S01B,0415S01,Secretariado,B,4,"Negócios, administração e direito",2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0415S01T,0415S01,Secretariado,T,4,"Negócios, administração e direito",1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Secretariado",2.0,ch_800_teto
+0416G01T,0416G01,Gestão comercial,T,4,"Negócios, administração e direito",1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0416N01B,0416N01,Negócios imobiliários,B,4,"Negócios, administração e direito",,,4.0,mediana_area_geral
+0416N01T,0416N01,Negócios imobiliários,T,4,"Negócios, administração e direito",1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0421D01B,0421D01,Direito,B,4,"Negócios, administração e direito",3700.0,Resolução CNE/CES nº 2/2007 (Anexo),5.0,anexo_dcn
+0421M01T,0421M01,Mediação,T,4,"Negócios, administração e direito",,,2.0,mediana_area_geral
+0421S01T,0421S01,Serviços jurídicos e cartoriais,T,4,"Negócios, administração e direito",,,2.0,mediana_area_geral
+0488P01B,0488P01,"Programas interdisciplinares abrangendo negócios, administração e direito",B,4,"Negócios, administração e direito",,,4.0,mediana_area_geral
+0511B01B,0511B01,Biologia,B,5,"Ciências naturais, matemática e estatística",3200.0,Resolução CNE/CES nº 4/2009,4.0,anexo_dcn
+0512B01B,0512B01,Bioquímica,B,5,"Ciências naturais, matemática e estatística",,,4.0,mediana_area_geral
+0512B02B,0512B02,Biotecnologia,B,5,"Ciências naturais, matemática e estatística",3200.0,Analogia ao bacharelado de Ciências Biológicas (Resolução CNE/CES nº 4/2009),4.0,ch_800_teto
+0512B02T,0512B02,Biotecnologia,T,5,"Ciências naturais, matemática e estatística",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0512T01T,0512T01,Toxicologia,T,5,"Ciências naturais, matemática e estatística",,,3.0,anexo_dcn
+0521C01B,0521C01,Ciências ambientais,B,5,"Ciências naturais, matemática e estatística",,,4.0,mediana_area_geral
+0521E01B,0521E01,Ecologia,B,5,"Ciências naturais, matemática e estatística",,,4.0,mediana_area_geral
+0531Q01B,0531Q01,Química,B,5,"Ciências naturais, matemática e estatística",2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0531Q02B,0531Q02,Química industrial e tecnológica,B,5,"Ciências naturais, matemática e estatística",,,4.0,mediana_area_geral
+0531Q02T,0531Q02,Química industrial e tecnológica,T,5,"Ciências naturais, matemática e estatística",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Cosméticos e Processos Químicos",3.0,ch_800_teto
+0532G01B,0532G01,Geofísica,B,5,"Ciências naturais, matemática e estatística",,,4.0,mediana_area_geral
+0532G02B,0532G02,Geologia,B,5,"Ciências naturais, matemática e estatística",3600.0,Resolução CNE/CES nº 2/2007 (Anexo),5.0,ch_800_teto
+0532G03T,0532G03,Geoprocessamento,T,5,"Ciências naturais, matemática e estatística",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,anexo_dcn
+0532M01B,0532M01,Meteorologia,B,5,"Ciências naturais, matemática e estatística",3000.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0532O01B,0532O01,Oceanografia,B,5,"Ciências naturais, matemática e estatística",3000.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,ch_800_teto
+0533A01B,0533A01,Astronomia,B,5,"Ciências naturais, matemática e estatística",,,4.0,mediana_area_geral
+0533F01B,0533F01,Física,B,5,"Ciências naturais, matemática e estatística",2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0533F02B,0533F02,Física aplicada,B,5,"Ciências naturais, matemática e estatística",2400.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Física'; por equivalência de denominação)",4.0,ch_800_teto
+0533F03B,0533F03,Física médica,B,5,"Ciências naturais, matemática e estatística",2400.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Física'; por equivalência de denominação)",4.0,ch_800_teto
+0541M01B,0541M01,Matemática,B,5,"Ciências naturais, matemática e estatística",2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0541M02B,0541M02,Matemática aplicada e computacional,B,5,"Ciências naturais, matemática e estatística",2400.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Matemática'; por equivalência de denominação)",4.0,ch_800_teto
+0542C01B,0542C01,Ciências atuariais,B,5,"Ciências naturais, matemática e estatística",,,4.0,mediana_area_geral
+0542E01B,0542E01,Estatística,B,5,"Ciências naturais, matemática e estatística",3000.0,"Resolução CNE/CES nº 2/2007 (Anexo); DCN: Parecer CNE/CES nº 1/2026, homologado em 10/11/2026",4.0,anexo_dcn
+0588P01B,0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística",B,5,"Ciências naturais, matemática e estatística",,,4.0,mediana_area_geral
+0612B01T,0612B01,Banco de dados,T,6,Computação e Tecnologias da Informação e Comunicação (TIC),2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0612D01T,0612D01,Defesa cibernética,T,6,Computação e Tecnologias da Informação e Comunicação (TIC),,,3.0,mediana_area_geral
+0612G01T,0612G01,Gestão da tecnologia da informação,T,6,Computação e Tecnologias da Informação e Comunicação (TIC),2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0612R01T,0612R01,Redes de computadores,T,6,Computação e Tecnologias da Informação e Comunicação (TIC),2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.5,anexo_dcn
+0612S01T,0612S01,Segurança da informação,T,6,Computação e Tecnologias da Informação e Comunicação (TIC),2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.5,anexo_dcn
+0613C01B,0613C01,Ciência da computação,B,6,Computação e Tecnologias da Informação e Comunicação (TIC),3200.0,"Resolução CNE/CES nº 5/2016, art. 11, II",4.0,anexo_dcn
+0613E01B,0613E01,Engenharia de software,B,6,Computação e Tecnologias da Informação e Comunicação (TIC),3200.0,"Resolução CNE/CES nº 5/2016, art. 11, II",4.0,anexo_dcn
+0613I01B,0613I01,Inteligência artificial,B,6,Computação e Tecnologias da Informação e Comunicação (TIC),3000.0,"DCN de Estatística por equivalência (Parecer CNE/CES nº 1/2026, homologado em 10/11/2026)",4.0,ch_800_teto
+0613I02T,0613I02,Internet das coisas,T,6,Computação e Tecnologias da Informação e Comunicação (TIC),2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0613S01B,0613S01,Sistemas de informação,B,6,Computação e Tecnologias da Informação e Comunicação (TIC),3000.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Sistema de Informação')",4.0,anexo_dcn
+0613S01T,0613S01,Sistemas de informação,T,6,Computação e Tecnologias da Informação e Comunicação (TIC),,,3.0,mediana_area_geral
+0613S02T,0613S02,Sistemas para internet,T,6,Computação e Tecnologias da Informação e Comunicação (TIC),2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.5,anexo_dcn
+0681A01T,0681A01,Agrocomputação,T,6,Computação e Tecnologias da Informação e Comunicação (TIC),2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0681C01B,0681C01,Ciência de dados,B,6,Computação e Tecnologias da Informação e Comunicação (TIC),3000.0,"DCN de Estatística por equivalência (Parecer CNE/CES nº 1/2026, homologado em 10/11/2026)",4.0,ch_800_teto
+0681C01T,0681C01,Ciência de dados,T,6,Computação e Tecnologias da Informação e Comunicação (TIC),,,3.0,mediana_area_geral
+0681C02B,0681C02,Computação e Tecnologias da Informação e Comunicação (TIC) em biociências e saúde,B,6,Computação e Tecnologias da Informação e Comunicação (TIC),,,4.0,mediana_area_geral
+0681C02T,0681C02,Computação e Tecnologias da Informação e Comunicação (TIC) em biociências e saúde,T,6,Computação e Tecnologias da Informação e Comunicação (TIC),,,3.0,mediana_area_geral
+0681C03B,0681C03,Criação digital,B,6,Computação e Tecnologias da Informação e Comunicação (TIC),,,4.0,mediana_area_geral
+0681J01T,0681J01,Jogos digitais,T,6,Computação e Tecnologias da Informação e Comunicação (TIC),2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0688P01B,0688P01,Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC),B,6,Computação e Tecnologias da Informação e Comunicação (TIC),,,4.0,mediana_area_geral
+0710E01B,0710E01,Engenharia,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0711B01T,0711B01,Biocombustíveis,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0711E01B,0711E01,Engenharia bioquímica,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0711E02B,0711E02,Engenharia de bioprocessos,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0711E03B,0711E03,Engenharia de biotecnologia,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0711E04B,0711E04,Engenharia de nanotecnologia,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,ch_800_teto
+0711E05B,0711E05,Engenharia química,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0712E01B,0712E01,Engenharia ambiental,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0712E02B,0712E02,Engenharia ambiental e sanitária,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0712G01B,0712G01,Gestão ambiental,B,7,"Engenharia, produção e construção",,,5.0,mediana_area_geral
+0712G01T,0712G01,Gestão ambiental,T,7,"Engenharia, produção e construção",1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,anexo_dcn
+0712G02T,0712G02,Gestão de resíduos,T,7,"Engenharia, produção e construção",1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0712S01T,0712S01,Saneamento ambiental,T,7,"Engenharia, produção e construção",1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,anexo_dcn
+0713E01T,0713E01,Eletrotécnica industrial,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,anexo_dcn
+0713E02T,0713E02,Energias renováveis,T,7,"Engenharia, produção e construção",2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0713E03B,0713E03,Engenharia bioenergética,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,ch_800_teto
+0713E04B,0713E04,Engenharia de energia,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0713E05B,0713E05,Engenharia elétrica,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0713E06B,0713E06,Engenharia nuclear,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0713R01T,0713R01,Refrigeração e climatização,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0713S01T,0713S01,Sistemas elétricos,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0714A01T,0714A01,Automação industrial,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,anexo_dcn
+0714E01T,0714E01,Eletrônica industrial,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,anexo_dcn
+0714E02B,0714E02,Engenharia acústica,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0714E03B,0714E03,Engenharia biomédica,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0714E04B,0714E04,Engenharia de computação,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0714E05B,0714E05,Engenharia de controle e automação,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0714E06B,0714E06,Engenharia de informação,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0714E07B,0714E07,Engenharia de telecomunicações,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0714E08B,0714E08,Engenharia eletrônica,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0714E09B,0714E09,Engenharia mecatrônica,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0714G01T,0714G01,Gestão de telecomunicações,T,7,"Engenharia, produção e construção",,,3.0,mediana_area_geral
+0714M01T,0714M01,Mecatrônica industrial,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,anexo_dcn
+0714R01T,0714R01,Redes de telecomunicações,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0714S01T,0714S01,Sistemas biomédicos,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0714S02T,0714S02,Sistemas de telecomunicações,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,anexo_dcn
+0714S03T,0714S03,Sistemas embarcados,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0714T01T,0714T01,Telemática,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0715E01B,0715E01,Engenharia física,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0715E02B,0715E02,Engenharia mecânica,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0715E03B,0715E03,Engenharia metalúrgica,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0715F01T,0715F01,Fabricação mecânica,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,anexo_dcn
+0715M01T,0715M01,Manutenção industrial,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,anexo_dcn
+0715M02T,0715M02,Mecânica de precisão,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0715P01T,0715P01,Processos metalúrgicos,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0715S01T,0715S01,Soldagem,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0716C01T,0716C01,Construção naval,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0716E01B,0716E01,Engenharia aeroespacial,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0716E02B,0716E02,Engenharia aeronáutica,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0716E03B,0716E03,Engenharia automotiva,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0716E04B,0716E04,Engenharia ferroviária e metroviária,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0716E05B,0716E05,Engenharia naval,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0716M01T,0716M01,Manutenção de aeronaves,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0716S01T,0716S01,Sistemas automotivos,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0716S02T,0716S02,Sistemas de navegação fluvial,T,7,"Engenharia, produção e construção",1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0721A01B,0721A01,Alimentos,B,7,"Engenharia, produção e construção",,,5.0,mediana_area_geral
+0721A01T,0721A01,Alimentos,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0721E01B,0721E01,Engenharia de alimentos,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0721L01B,0721L01,Laticínios,B,7,"Engenharia, produção e construção",,,5.0,mediana_area_geral
+0721L01T,0721L01,Laticínios,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0721P01T,0721P01,Processamento de carnes,T,7,"Engenharia, produção e construção",,,3.0,mediana_area_geral
+0721P02T,0721P02,Produção de cachaça,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0721P03T,0721P03,Produção sucroalcooleira,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,anexo_dcn
+0721P04T,0721P04,Produção de cerveja,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0722C01T,0722C01,Cerâmica,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0722C02T,0722C02,Ciências dos materiais,T,7,"Engenharia, produção e construção",,,3.0,mediana_area_geral
+0722E01B,0722E01,Engenharia de materiais,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0722P01T,0722P01,Papel e celulose,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0722P02T,0722P02,Polímeros,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0722P03T,0722P03,Produção joalheira,T,7,"Engenharia, produção e construção",2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0722P04T,0722P04,Produção moveleira,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0723E01B,0723E01,Engenharia têxtil,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0723P01T,0723P01,Produção de vestuário,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0723P02T,0723P02,Produção têxtil,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0724E01B,0724E01,Engenharia de minas,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0724E02B,0724E02,Engenharia de petróleo,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0724M01T,0724M01,Mineração,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,anexo_dcn
+0724P01T,0724P01,Petróleo e gás,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0724R01T,0724R01,Rochas ornamentais,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0725E01B,0725E01,Engenharia de manufatura,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,ch_800_teto
+0725E02B,0725E02,Engenharia de produção,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0725E03B,0725E03,Engenharia industrial,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0725P01T,0725P01,Produção gráfica,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0725P02T,0725P02,Produção industrial,T,7,"Engenharia, produção e construção",,,3.0,mediana_area_geral
+0731A01T,0731A01,Agrimensura,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0731A02B,0731A02,Arquitetura e urbanismo,B,7,"Engenharia, produção e construção",3600.0,Resolução CNE/CES nº 1/2025,5.0,anexo_dcn
+0731E01B,0731E01,Engenharia cartográfica,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0731E02B,0731E02,Engenharia de agrimensura,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0731E03B,0731E03,Engenharia de agrimensura e cartográfica,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0732C01T,0732C01,Construção de edifícios,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,anexo_dcn
+0732C02T,0732C02,Controle de obras,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0732E01B,0732E01,Engenharia civil,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0732E02B,0732E02,Engenharia de recursos hídricos,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0732E03B,0732E03,Engenharia de transportes,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0732E04B,0732E04,Engenharia portuária,B,7,"Engenharia, produção e construção",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,ch_800_teto
+0732E05T,0732E05,Estradas,T,7,"Engenharia, produção e construção",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0732G01T,0732G01,Gestão de recursos hídricos,T,7,"Engenharia, produção e construção",1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0732M01T,0732M01,Material de construção,T,7,"Engenharia, produção e construção",,,3.0,mediana_area_geral
+0788P01B,0788P01,"Programas interdisciplinares abrangendo engenharia, produção e construção",B,7,"Engenharia, produção e construção",,,5.0,mediana_area_geral
+0811A01B,0811A01,Agroecologia,B,8,"Agricultura, silvicultura, pesca e veterinária",,,5.0,mediana_area_geral
+0811A01T,0811A01,Agroecologia,T,8,"Agricultura, silvicultura, pesca e veterinária",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0811A02B,0811A02,Agroindústria,B,8,"Agricultura, silvicultura, pesca e veterinária",,,5.0,mediana_area_geral
+0811A02T,0811A02,Agroindústria,T,8,"Agricultura, silvicultura, pesca e veterinária",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0811A04B,0811A04,Agronomia,B,8,"Agricultura, silvicultura, pesca e veterinária",3600.0,Resolução CNE/CES nº 2/2007 (Anexo),5.0,anexo_dcn
+0811A05T,0811A05,Agropecuária,T,8,"Agricultura, silvicultura, pesca e veterinária",2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Apicultura e Meliponicultura",3.0,ch_800_teto
+0811C01T,0811C01,Cafeicultura,T,8,"Agricultura, silvicultura, pesca e veterinária",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0811E01B,0811E01,Engenharia agrícola,B,8,"Agricultura, silvicultura, pesca e veterinária",3600.0,Resolução CNE/CES nº 2/2007 (Anexo),5.0,anexo_dcn
+0811E02B,0811E02,Engenharia de biossistemas,B,8,"Agricultura, silvicultura, pesca e veterinária",3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",5.0,anexo_dcn
+0811F01T,0811F01,Fruticultura,T,8,"Agricultura, silvicultura, pesca e veterinária",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,anexo_dcn
+0811I01T,0811I01,Irrigação e drenagem,T,8,"Agricultura, silvicultura, pesca e veterinária",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0811M01T,0811M01,Manejo da produção agrícola,T,8,"Agricultura, silvicultura, pesca e veterinária",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Produção de Grãos",3.0,ch_800_teto
+0811V01B,0811V01,Viticultura e enologia,B,8,"Agricultura, silvicultura, pesca e veterinária",,,5.0,mediana_area_geral
+0811V01T,0811V01,Viticultura e enologia,T,8,"Agricultura, silvicultura, pesca e veterinária",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0811Z01B,0811Z01,Zootecnia,B,8,"Agricultura, silvicultura, pesca e veterinária",3600.0,Resolução CNE/CES nº 2/2007 (Anexo),5.0,anexo_dcn
+0812H01T,0812H01,Horticultura,T,8,"Agricultura, silvicultura, pesca e veterinária",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0821E01B,0821E01,Engenharia florestal,B,8,"Agricultura, silvicultura, pesca e veterinária",3600.0,Resolução CNE/CES nº 2/2007 (Anexo),5.0,anexo_dcn
+0821S01T,0821S01,Silvicultura,T,8,"Agricultura, silvicultura, pesca e veterinária",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0831A01B,0831A01,Aquicultura,B,8,"Agricultura, silvicultura, pesca e veterinária",,,5.0,mediana_area_geral
+0831A01T,0831A01,Aquicultura,T,8,"Agricultura, silvicultura, pesca e veterinária",2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0831E01B,0831E01,Engenharia de pesca,B,8,"Agricultura, silvicultura, pesca e veterinária",3600.0,Resolução CNE/CES nº 2/2007 (Anexo),5.0,anexo_dcn
+0831P01T,0831P01,Produção pesqueira,T,8,"Agricultura, silvicultura, pesca e veterinária",2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+0841M01B,0841M01,Medicina veterinária,B,8,"Agricultura, silvicultura, pesca e veterinária",4000.0,Resolução CNE/CES nº 2/2007 (Anexo),5.0,anexo_dcn
+0888P01B,0888P01,"Programas interdisciplinares abrangendo agricultura, silvicultura, pesca e veterinária",B,8,"Agricultura, silvicultura, pesca e veterinária",,,5.0,mediana_area_geral
+0911O01B,0911O01,Odontologia,B,9,Saúde e bem-estar,4000.0,Resolução CNE/CES nº 2/2007 (Anexo),5.0,anexo_dcn
+0912M01B,0912M01,Medicina,B,9,Saúde e bem-estar,7200.0,Resolução CNE/CES nº 3/2025,6.0,anexo_dcn
+0913E01B,0913E01,Enfermagem,B,9,Saúde e bem-estar,4000.0,Resolução CNE/CES nº 1/2026,5.0,anexo_dcn
+0914A01T,0914A01,Análises clínicas e toxicológicas,T,9,Saúde e bem-estar,,,3.0,mediana_area_geral
+0914B01B,0914B01,Biomedicina,B,9,Saúde e bem-estar,3200.0,Resolução CNE/CES nº 4/2009,4.0,anexo_dcn
+0914O01T,0914O01,Oftálmica,T,9,Saúde e bem-estar,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,anexo_dcn
+0914O02B,0914O02,Optometria,B,9,Saúde e bem-estar,,,4.0,mediana_area_geral
+0914O02T,0914O02,Optometria,T,9,Saúde e bem-estar,,,3.0,mediana_area_geral
+0914P01T,0914P01,Prótese e órtese,T,9,Saúde e bem-estar,,,3.0,mediana_area_geral
+0914R01T,0914R01,Radiologia,T,9,Saúde e bem-estar,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,anexo_dcn
+0915E01B,0915E01,Educação física,B,9,Saúde e bem-estar,3200.0,Resolução CNE/CES nº 4/2009 / Resolução CNE/CES nº 6/2018,4.0,anexo_dcn
+0915F01B,0915F01,Fisioterapia,B,9,Saúde e bem-estar,4000.0,Resolução CNE/CES nº 4/2009,5.0,anexo_dcn
+0915F02B,0915F02,Fonoaudiologia,B,9,Saúde e bem-estar,3200.0,Resolução CNE/CES nº 4/2009,4.0,anexo_dcn
+0915N01B,0915N01,Nutrição,B,9,Saúde e bem-estar,3200.0,Resolução CNE/CES nº 4/2009,4.0,anexo_dcn
+0915P01T,0915P01,Podologia,T,9,Saúde e bem-estar,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+0915T01B,0915T01,Terapia ocupacional,B,9,Saúde e bem-estar,3200.0,Resolução CNE/CES nº 4/2009,4.0,anexo_dcn
+0916F01B,0916F01,Farmácia,B,9,Saúde e bem-estar,4000.0,Resolução CNE/CES nº 4/2009,5.0,anexo_dcn
+0917M01B,0917M01,Musicoterapia,B,9,Saúde e bem-estar,,,4.0,mediana_area_geral
+0917P01B,0917P01,Práticas integrativas,B,9,Saúde e bem-estar,,,4.0,mediana_area_geral
+0917P01T,0917P01,Práticas integrativas,T,9,Saúde e bem-estar,,,3.0,mediana_area_geral
+0918S01B,0918S01,Saúde coletiva,B,9,Saúde e bem-estar,3200.0,"Resolução CNE/CES nº 2/2022, art. 28",4.0,ch_800_teto
+0918S02B,0918S02,Saúde pública,B,9,Saúde e bem-estar,3200.0,"Resolução CNE/CES nº 2/2022, art. 28 (por equivalência: Saúde Coletiva)",4.0,ch_800_teto
+0921G01B,0921G01,Gerontologia,B,9,Saúde e bem-estar,,,4.0,mediana_area_geral
+0923S01B,0923S01,Serviço social,B,9,Saúde e bem-estar,3000.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+0988P01B,0988P01,Programas interdisciplinares abrangendo saúde e bem-estar,B,9,Saúde e bem-estar,,,4.0,mediana_area_geral
+1011E01B,1011E01,Economia doméstica,B,10,Serviços,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+1012E01T,1012E01,Estética e cosmética,T,10,Serviços,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+1013G01B,1013G01,Gastronomia,B,10,Serviços,,,4.0,mediana_area_geral
+1013G01T,1013G01,Gastronomia,T,10,Serviços,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+1014F01T,1014F01,Formação de técnicos e treinadores esportivos,T,10,Serviços,,,2.0,mediana_area_geral
+1014G01T,1014G01,Gestão desportiva e de lazer,T,10,Serviços,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+1015E01T,1015E01,Eventos,T,10,Serviços,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,anexo_dcn
+1015H01B,1015H01,Hotelaria,B,10,Serviços,,,4.0,mediana_area_geral
+1015H01T,1015H01,Hotelaria,T,10,Serviços,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+1015T01B,1015T01,Turismo,B,10,Serviços,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),4.0,anexo_dcn
+1015T01T,1015T01,Turismo,T,10,Serviços,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Gestão de Turismo",2.0,ch_800_teto
+1022S01T,1022S01,Segurança no trabalho,T,10,Serviços,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+1031C01B,1031C01,Ciências militares,B,10,Serviços,,,4.0,mediana_area_geral
+1031C01T,1031C01,Ciências militares,T,10,Serviços,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: cursos militares (Artilharia, Cavalaria, Infantaria e demais)",3.0,ch_800_teto
+1032I01T,1032I01,Investigação e perícia,T,10,Serviços,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+1032S01T,1032S01,Segurança no trânsito,T,10,Serviços,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+1032S02T,1032S02,Segurança privada,T,10,Serviços,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+1032S03B,1032S03,Segurança pública,B,10,Serviços,,,4.0,mediana_area_geral
+1032S03T,1032S03,Segurança pública,T,10,Serviços,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+1032S04T,1032S04,Serviços penais,T,10,Serviços,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+1041C01B,1041C01,Ciências aeronáuticas,B,10,Serviços,2500.0,Resolução CNE/CES nº 3/2018 (art. 10),4.0,ch_800_teto
+1041G01T,1041G01,Gestão portuária,T,10,Serviços,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",3.0,ch_800_teto
+1041T01T,1041T01,Transporte aéreo,T,10,Serviços,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,ch_800_teto
+1041T02T,1041T02,Transporte terrestre,T,10,Serviços,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",2.0,anexo_dcn
+1088P01B,1088P01,Programas interdisciplinares abrangendo serviços,B,10,Serviços,,,4.0,mediana_area_geral

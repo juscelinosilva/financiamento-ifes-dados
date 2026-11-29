@@ -1,0 +1,24 @@
+id_cine,rotulo_cine_brasil,grau,id_cine_grau,situacao,carga_horaria_minima_normativa_h,norma,id_origem_grau,origem_grau,n_cursos_censo_2024,n_ies_censo_2024,primeiro_ano_censo,ultimo_ano_censo
+0011A10,ABI Serviços,N,0011A10N,historico_inativo,,,7,neutro_abi,0,0,2014,2016
+0114E01,Economia doméstica formação de professor,L,0114E01L,historico_inativo,3200.0,Resolução CNE/CP nº 4/2024,2,rotulo_formacao_professor,0,0,2009,2017
+0114E08,Estatística formação de professor,L,0114E08L,historico_inativo,3200.0,Resolução CNE/CP nº 4/2024,2,rotulo_formacao_professor,0,0,2009,2012
+0115L21,Letras tradutor e intérprete formação de professor,L,0115L21L,historico_inativo,3200.0,Resolução CNE/CP nº 4/2024,2,rotulo_formacao_professor,0,0,2010,2014
+0221T01,Teologia,B,0221T01B,historico_inativo,,,4,ppc,0,0,2009,2014
+0412G01,Gestão financeira,T,0412G01T,historico_inativo,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1,norma,0,0,2014,2022
+0413G08,Gestão de serviços,T,0413G08T,historico_inativo,,"Grau T por equivalência de perfil (UFAM, Administração Universitária: 2.100 h, 3 anos, autorização 2001); sem norma ou PPC localizado",3,equivalencia,0,0,2011,2018
+0710E01,Engenharia,B,0710E01B,historico_inativo,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1,norma,0,0,2009,2023
+0711B01,Biocombustíveis,T,0711B01T,historico_inativo,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1,norma,0,0,2009,2018
+0713E01,Eletrotécnica industrial,T,0713E01T,historico_inativo,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1,norma,0,0,2009,2023
+0713R01,Refrigeração e climatização,T,0713R01T,historico_inativo,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1,norma,0,0,2009,2017
+0713S01,Sistemas elétricos,T,0713S01T,historico_inativo,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1,norma,0,0,2009,2010
+0714M01,Mecatrônica industrial,T,0714M01T,historico_inativo,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1,norma,0,0,2009,2023
+0715M02,Mecânica de precisão,T,0715M02T,historico_inativo,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1,norma,0,0,2009,2017
+0721L01,Laticínios,T,0721L01T,historico_inativo,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1,norma,0,0,2009,2014
+0721P01,Processamento de carnes,T,0721P01T,historico_inativo,,,6,censo_historico,0,0,2009,2013
+0722P04,Produção moveleira,T,0722P04T,historico_inativo,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1,norma,0,0,2009,2016
+0725P02,Produção industrial,T,0725P02T,historico_inativo,,"Grau T pelo Censo (tipo_grau_academico = 3), curso Gestão da Manufatura (UTFPR, 2010-2016); sem norma de carga horária localizada",6,censo_historico,0,0,2010,2016
+0732C01,Construção de edifícios,T,0732C01T,historico_inativo,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1,norma,0,0,2009,2023
+0732M01,Material de construção,T,0732M01T,historico_inativo,,,6,censo_historico,0,0,2009,2015
+0811V01,Viticultura e enologia,T,0811V01T,historico_inativo,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1,norma,0,0,2009,2017
+0812H01,Horticultura,T,0812H01T,historico_inativo,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1,norma,0,0,2009,2015
+1011E01,Economia doméstica,B,1011E01B,historico_inativo,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1,norma,0,0,2009,2023

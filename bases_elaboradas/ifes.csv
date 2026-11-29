@@ -1,0 +1,72 @@
+id_ies,sigla_ies,nome_ies,id_uo,id_municipio_sede,nome_municipio_sede,sede_capital,uf_sede,regiao_sede
+12,FURG,Universidade Federal do Rio Grande,26273,4315602,Rio Grande,0,RS,Sul
+4925,UFABC,Universidade Federal do ABC,26352,3547809,Santo André,0,SP,Sudeste
+549,UFAC,Universidade Federal do Acre,26275,1200401,Rio Branco,1,AC,Norte
+577,UFAL,Universidade Federal de Alagoas,26231,2704302,Maceió,1,AL,Nordeste
+4,UFAM,Universidade Federal do Amazonas,26270,1302603,Manaus,1,AM,Norte
+25275,UFAPE,Universidade Federal do Agreste de Pernambuco,26456,2606002,Garanhuns,0,PE,Nordeste
+578,UFBA,Universidade Federal da Bahia,26232,2927408,Salvador,1,BA,Nordeste
+583,UFC,Universidade Federal do Ceará,26233,2304400,Fortaleza,1,CE,Nordeste
+18759,UFCA,Universidade Federal do Cariri,26449,2307304,Juazeiro do Norte,0,CE,Nordeste
+25274,UFCAT,Universidade Federal de Catalão,26452,5205109,Catalão,0,GO,Centro-Oeste
+2564,UFCG,Universidade Federal de Campina Grande,26252,2504009,Campina Grande,0,PB,Nordeste
+594,UFCIMG,Universidade Federal de Ciência e Inovação de Minas Gerais,26257,3106200,Belo Horizonte,1,MG,Sudeste
+593,UFCIRJ,Universidade Federal de Ciência e Inovação do Rio de Janeiro,26256,3304557,Rio de Janeiro,1,RJ,Sudeste
+717,UFCSPA,Universidade Federal de Ciências da Saúde de Porto Alegre,26284,4314902,Porto Alegre,1,RS,Sul
+25277,UFDPar,Universidade Federal do Delta do Parnaíba,26455,2207702,Parnaíba,0,PI,Nordeste
+589,UFERSA,Universidade Federal Rural do Semi-Árido,26264,2408003,Mossoró,0,RN,Nordeste
+573,UFES,Universidade Federal do Espírito Santo,26234,3205309,Vitória,1,ES,Sudeste
+572,UFF,Universidade Federal Fluminense,26236,3303302,Niterói,0,RJ,Sudeste
+15121,UFFS,Universidade Federal da Fronteira Sul,26440,4204202,Chapecó,0,SC,Sul
+584,UFG,Universidade Federal de Goiás,26235,5208707,Goiânia,1,GO,Centro-Oeste
+4504,UFGD,Universidade Federal da Grande Dourados,26350,5003702,Dourados,0,MS,Centro-Oeste
+25282,UFJ,Universidade Federal de Jataí,26453,5211909,Jataí,0,GO,Centro-Oeste
+576,UFJF,Universidade Federal de Juiz de Fora,26237,3136702,Juiz de Fora,0,MG,Sudeste
+592,UFLA,Universidade Federal de Lavras,26263,3138203,Lavras,0,MG,Sudeste
+548,UFMA,Universidade Federal do Maranhão,26272,2111300,São Luís,1,MA,Nordeste
+575,UFMG,Universidade Federal de Minas Gerais,26238,3106200,Belo Horizonte,1,MG,Sudeste
+694,UFMS,Universidade Federal de Mato Grosso do Sul,26283,5002704,Campo Grande,1,MS,Centro-Oeste
+1,UFMT,Universidade Federal de Mato Grosso,26276,5103403,Cuiabá,1,MT,Centro-Oeste
+29118,UFNT,Universidade Federal do Norte do Tocantins,26457,1702109,Araguaína,0,TO,Norte
+18506,UFOB,Universidade Federal do Oeste da Bahia,26447,2903201,Barreiras,0,BA,Nordeste
+6,UFOP,Universidade Federal de Ouro Preto,26277,3146107,Ouro Preto,0,MG,Sudeste
+15059,UFOPA,Universidade Federal do Oeste do Pará,26441,1506807,Santarém,0,PA,Norte
+569,UFPA,Universidade Federal do Pará,26239,1501402,Belém,1,PA,Norte
+579,UFPB,Universidade Federal da Paraíba,26240,2507507,João Pessoa,1,PB,Nordeste
+580,UFPE,Universidade Federal de Pernambuco,26242,2611606,Recife,1,PE,Nordeste
+5,UFPI,Universidade Federal do Piauí,26279,2211001,Teresina,1,PI,Nordeste
+571,UFPR,Universidade Federal do Paraná,26241,4106902,Curitiba,1,PR,Sul
+634,UFPel,Universidade Federal de Pelotas,26278,4314407,Pelotas,0,RS,Sul
+25352,UFR,Universidade Federal de Rondonópolis,26454,5107602,Rondonópolis,0,MT,Centro-Oeste
+590,UFRA,Universidade Federal Rural da Amazônia,26253,1501402,Belém,1,PA,Norte
+4503,UFRB,Universidade Federal do Recôncavo da Bahia,26351,2909802,Cruz das Almas,0,BA,Nordeste
+581,UFRGS,Universidade Federal do Rio Grande do Sul,26244,4314902,Porto Alegre,1,RS,Sul
+586,UFRJ,Universidade Federal do Rio de Janeiro,26245,3304557,Rio de Janeiro,1,RJ,Sudeste
+570,UFRN,Universidade Federal do Rio Grande do Norte,26243,2408102,Natal,1,RN,Nordeste
+587,UFRPE,Universidade Federal Rural de Pernambuco,26248,2611606,Recife,1,PE,Nordeste
+789,UFRR,Universidade Federal de Roraima,26250,1400100,Boa Vista,1,RR,Norte
+574,UFRRJ,Universidade Federal Rural do Rio de Janeiro,26249,3305554,Seropédica,0,RJ,Sudeste
+3,UFS,Universidade Federal de Sergipe,26281,2806701,São Cristóvão,0,SE,Nordeste
+18812,UFSB,Universidade Federal do Sul da Bahia,26450,2914802,Itabuna,0,BA,Nordeste
+585,UFSC,Universidade Federal de Santa Catarina,26246,4205407,Florianópolis,1,SC,Sul
+7,UFSCar,Universidade Federal de São Carlos,26280,3548906,São Carlos,0,SP,Sudeste
+107,UFSJ,Universidade Federal de São João del-Rei,26285,3162500,São João del-Rei,0,MG,Sudeste
+582,UFSM,Universidade Federal de Santa Maria,26247,4316907,Santa Maria,0,RS,Sul
+3849,UFT,Universidade Federal do Tocantins,26251,1721000,Palmas,1,TO,Norte
+597,UFTM,Universidade Federal do Triângulo Mineiro,26254,3170107,Uberaba,0,MG,Sudeste
+17,UFU,Universidade Federal de Uberlândia,26274,3170206,Uberlândia,0,MG,Sudeste
+8,UFV,Universidade Federal de Viçosa,26282,3171303,Viçosa,0,MG,Sudeste
+596,UFVJM,Universidade Federal dos Vales do Jequitinhonha e Mucuri,26255,3121605,Diamantina,0,MG,Sudeste
+595,UNIFAL-MG,Universidade Federal de Alfenas,26260,3101607,Alfenas,0,MG,Sudeste
+830,UNIFAP,Universidade Federal do Amapá,26286,1600303,Macapá,1,AP,Norte
+598,UNIFEI,Universidade Federal de Itajubá,26261,3132404,Itajubá,0,MG,Sudeste
+591,UNIFESP,Universidade Federal de São Paulo,26262,3550308,São Paulo,1,SP,Sudeste
+18440,UNIFESSPA,Universidade Federal do Sul e Sudeste do Pará,26448,1504208,Marabá,0,PA,Norte
+15001,UNILA,Universidade Federal da Integração Latino-Americana,26267,4108304,Foz do Iguaçu,0,PR,Sul
+15497,UNILAB,Universidade da Integração Internacional da Lusofonia Afro-Brasileira,26442,2311603,Redenção,0,CE,Nordeste
+5322,UNIPAMPA,Universidade Federal do Pampa,26266,4301602,Bagé,0,RS,Sul
+699,UNIR,Universidade Federal de Rondônia,26268,1100205,Porto Velho,1,RO,Norte
+693,UNIRIO,Universidade Federal do Estado do Rio de Janeiro,26269,3304557,Rio de Janeiro,1,RJ,Sudeste
+3984,UNIVASF,Universidade Federal do Vale do São Francisco,26230,2611101,Petrolina,1,PE,Nordeste
+588,UTFPR,Universidade Tecnológica Federal do Paraná,26258,4106902,Curitiba,1,PR,Sul
+2,UnB,Universidade de Brasília,26271,5300108,Brasília,1,DF,Centro-Oeste

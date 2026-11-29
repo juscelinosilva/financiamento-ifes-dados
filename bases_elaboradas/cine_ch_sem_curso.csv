@@ -1,0 +1,100 @@
+id_cine,rotulo_cine_brasil,grau,id_cine_grau,situacao,carga_horaria_minima_normativa_h,norma,id_origem_grau,origem_grau,n_cursos_censo_2024,n_ies_censo_2024
+0011A04,"ABI Negócios, administração e direito",N,0011A04N,sem_curso_ifes,,,7.0,neutro_abi,0,0
+0011A08,"ABI Agricultura, silvicultura, pesca e veterinária",N,0011A08N,sem_curso_ifes,,,7.0,neutro_abi,0,0
+0111C01,Ciência da educação,,,sem_curso_ifes,,,,,0,0
+0111P01,Processos escolares,T,0111P01T,sem_curso_ifes,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0115L09,Letras linguística formação de professor,L,0115L09L,sem_curso_ifes,3200.0,Resolução CNE/CP nº 4/2024,2.0,rotulo_formacao_professor,0,0
+0119P01,Programas abrangendo educação em processo de definição da classificação,,,sem_curso_ifes,,,,,0,0
+0211C02,Comunicação assistiva,T,0211C02T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0211F01,Fotografia,T,0211F01T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0299P01,Programas abrangendo artes e humanidades em processo de definição da classificação,,,sem_curso_ifes,,,,,0,0
+0399P01,"Programas abrangendo ciências sociais, comunicação e informação em processo de definição da classificação",,,sem_curso_ifes,,,,,0,0
+0411G01,Gestão fiscal e tributária,T,0411G01T,sem_curso_ifes,,,8.0,inep,0,0
+0412S01,Seguros,T,0412S01T,sem_curso_ifes,,,8.0,inep,0,0
+0413G01,Gestão da produção,T,0413G01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0413G06,Gestão de negócios internacionais,B,0413G06B,sem_curso_ifes,,,8.0,inep,0,0
+0413G07,Gestão de pessoas,T,0413G07T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0413G10,Gestão estratégica,T,0413G10T,sem_curso_ifes,,,8.0,inep,0,0
+0414M01,Marketing,T,0414M01T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0416G01,Gestão comercial,T,0416G01T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0421M01,Mediação,T,0421M01T,sem_curso_ifes,,,8.0,inep,0,0
+0421S01,Serviços jurídicos e cartoriais,T,0421S01T,sem_curso_ifes,,,8.0,inep,0,0
+0499P01,"Programas abrangendo negócios, administração e direito em processo de definição da classificação",,,sem_curso_ifes,,,,,0,0
+0599P01,"Programas abrangendo ciências naturais, matemática e estatística em processo de definição da classificação",,,sem_curso_ifes,,,,,0,0
+0612B01,Banco de dados,T,0612B01T,sem_curso_ifes,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0612D01,Defesa cibernética,T,0612D01T,sem_curso_ifes,,,8.0,inep,0,0
+0612G01,Gestão da tecnologia da informação,T,0612G01T,sem_curso_ifes,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0613I02,Internet das coisas,T,0613I02T,sem_curso_ifes,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0619P01,Programas abrangendo Computação e Tecnologias da Informação e Comunicação (TIC) em processo de definição da classificação,,,sem_curso_ifes,,,,,0,0
+0681A01,Agrocomputação,T,0681A01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0681J01,Jogos digitais,T,0681J01T,sem_curso_ifes,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0711E04,Engenharia de nanotecnologia,B,0711E04B,sem_curso_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,0,0
+0712G02,Gestão de resíduos,T,0712G02T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0713E02,Energias renováveis,T,0713E02T,sem_curso_ifes,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0713E03,Engenharia bioenergética,B,0713E03B,sem_curso_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,0,0
+0714G01,Gestão de telecomunicações,T,0714G01T,sem_curso_ifes,,,8.0,inep,0,0
+0714R01,Redes de telecomunicações,T,0714R01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0714S01,Sistemas biomédicos,T,0714S01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0714S03,Sistemas embarcados,T,0714S03T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0714T01,Telemática,T,0714T01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0715P01,Processos metalúrgicos,T,0715P01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0715S01,Soldagem,T,0715S01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0716A01,Aeroespacial,,,sem_curso_ifes,,,,,0,0
+0716C01,Construção naval,T,0716C01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0716M01,Manutenção de aeronaves,T,0716M01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0716S01,Sistemas automotivos,T,0716S01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0716S02,Sistemas de navegação fluvial,T,0716S02T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0721P02,Produção de cachaça,T,0721P02T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0721P04,Produção de cerveja,T,0721P04T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0722C01,Cerâmica,T,0722C01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0722C02,Ciências dos materiais,T,0722C02T,sem_curso_ifes,,,8.0,inep,0,0
+0722P01,Papel e celulose,T,0722P01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0722P02,Polímeros,T,0722P02T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0722P03,Produção joalheira,T,0722P03T,sem_curso_ifes,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0723P01,Produção de vestuário,T,0723P01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0723P02,Produção têxtil,T,0723P02T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0724P01,Petróleo e gás,T,0724P01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0724R01,Rochas ornamentais,T,0724R01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0725E01,Engenharia de manufatura,B,0725E01B,sem_curso_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,0,0
+0725P01,Produção gráfica,T,0725P01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0731A01,Agrimensura,T,0731A01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0732C02,Controle de obras,T,0732C02T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0732E04,Engenharia portuária,B,0732E04B,sem_curso_ifes,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1.0,norma,0,0
+0732E05,Estradas,T,0732E05T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0732G01,Gestão de recursos hídricos,T,0732G01T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0799P01,"Programas abrangendo engenharia, produção e construção em processo de definição da classificação",,,sem_curso_ifes,,,,,0,0
+0811A05,Agropecuária,T,0811A05T,sem_curso_ifes,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Apicultura e Meliponicultura",8.0,inep,0,0
+0811C01,Cafeicultura,T,0811C01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0811I01,Irrigação e drenagem,T,0811I01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0811M01,Manejo da produção agrícola,T,0811M01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Produção de Grãos",8.0,inep,0,0
+0821S01,Silvicultura,T,0821S01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0831P01,Produção pesqueira,T,0831P01T,sem_curso_ifes,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0899P01,"Programas abrangendo agricultura, silvicultura, pesca e veterinária em processo de definição da classificação",,,sem_curso_ifes,,,,,0,0
+0914A01,Análises clínicas e toxicológicas,T,0914A01T,sem_curso_ifes,,,8.0,inep,0,0
+0914O02,Optometria,B,0914O02B,sem_curso_ifes,,,8.0,inep,0,0
+0914O02,Optometria,T,0914O02T,sem_curso_ifes,,,8.0,inep,0,0
+0914P01,Prótese e órtese,T,0914P01T,sem_curso_ifes,,,8.0,inep,0,0
+0915P01,Podologia,T,0915P01T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0917P01,Práticas integrativas,B,0917P01B,sem_curso_ifes,,,8.0,inep,0,0
+0917P01,Práticas integrativas,T,0917P01T,sem_curso_ifes,,,8.0,inep,0,0
+0918S02,Saúde pública,B,0918S02B,sem_curso_ifes,3200.0,"Resolução CNE/CES nº 2/2022, art. 28 (por equivalência: Saúde Coletiva)",3.0,equivalencia,0,0
+0921A01,Assistência a idosos e a deficientes,,,sem_curso_ifes,,,,,0,0
+0999P01,Programas abrangendo saúde e bem-estar em processo de definição da classificação,,,sem_curso_ifes,,,,,0,0
+1012E01,Estética e cosmética,T,1012E01T,sem_curso_ifes,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+1014F01,Formação de técnicos e treinadores esportivos,T,1014F01T,sem_curso_ifes,,,8.0,inep,0,0
+1022S01,Segurança no trabalho,T,1022S01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+1031C01,Ciências militares,B,1031C01B,sem_curso_ifes,,,8.0,inep,0,0
+1031C01,Ciências militares,T,1031C01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: cursos militares (Artilharia, Cavalaria, Infantaria e demais)",8.0,inep,0,0
+1032I01,Investigação e perícia,T,1032I01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+1032S01,Segurança no trânsito,T,1032S01T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+1032S02,Segurança privada,T,1032S02T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+1032S04,Serviços penais,T,1032S04T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+1041C01,Ciências aeronáuticas,B,1041C01B,sem_curso_ifes,2500.0,Resolução CNE/CES nº 3/2018 (art. 10),1.0,norma,0,0
+1041G01,Gestão portuária,T,1041G01T,sem_curso_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+1041T01,Transporte aéreo,T,1041T01T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+1099P01,Programas abrangendo serviços em processo de definição da classificação,,,sem_curso_ifes,,,,,0,0
+0211P01,Produção audiovisual,T,0211P01T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0212D03,Design de interiores,T,0212D03T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+0222C01,Conservação e restauro,T,0222C01T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+1014G01,Gestão desportiva e de lazer,T,1014G01T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
+1032S03,Segurança pública,T,1032S03T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
