@@ -1,0 +1,105 @@
+id_fonte,nome_fonte,id_propria
+100,Recursos Primários de Livre Aplicação,0
+105,Recursos do Tesouro - a Definir,0
+106,Contribuição para o Fundo de Saúde dos Policiais Militares e Bombeiros Militares do Distrito Federal,0
+108,Fundo Social - Parcela Destinada à Educação Pública e à Saúde,0
+110,Contribuição para o Plano de Seguridade Social do Servidor - Condicionada,0
+112,Recursos Destinados à Manutenção e Desenvolvimento do Ensino (código extinto a partir de 2018),0
+113,Contribuição do Salário-Educação,0
+114,Crédito Educativo,0
+118,Receita de Concursos de Prognósticos,0
+127,Custas Judiciais,0
+129,Recursos de Concessões e Permissões,0
+136,Recursos Vinculados a Aplicações em Outras Políticas Públicas,0
+142,"Compensações Financeiras pela Produção de Petróleo, Gás Natural e Outros Hidrocarbonetos Fluidos",0
+143,Títulos de Responsabilidade do Tesouro Nacional - Refinanciamento da Dívida Pública Federal,0
+144,Títulos de Responsabilidade do Tesouro Nacional - Outras Aplicações,0
+145,"Compensações Financeiras pela Produção de Petróleo, Gás Natural e Outros Hidrocarbonetos Fluidos no Pré-Sal ou em Áreas Estratégicas",0
+147,Operações de Crédito Internas - em Bens e/ou Serviços,0
+148,Operações de Crédito Externas - em Moeda,0
+149,Operações de Crédito Externas - em Bens e/ou Serviços,0
+150,Recursos Próprios Primários de Livre Aplicação,1
+151,Recursos Livres da Seguridade Social,0
+153,Recursos Destinados às Atividades-Fins da Seguridade Social,0
+156,Contribuição do Servidor para o Plano de Seguridade Social do Servidor Público,0
+157,Receitas de Honorários de Advogados,0
+163,Recursos Próprios Decorrentes da Alienação de Bens e Direitos do Patrimônio Público,1
+169,Contribuição Patronal para o Plano de Seguridade Social do Servidor Público,0
+170,Recursos Próprios Primários com Aplicação Específica,1
+174,Taxas e Multas pelo Exercício do Poder de Polícia e Multas Provenientes de Processos Judiciais,0
+175,Taxas por Serviços Públicos,0
+179,Fundo de Combate e Erradicação da Pobreza,0
+180,Recursos Próprios Financeiros,1
+181,Recursos de Convênios,1
+182,Restituição de Recursos de Convênios e Congêneres,1
+186,Recursos Vinculados a Aplicações em Políticas Públicas Específicas,0
+188,Recursos Financeiros de Livre Aplicação,0
+192,Saldos de Exercícios Anteriores - Recursos do Tesouro Nacional,0
+195,Doações de Entidades Internacionais,1
+196,Doações de Pessoas Físicas e Instituições Públicas e Privadas Nacionais,1
+250,Recursos Próprios Primários de Livre Aplicação,1
+263,Recursos Próprios Decorrentes da Alienação de Bens e Direitos do Patrimônio Público,1
+270,Recursos Próprios Primários com Aplicação Específica,1
+280,Recursos Próprios Financeiros,1
+281,Recursos de Convênios,1
+282,Restituição de Recursos de Convênios e Congêneres,1
+295,Doações de Entidades Internacionais,1
+296,Doações de Pessoas Físicas e Instituições Públicas e Privadas Nacionais,1
+300,Recursos Primários de Livre Aplicação,0
+312,Recursos Destinados à Manutenção e Desenvolvimento do Ensino - SUPERÁVIT,0
+329,Recursos de Concessões e Permissões,0
+336,Recursos Vinculados a Aplicações em Outras Políticas Públicas,0
+342,"Compensações Financeiras pela Produção de Petróleo, Gás Natural e Outros Hidrocarbonetos Fluidos",0
+343,Títulos de Responsabilidade do Tesouro Nacional - Refinanciamento da Dívida Pública Federal,0
+350,Recursos Próprios Primários de Livre Aplicação,1
+351,Recursos Livres da Seguridade Social,0
+353,Recursos Destinados às Atividades-Fins da Seguridade Social,0
+363,Recursos Próprios Decorrentes da Alienação de Bens e Direitos do Patrimônio Público,1
+370,Recursos Próprios Primários com Aplicação Específica,1
+374,Taxas e Multas pelo Exercício do Poder de Polícia e Multas Provenientes de Processos Judiciais,0
+380,Recursos Próprios Financeiros,1
+381,Recursos de Convênios,1
+386,Recursos Vinculados a Aplicações em Políticas Públicas Específicas,0
+388,Recursos Financeiros de Livre Aplicação,0
+396,Doações de Pessoas Físicas e Instituições Públicas e Privadas Nacionais,1
+650,Recursos Próprios Primários de Livre Aplicação,1
+663,Recursos Próprios Decorrentes da Alienação de Bens e Direitos do Patrimônio Público,1
+680,Recursos Próprios Financeiros,1
+681,Recursos de Convênios,1
+696,Doações de Pessoas Físicas e Instituições Públicas e Privadas Nacionais,1
+900,Recursos Primários de Livre Aplicação - CONDICIONADOS,0
+912,Recursos Destinados à Manutenção e Desenvolvimento do Ensino (código extinto a partir de 2018),0
+944,Títulos de Responsabilidade do Tesouro Nacional - Outras Aplicações - CONDICIONADOS,0
+956,Contribuição do Servidor para o Plano de Seguridade Social do Servidor Público - CONDICIONADOS,0
+969,Contribuição Patronal para o Plano de Seguridade Social do Servidor Público - CONDICIONADOS,0
+979,Fundo de Combate e Erradicação da Pobreza,0
+1000,Recursos Livres da União,0
+1001,Recursos Livres da Seguridade Social,0
+1002,Atividades-Fim da Seguridade Social,0
+1004,"Assistência à Saúde Suplementar do Servidor Civil Ativo ou Inativo, Seus Dependentes e Pensionistas",0
+1008,"Educação Pública, com Prioridade para a Educação Básica",0
+1012,Manutenção e Desenvolvimento do Ensino (MDE),0
+1014,"Recursos do Fundo Social Destinados à Educação Pública, com Prioridade para Educação Básica, e à Saúde",0
+1049,Recursos Próprios da UO para Aplicação em Seguridade Social,1
+1050,Recursos Próprios Livres da UO,1
+1051,Recursos Próprios da UO para Aplicação Exclusiva em Despesas de Capital,1
+1052,Recursos Livres da UO,0
+1056,Benefícios do Regime Próprio de Previdência Social da União,0
+1081,Convênios,1
+1095,Doações Estrangeiras,1
+1096,Doações Nacionais,1
+1132,Recursos decorrentes de acordos judiciais ou extrajudiciais firmados para reparação de danos em decorrência de desastre,0
+1141,"Recursos Destinados conforme Decisões ou Acordos, Judiciais ou Extrajudiciais",0
+1444,"Demais Aplicações Autorizadas para Recursos Oriundos de Títulos do Tesouro Nacional, Excetuado o Refinanciamento da Dívida Pública",0
+3000,Recursos Livres da União,0
+3004,"Assistência à Saúde Suplementar do Servidor Civil Ativo ou Inativo, Seus Dependentes e Pensionistas",0
+3008,"Educação Pública, com Prioridade para a Educação Básica",0
+3049,Recursos Próprios da UO para Aplicação em Seguridade Social,1
+3050,Recursos Próprios Livres da UO,1
+3051,Recursos Próprios da UO para Aplicação Exclusiva em Despesas de Capital,1
+3056,Benefícios do Regime Próprio de Previdência Social da União,0
+3081,Convênios,1
+3096,Doações Nacionais,1
+3129,Recursos abandonados dos patrimônios acumulados do PIS/PASEP apropriados pelo Tesouro e destinados a despesas de investimentos,0
+8444,"Demais Aplicações Autorizadas para Recursos Oriundos de Títulos do Tesouro Nacional, Excetuado o Refinanciamento da Dívida Pública",0
+9444,"Demais Aplicações Autorizadas para Recursos Oriundos de Títulos do Tesouro Nacional, Excetuado o Refinanciamento da Dívida Pública",0

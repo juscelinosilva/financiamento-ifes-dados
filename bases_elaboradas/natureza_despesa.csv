@@ -1,0 +1,597 @@
+id_natureza_despesa,nome_natureza_despesa,id_ubc,elemento_origem,terceirizado
+33304135,contribuição ao estado do rio de janeiro,UBC17,,0
+33404123,a municipios do estado de minas gerais,UBC17,,0
+33423023,a municipios do estado de minas gerais,UBC17,,0
+33423623,a municipios do estado de minas gerais,UBC17,,0
+33501403,"inst. de carater assist., cult. e educacional",UBC17,,0
+33501404,instituicoes de pesq. e desenv. institucional,UBC17,,0
+33501801,bolsa no pais,UBC01,,0
+33502001,"bolsa de ensino, pesquisa e extensao",UBC01,,0
+33503001,sebrae,UBC17,,0
+33503003,"inst. de carater assist., cult. e educacional",UBC17,,0
+33503004,instituicoes de pesq. e desenv. institucional,UBC17,,0
+33503301,sebrae,UBC17,,0
+33503304,inst. de pesquisa e desenv. institucional,UBC17,,0
+33503601,sebrae,UBC17,,0
+33503603,"inst. de carater assist., cult. e educacional",UBC17,,0
+33503604,inst. de pesquisa e desenv. institucional,UBC17,,0
+33503901,inst.de carater assist.cult.e educacional,UBC17,,0
+33503903,fundacao artur bernades - funarbe,UBC17,,0
+33503904,instituicoes de pesquisa e des. institucional,UBC17,,0
+33503907,instituicoes de carater agropecuario,UBC17,,0
+33503908,entidades representativas de classe,UBC17,,0
+33503920,instituicoes de desenvolvimento do turismo,UBC17,,0
+33503950,servico de assistencia a saude,UBC17,,0
+33503999,outras instituicoes privadas,UBC17,,0
+33504101,inst.de carater assist.cult.e educacional,UBC17,,0
+33504102,assessoria juridica organ. populares - gajop,UBC17,,0
+33504103,instituicoes de pesquisa e desenvolvimento tecnologico,UBC17,,0
+33504105,partidos politicos,UBC17,,0
+33504107,instituicoes de carater agropecuario,UBC17,,0
+33504108,entidades representativas de classe,UBC17,,0
+33504114,organizacoes de soc. civil de interesse pub.,UBC17,,0
+33504115,instituicoes de desenvolvimento rural,UBC17,,0
+33504116,entidades internacionais,UBC17,,0
+33504199,outras instituicoes privadas,UBC17,,0
+33504704,inst. de pesquisa e desenvolv. institucional,UBC17,,0
+33504708,entidades representativas de classe,UBC17,,0
+33504709,instituicoes assistenciais de reforma agraria,UBC17,,0
+33504710,fundacao amanha,UBC17,,0
+33504716,"instituicoes de carater assist.,cult.e educac",UBC17,,0
+33508501,transferencia aas organizacoes sociais,UBC17,,0
+33509239,outros servicos de terceiros pessoa juridica,UBC20,39,0
+33509241,contribuicoes,UBC20,41,0
+33509299,outras despesas de exercicios anteriores,UBC20,99,0
+33803901,"instituições de caráter assistencial, cultural e educacional",UBC17,,0
+33803927,cplp-comunidade p/paises de lingua portuguesa,UBC17,,0
+33804101,instit. de carater cultural ou educacional,UBC17,,0
+33804102,instituicoes de carater tecnico ou cientifico,UBC17,,0
+33804103,omt - organizacao mundial do turismo,UBC17,,0
+33804105,contribuicoes a organismos internacionais,UBC17,,0
+33804108,fao - organ.das nacoes unidas p/ alim. e agr.,UBC17,,0
+33804110,cepal - contrib. a comissao p/ame.lat.e carib,UBC17,,0
+33804115,cplp - comunidade p/ paises de lingua portug.,UBC17,,0
+33804116,ocde - org. de cooperacao e desenv. economico,UBC17,,0
+33804141,caf - corporacao andina de fomento,UBC17,,0
+33804142,flacso - fac. latino-americana cienc. sociais,UBC17,,0
+33809239,outros servicos de terceiros-pessoa juridica,UBC20,39,0
+33809241,contribuicoes,UBC20,41,0
+33900330,pensoes indenizatorias,UBC19,,0
+33900401,salario contrato temporario,UBC14,,0
+33900403,adicional noturno contrato temporario,UBC14,,0
+33900404,servicos eventuais de medicos residentes,UBC14,,0
+33900407,adicional de atividades penosas - contrato temporario,UBC14,,0
+33900408,adic. de irradiacao ionizante contr temporari,UBC14,,0
+33900410,servicos extraordinarios - contrato temporario,UBC14,,0
+33900413,13º salário - contrato temporário,UBC14,,0
+33900414,ferias - abono constitucional,UBC14,,0
+33900415,obrigacoes patronais,UBC14,,0
+33900417,inscricao de restos a pagar,UBC14,,0
+33900418,indenização - contrato temporário,UBC14,,0
+33900420,outras vantagens contrato temporario,UBC14,,0
+33900421,auxilio-alimentacao,UBC14,,0
+33900422,auxilio-creche,UBC14,,0
+33900423,auxilio-transporte,UBC14,,0
+33900499,outras vantagens - contratos temporarios,UBC14,,0
+33900801,auxilio-funeral ativo civil,UBC18,,0
+33900802,auxilio funeral ativo militar,UBC18,,0
+33900803,auxilio-funeral inativo civil,UBC18,,0
+33900804,auxilio-funeral inativo militar,UBC18,,0
+33900805,auxilio natalidade ativo civil,UBC18,,0
+33900809,auxilio-creche civil,UBC18,,0
+33900851,auxilio-doenca,UBC18,,0
+33900854,auxilio-funeral,UBC18,,0
+33900855,auxilio-creche,UBC18,,0
+33900899,outros beneficios assistenciais,UBC18,,0
+33901414,diarias no pais,UBC12,,0
+33901416,diarias no exterior,UBC12,,0
+33901419,diarias - contrato temporario aposentados rpps,UBC12,,0
+33901514,diarias no pais,UBC12,,0
+33901516,diarias no exterior,UBC12,,0
+33901801,bolsas de estudo no pais,UBC01,,0
+33901802,bolsas de estudo no exterior,UBC01,,0
+33901803,bolsa escola - beneficio,UBC01,,0
+33901804,auxilios para desenv. de estudos e pesquisas,UBC01,,0
+33901805,auxilios finan. p/bolsa agente jovem e peti,UBC01,,0
+33901806,auxilio-retorno ao pais de origem,UBC01,,0
+33901896,auxilio financeiro a estudantes - pgto antec.,UBC01,,0
+33901899,outros auxilios financeiros a estudantes,UBC01,,0
+33902001,auxilio a pesquisadores,UBC18,,0
+33902002,auxilio aas atividades auxiliares de pesquisa,UBC18,,0
+33902701,honra de avais,UBC19,,0
+33903001,combustiveis e lubrificantes automotivos,UBC11,,0
+33903002,combustiveis e lubrificantes de aviacao,UBC11,,0
+33903003,combustiveis e lubrif. p/ outras finalidades,UBC11,,0
+33903004,gas e outros materiais engarrafados,UBC11,,0
+33903005,explosivos e municoes,UBC11,,0
+33903006,alimentos para animais,UBC11,,0
+33903007,generos de alimentacao,UBC02,,0
+33903008,animais para pesquisa e abate,UBC11,,0
+33903009,material farmacologico,UBC11,,0
+33903010,material odontologico,UBC11,,0
+33903011,material quimico,UBC11,,0
+33903012,material de coudelaria ou de uso zootecnico,UBC11,,0
+33903013,material de caca e pesca,UBC11,,0
+33903014,material educativo e esportivo,UBC11,,0
+33903015,material p/ festividades e homenagens,UBC11,,0
+33903016,material de expediente,UBC11,,0
+33903017,material de tic - material de consumo,UBC10,,0
+33903018,materiais e medicamentos p/ uso veterinario,UBC11,,0
+33903019,material de acondicionamento e embalagem,UBC11,,0
+33903020,"material de cama, mesa e banho",UBC11,,0
+33903021,material de copa e cozinha,UBC11,,0
+33903022,material de limpeza e prod. de higienizacao,UBC11,,0
+33903023,"uniformes, tecidos e aviamentos",UBC11,,0
+33903024,material p/ manut.de bens imoveis/instalacoes,UBC11,,0
+33903025,material p/ manutencao de bens moveis,UBC11,,0
+33903026,material eletrico e eletronico,UBC11,,0
+33903027,material de manobra e patrulhamento,UBC11,,0
+33903028,material de protecao e seguranca,UBC11,,0
+33903029,"material p/ audio, video e foto",UBC11,,0
+33903030,material para comunicacoes,UBC11,,0
+33903031,"sementes, mudas de plantas e insumos",UBC11,,0
+33903032,suprimento de aviacao,UBC11,,0
+33903033,material p/ producao industrial,UBC11,,0
+33903034,sobressal. maq.e motores navios e embarcacoes,UBC11,,0
+33903035,material laboratorial,UBC11,,0
+33903036,material hospitalar,UBC11,,0
+33903037,sobressalentes de armamento,UBC11,,0
+33903038,suprimento de protecao ao voo,UBC11,,0
+33903039,material p/ manutencao de veiculos,UBC11,,0
+33903040,material biologico,UBC11,,0
+33903041,material p/ utilizacao em grafica,UBC11,,0
+33903042,ferramentas,UBC11,,0
+33903043,material p/ reabilitacao profissional,UBC11,,0
+33903044,material de sinalizacao visual e outros,UBC11,,0
+33903045,material tecnico p/ selecao e treinamento,UBC11,,0
+33903046,material bibliografico,UBC11,,0
+33903047,aquisicao de software - produto.,UBC10,,0
+33903048,bens moveis nao ativaveis,UBC11,,0
+33903049,bilhetes de passagem,UBC12,,0
+33903050,"bandeiras, flamulas e insignias",UBC11,,0
+33903051,discotecas e filmotecas nao imobilizavel,UBC11,,0
+33903052,material de carater secreto ou reservado,UBC11,,0
+33903053,material meteorologico,UBC11,,0
+33903054,material p/manut.conserv.de estradas e vias,UBC11,,0
+33903055,selos para controle fiscal,UBC11,,0
+33903056,tecnologia da informacao,UBC10,,0
+33903057,material de marcacao da fauna silvestre,UBC11,,0
+33903058,sobress.para maq.e eqp.para produ.industrial,UBC11,,0
+33903059,material para divulgacao,UBC11,,0
+33903089,material de consumo - reparticoes no exterior,UBC11,,0
+33903091,variacao cambial negativa,UBC19,,0
+33903096,material de consumo - pagto antecipado,UBC11,,0
+33903099,outros materiais de consumo,UBC11,,0
+33903101,premiacoes culturais,UBC21,,0
+33903102,premiacoes artisticas,UBC21,,0
+33903103,premiacoes cientificas,UBC21,,0
+33903104,premiacoes desportivas,UBC21,,0
+33903105,ordens honorificas,UBC21,,0
+33903199,outras premiacoes,UBC21,,0
+33903203,material destinado a assistencia social,UBC11,,0
+33903204,material educacional e cultural,UBC11,,0
+33903205,mercadorias para doacao,UBC11,,0
+33903207,material para cerimonial,UBC11,,0
+33903208,material ou servico para reabilitacao profissional,UBC11,,0
+33903209,material para divulgacao,UBC11,,0
+33903216,material p/ identificacao de beneficiarios,UBC11,,0
+33903220,servico para distribuicao gratuita,UBC11,,0
+33903296,material de distribuicao gratuita - pagto antecipado,UBC11,,0
+33903299,outros materiais de distribuicao gratuita,UBC11,,0
+33903301,passagens para o pais,UBC12,,0
+33903302,passagens para o exterior,UBC12,,0
+33903303,locacao de meios de transporte,UBC12,,0
+33903304,mudancas em objeto de servico,UBC12,,0
+33903305,locomocao urbana,UBC12,,0
+33903306,passagens e locomocao na supervisao de vendas,UBC12,,0
+33903307,despesas com excesso de bagagem,UBC12,,0
+33903308,pedagios,UBC12,,0
+33903309,transporte de servidores,UBC12,,0
+33903310,taxa de serv. emissão bilhetes não utilizados,UBC12,,0
+33903396,passagens e desp.c/locomocao-pagto antecipado,UBC12,,0
+33903399,outras despesas com locomocao,UBC12,,0
+33903401,outras despesas de pessoal - terceirizacao,UBC03,,1
+33903497,outras despesas de pessoal - terceirização,UBC03,,1
+33903501,assessoria e consultoria tecnica ou juridica,UBC15,,1
+33903502,auditoria externa,UBC15,,1
+33903504,consultoria em tecnologia da informacao e comunicacao,UBC10,,1
+33903599,outros servicos de consultoria,UBC15,,1
+33903601,condominios,UBC09,,1
+33903602,diarias a colaboradores eventuais no pais,UBC12,,1
+33903603,diarias a colaboradores eventuais no exterior,UBC12,,1
+33903604,comissoes e corretagens,UBC19,,1
+33903605,direitos autorais,UBC16,,1
+33903606,servicos tecnicos profissionais,UBC15,,1
+33903607,estagiarios,UBC14,,0
+33903610,pericias tecnicas justica gratuita,UBC19,,1
+33903611,pro-labore a consultores eventuais,UBC15,,1
+33903613,"conferencias, exposicoes e espetaculos",UBC21,,1
+33903614,armazenagem,UBC12,,1
+33903615,locacao de imoveis,UBC09,,1
+33903616,locacao de bens moveis e intangiveis,UBC09,,1
+33903617,tributos a conta do locatario ou cessionario,UBC09,,1
+33903618,manutencao e conserv. de equipamentos,UBC06,,1
+33903619,vigilancia ostensiva,UBC05,,1
+33903620,manutencao e conserv. de veiculos,UBC06,,1
+33903621,manut.e cons.de b.moveis de outras naturezas,UBC06,,1
+33903622,manutencao e conserv. de bens imoveis,UBC06,,1
+33903623,fornecimento de alimentacao,UBC02,,1
+33903625,servicos de limpeza e conservacao,UBC04,,1
+33903626,servicos domesticos,UBC04,,1
+33903627,servicos de comunicacao em geral,UBC16,,1
+33903628,gratificacao por encargo de curso e concurso - gecc,UBC14,,0
+33903629,honorarios advocaticios - onus da sucumbencia,UBC19,,0
+33903630,servicos medicos e odontologicos,UBC22,,1
+33903631,servicos de reabilitacao profissional,UBC22,,1
+33903632,servicos de assistencia social,UBC22,,1
+33903633,servicos de selecao e treinamento,UBC21,,1
+33903634,servicos de pericias medicas por beneficios,UBC22,,1
+33903635,"serv. de apoio admin., tecnico e operacional",UBC03,,1
+33903636,serv. de conserv. e rebenefic. de mercadorias,UBC12,,1
+33903637,confeccao de material de acondic. e embalagem,UBC11,,1
+33903638,"confeccao de uniformes, bandeiras e flamulas",UBC11,,1
+33903639,fretes e transportes de encomendas,UBC12,,1
+33903641,juros e multa de mora,UBC19,,0
+33903642,juros,UBC19,,0
+33903643,encargos financeiros indedutiveis,UBC19,,0
+33903644,multas indedutiveis,UBC19,,0
+33903646,diarias a conselheiros,UBC12,,1
+33903654,manutencao e conservacao de equipamentos de tic,UBC10,,1
+33903655,servicos tecnicos profissionais de t.i.,UBC10,,1
+33903657,servicos tecnicos profissionais de tic,UBC10,,1
+33903659,"servicos de audio, video e foto",UBC16,,1
+33903663,servicos graficos e editoriais,UBC16,,1
+33903666,servicos judiciarios,UBC19,,0
+33903669,seguros em geral,UBC19,,1
+33903680,hospedagens,UBC10,,1
+33903696,outros serv.de terceiros pf- pagto antecipado,UBC15,,1
+33903699,outros servicos,UBC15,,1
+33903701,"apoio administrativo, tecnico e operacional",UBC03,,1
+33903702,limpeza e conservacao,UBC04,,1
+33903703,vigilancia ostensiva,UBC05,,1
+33903704,manutencao e conservacao de bens imoveis,UBC06,,1
+33903705,servicos de copa e cozinha,UBC02,,1
+33903706,manutencao e conservacao de bens moveis,UBC06,,1
+33903707,servicos de brigada de incendio.,UBC05,,1
+33903708,apoio administrativo - menores-aprendizes,UBC03,,1
+33903727,suporte de infraestrutura de t.i.,UBC10,,1
+33903728,suporte a usuarios de t.i.,UBC10,,1
+33903735,multas dedutiveis,UBC19,,0
+33903736,multas indedutiveis,UBC19,,0
+33903737,juros,UBC19,,0
+33903796,locacao de mao-de-obra - pagto antecipado,UBC03,,1
+33903901,assinaturas de periodicos e anuidades,UBC21,,1
+33903902,condominios,UBC09,,1
+33903903,comissoes e corretagens,UBC19,,1
+33903904,direitos autorais,UBC16,,1
+33903905,servicos tecnicos profissionais,UBC15,,1
+33903906,"capatazia, estiva e pesagem",UBC12,,1
+33903907,descontos financeiros concedidos,UBC19,,0
+33903908,manutencao de software,UBC10,,1
+33903909,armazenagem,UBC12,,1
+33903910,locacao de imoveis,UBC09,,1
+33903911,locacao de softwares,UBC10,,1
+33903912,locacao de maquinas e equipamentos,UBC09,,1
+33903913,pericias tecnicas justica gratuita,UBC19,,1
+33903914,locacao bens mov. out.naturezas e intangiveis,UBC09,,1
+33903915,tributos a conta do locatario ou cessionario,UBC09,,1
+33903916,manutencao e conserv. de bens imoveis,UBC06,,1
+33903917,manut. e conserv. de maquinas e equipamentos,UBC06,,1
+33903918,servicos de estacionamento de veiculos,UBC12,,1
+33903919,manutencao e conserv. de veiculos,UBC06,,1
+33903920,manut.e cons.de b.moveis de outras naturezas,UBC06,,1
+33903921,manutencao e conserv. de estradas e vias,UBC06,,1
+33903922,"exposicoes, congressos e conferencias",UBC21,,1
+33903923,festividades e homenagens,UBC21,,1
+33903924,vistos consulares,UBC12,,0
+33903925,taxa de administracao,UBC19,,1
+33903926,desenvolvimento de software.,UBC10,,1
+33903927,suporte de infraestrutura de t.i.,UBC10,,1
+33903928,suporte a usuarios de t.i.,UBC10,,1
+33903929,honorarios advocaticios - onus da sucumbencia,UBC19,,0
+33903930,hospedagem de sistemas,UBC10,,1
+33903931,locacao de equipamentos de processamento de dados,UBC10,,1
+33903934,variacao cambial negativa,UBC19,,0
+33903935,multas dedutiveis,UBC19,,0
+33903936,multas por infracao,UBC19,,0
+33903937,juros e multa de mora,UBC19,,0
+33903938,encargos financeiros dedutiveis,UBC19,,0
+33903939,encargos financeiros indedutiveis,UBC19,,0
+33903940,programa de alimentacao do trabalhador,UBC18,,0
+33903941,fornecimento de alimentacao,UBC02,,1
+33903942,servicos de carater secreto ou reservado,UBC15,,1
+33903943,servicos de energia eletrica,UBC07,,1
+33903944,"servicos de agua, esgoto e residuos solidos",UBC08,,1
+33903945,servicos de gas,UBC07,,1
+33903946,servicos domesticos,UBC04,,1
+33903947,servicos de comunicacao em geral,UBC16,,1
+33903948,servico de selecao e treinamento,UBC21,,1
+33903949,producoes jornalisticas,UBC16,,1
+33903950,"serv.medico-hospital.,odontol.e laboratoriais",UBC22,,1
+33903951,servicos de analises e pesquisas cientificas,UBC15,,1
+33903952,servicos de reabilitacao profissional,UBC22,,1
+33903953,servicos de assistencia social,UBC22,,1
+33903955,servicos de confeccao selos controle fiscal,UBC11,,1
+33903956,servicos de tecnologia da informacao,UBC10,,1
+33903957,servicos tecnicos profissionais de t.i.,UBC10,,1
+33903958,servicos de telecomunicacoes,UBC10,,1
+33903959,"servicos de audio, video e foto",UBC16,,1
+33903960,servicos de manobra e patrulhamento,UBC05,,1
+33903961,servicos de socorro e salvamento,UBC05,,1
+33903962,servicos de producao industrial,UBC15,,1
+33903963,servicos graficos e editoriais,UBC16,,1
+33903964,serv.de pericia medica/odontolog p/beneficios,UBC22,,1
+33903965,servicos de apoio ao ensino,UBC13,,1
+33903966,servicos judiciarios,UBC19,,0
+33903967,servicos funerarios,UBC22,,1
+33903968,serv. de conserv. e rebenef. de mercadorias,UBC12,,1
+33903969,seguros em geral,UBC19,,1
+33903970,"confeccao de uniformes, bandeiras e flamulas",UBC11,,1
+33903971,confeccao de material de acondic. e embalagem,UBC11,,1
+33903972,vale-transporte,UBC12,,0
+33903973,transporte de servidores,UBC12,,1
+33903974,fretes e transportes de encomendas,UBC12,,1
+33903975,"servico de incineracao,destruicao e demolicao",UBC08,,1
+33903976,classificacao de produtos,UBC15,,1
+33903977,vigilancia ostensiva/monitorada/rastreamento,UBC05,,1
+33903978,limpeza e conservacao,UBC04,,1
+33903979,"serv. de apoio admin., tecnico e operacional",UBC03,,1
+33903980,hospedagens,UBC10,,1
+33903981,servicos bancarios,UBC19,,1
+33903982,servicos de controle ambiental,UBC08,,1
+33903983,servicos de copias e reproducao de documentos,UBC16,,1
+33903984,serviços de outsourcing - almoxarifado virtual (in 51/2021),UBC12,,1
+33903985,servicos em itens reparaveis de aviacao,UBC06,,1
+33903986,patrocínios,UBC16,,1
+33903988,promocao,UBC16,,1
+33903989,manutencao de reparticao em serviço exterior,UBC06,,1
+33903990,servicos de publicidade legal,UBC16,,1
+33903991,servicos de publicidade mercadologica,UBC16,,1
+33903992,servicos de publicidade institucional,UBC16,,1
+33903993,servicos de publicidade de utilidade publica,UBC16,,1
+33903994,aquisicao de softwares,UBC10,,1
+33903995,manut.cons.equip. de processamento de dados,UBC10,,1
+33903996,outros serv.de terceiros pj- pagto antecipado,UBC15,,1
+33903997,comunicacao de dados,UBC10,,1
+33903999,outros servicos de terceiros-pessoa juridica,UBC15,,1
+33904001,locacao de equipamentos de tic - ativos de rede,UBC10,,1
+33904002,locacao de equipamentos de tic - computadores,UBC10,,1
+33904003,locacao de equipamentos de tic - servidores/storage,UBC10,,1
+33904004,locacao de equipamentos de tic - impressoras,UBC10,,1
+33904005,locacao de equipamentos de tic - telefonia,UBC10,,1
+33904006,locacao de softwares,UBC10,,1
+33904007,manutencao corretiva/adaptativa e sustentacao softwares,UBC10,,1
+33904008,desenvolvimento de software,UBC10,,1
+33904009,hospedagens de sistemas,UBC10,,1
+33904010,suporte a usuarios de tic,UBC10,,1
+33904011,suporte de infraestrutura de tic,UBC10,,1
+33904012,manutencao e conservacao de equipamentos de tic,UBC10,,1
+33904013,comunicacao de dados e redes em geral,UBC10,,1
+33904014,telefonia fixa e movel - pacote de comunicacao de dados,UBC10,,1
+33904015,digitalizacao/indexacao de documentos,UBC10,,1
+33904016,outsourcing de impressao,UBC10,,1
+33904017,computacao em nuvem - infraestrutura como servico(iaas),UBC10,,1
+33904018,computacao em nuvem - plataforma como servico (paas),UBC10,,1
+33904019,computacao em nuvem - software como servico (saas),UBC10,,1
+33904020,treinamento/capacitacao em tic,UBC10,,1
+33904021,servicos tecnicos profissionais de tic,UBC10,,1
+33904022,instalacao de equipamentos de tic,UBC10,,1
+33904023,emissao de certificados digitais,UBC10,,1
+33904025,juros,UBC19,,0
+33904026,multas,UBC19,,0
+33904096,servicos de tic pessoa juridica - pagamento antecipado,UBC10,,1
+33904099,outros servicos de tic,UBC10,,1
+33904501,correcao monetaria,UBC19,,0
+33904521,subvencao economica s/ premio seguro garantia,UBC19,,0
+33904601,auxilio-alimentacao civis,UBC18,,0
+33904701,imposto s/ propriedade territorial rural-itr,UBC19,,0
+33904702,imposto s/ prop. predial e territ.urbana-iptu,UBC19,,0
+33904703,imposto de renda,UBC19,,0
+33904705,imposto s/ propr.de veiculos automotores-ipva,UBC19,,0
+33904706,imposto sobre produtos industrializados - ipi,UBC19,,0
+33904707,imposto s/ circ. de mercad. e servicos - icms,UBC19,,0
+33904708,imposto s/servicos de qualquer natureza-issqn,UBC19,,0
+33904709,imposto sobre operacoes financeiras - iof,UBC19,,0
+33904710,taxas,UBC19,,0
+33904711,cofins,UBC19,,0
+33904712,contribuicao p/ o pis/pasep,UBC19,,0
+33904713,contribuicao social s/ lucro,UBC19,,0
+33904714,cpmf,UBC19,,0
+33904715,multas dedutiveis,UBC19,,0
+33904716,juros,UBC19,,0
+33904717,contribuicao p/ o fust-fundo serv.telecomunic,UBC19,,0
+33904718,contrib.previdenciarias-servicos de terceiros,UBC19,,0
+33904720,obrigacoes patronais s/ serv. pessoa juridica,UBC19,,0
+33904721,contribuicao sindical,UBC19,,0
+33904722,contribuicao p/ custeio de iluminacao publica,UBC07,,0
+33904726,salario-educacao sobre diarias,UBC19,,0
+33904727,multas indedutiveis,UBC19,,0
+33904732,imposto sobre a transmissao causa mortis/doacao - itcd,UBC19,,0
+33904733,impostos e contribuicoes - recolhimento agregado in rfb,UBC19,,0
+33904791,variacao cambial negativa,UBC19,,0
+33904796,obrigacoes tributarias - pagto antecipado,UBC19,,0
+33904799,outras obrigacoes tributarias e contributivas,UBC19,,0
+33904801,auxilio a pessoas fisicas,UBC18,,0
+33904802,auxilio a participantes de curso de formacao,UBC18,,0
+33904803,auxilio de avaliacao educacional - aae,UBC18,,0
+33904806,residencia medica,UBC18,,0
+33904807,residencia multprofissional em saude,UBC18,,0
+33904901,auxilio-transporte civis,UBC18,,0
+33904903,auxilio-transporte estagiarios,UBC14,,0
+33905801,salario maternidade - area urbana,UBC19,,0
+33905802,salario familia - area urbana,UBC19,,0
+33905901,pens.indeniz.oriund.deb.period.vinc.sent.jud,UBC19,,0
+33905902,pensoes graciosas/indeniz - leis especificas,UBC19,,0
+33906701,depositos compulsorios,UBC19,,0
+33906702,depositos judiciais,UBC19,,0
+33909101,sentencas judiciais,UBC19,,0
+33909102,precatorios incluidos na lei do orcamento,UBC19,,0
+33909103,sentencas judiciais de pequeno valor,UBC19,,0
+33909104,depósitos judiciais,UBC19,,0
+33909106,honorarios sucumbenciais de precatorios,UBC19,,0
+33909108,sentenca jud.peq.valor - natureza alimenticia,UBC19,,0
+33909109,honorarios sucumbenciais sent jud peq valor,UBC19,,0
+33909112,reembolso de honorarios periciais pagos antecipadamente,UBC19,,0
+33909113,recolhimento de custas judiciais,UBC19,,0
+33909190,"sentenca judicial - auxilio moradia (acordao tcu 1690),de 04 de dezembro de 2002).",UBC19,,0
+33909199,diversas sentencas,UBC19,,0
+33909201,aposentadorias e reformas,UBC20,01,0
+33909203,pensoes,UBC20,03,0
+33909204,contratacao por tempo determinado,UBC20,04,0
+33909205,outros beneficios previdenciarios,UBC20,05,0
+33909206,beneficio mensal ao deficiente e ao idoso,UBC20,06,0
+33909207,contrib. a entidades fechadas de previdencia,UBC20,07,0
+33909208,outros benef.assist.do servidor e do militar,UBC20,08,0
+33909210,seguro desemprego e abono salarial,UBC20,10,0
+33909214,diarias - civil,UBC20,14,0
+33909215,diarias - militar,UBC20,15,0
+33909218,auxilio financeiro a estudantes,UBC20,18,0
+33909220,auxilio financeiro a pesquisadores,UBC20,20,0
+33909230,material de consumo,UBC20,30,0
+33909231,"premiacoes cult, cient, art, desp e outras",UBC20,31,0
+33909232,material de distribuicao gratuita,UBC20,32,0
+33909233,passagens e despesas com locomocao,UBC20,33,0
+33909234,outras despesas de pessoal - terceirizacao,UBC20,34,1
+33909235,servicos de consultoria,UBC20,35,1
+33909236,outros servicos de terceiros - pessoa fisica,UBC20,36,1
+33909237,locacao de mao-de-obra,UBC20,37,1
+33909239,outros servicos de terceiros - pj,UBC20,39,1
+33909240,servicos de tecnologia da informacao e comunicacao - pj,UBC20,40,1
+33909246,auxilio-alimentacao,UBC20,46,0
+33909247,obrigacoes tributarias e contributivas,UBC20,47,0
+33909248,outros auxílios financeiros a pessoa física,UBC20,48,0
+33909249,auxilio-tranporte,UBC20,49,0
+33909250,multas e juros,UBC20,50,0
+33909281,servicos bancarios,UBC20,81,0
+33909285,servicos de publicidade legal,UBC20,85,0
+33909289,servicos de publicidade de utilidade publica,UBC20,89,0
+33909290,auxilio-moradia (acordao tcu 1690/2002),UBC20,90,0
+33909291,sentencas judiciais,UBC20,91,0
+33909292,material de consumo,UBC20,92,0
+33909293,indenizacoes e restituicoes,UBC20,93,0
+33909296,ressarcimento de despesas com pessoal requisitado,UBC20,96,0
+33909299,outras despesas correntes,UBC20,99,0
+33909301,indenizacoes,UBC19,,0
+33909302,restituicoes,UBC19,,0
+33909303,ajuda de custo - pessoal civil,UBC19,,0
+33909304,compl. atualizacao monetaria - lc 110/01,UBC19,,0
+33909305,indenizacao de transporte - pessoal civil,UBC19,,0
+33909306,ressarcimento custos-utilizacao dependencias,UBC19,,0
+33909307,indenizacao de moradia - pessoal civil,UBC19,,0
+33909308,ressarcimento assistencia medica/odontologica,UBC19,,0
+33909309,remocao - pessoal civil,UBC19,,0
+33909310,ressarcimento - vistos consulares,UBC19,,0
+33909311,ressarcimento de mensalidades,UBC19,,0
+33909312,ressarcimento de prestacao de servicos,UBC19,,0
+33909313,indenização de pesquisa externa,UBC19,,0
+33909314,ressarcimento de passagens e desp.c/locomocao,UBC19,,0
+33909315,ressarcimento de verba indenizatoria,UBC19,,0
+33909322,indenizacao - repressao delitos fronteiricos,UBC19,,0
+33909326,ajuda de custo no exterior - civil,UBC19,,0
+33909348,ressarcimento outros auxilios financeiros - pf,UBC19,,0
+33909396,indenizacoes e restituicoes-pagto antecipado,UBC19,,0
+33909399,diversas indenizacoes e restituicoes,UBC19,,0
+33909501,indenizacoes a servidores exec. trab. campo,UBC19,,0
+33909601,pessoal requisitado de outros orgaos da apf,UBC19,,0
+33910415,obrigacoes patronais,UBC14,,0
+33913006,alimentos para animais,UBC11,,0
+33913008,animais para pesquisa e abate,UBC11,,0
+33913009,material farmacologico,UBC11,,0
+33913010,material odontologico,UBC11,,0
+33913011,material quimico,UBC11,,0
+33913012,material de coudelaria ou de uso zootecnico,UBC11,,0
+33913016,material de expediente,UBC11,,0
+33913019,material de acondicionamento e embalagem,UBC11,,0
+33913022,material de limpeza e prod. de higienizacao,UBC11,,0
+33913035,material laboratorial,UBC11,,0
+33913036,material hospitalar,UBC11,,0
+33913040,material biologico,UBC11,,0
+33913046,material bibliografico,UBC11,,0
+33913050,"bandeiras, flamulas e insignias",UBC11,,0
+33913497,obrigações patronais - contratos de terceirização,UBC19,,1
+33913901,assinaturas de periodicos e anuidades,UBC21,,1
+33913902,condominios,UBC09,,1
+33913903,comissoes e corretagens,UBC19,,1
+33913904,"marcas, patentes e direitos autorais",UBC16,,1
+33913905,servicos tecnicos profissionais,UBC15,,1
+33913909,armazenagem,UBC12,,1
+33913910,locacao de imoveis,UBC09,,1
+33913912,locacao de maquinas e equipamentos,UBC09,,1
+33913913,pericias tecnicas justica gratuita,UBC19,,1
+33913914,locacao bens mov. out.naturezas e intangiveis,UBC09,,1
+33913915,tributos a conta do locatario,UBC09,,1
+33913917,manut. e conserv. de maquinas e equipamentos,UBC06,,1
+33913919,manutencao e conserv. de veiculos,UBC06,,1
+33913920,manut.e cons.de b.moveis de outras naturezas,UBC06,,1
+33913922,"exposicoes, congressos e conferencias",UBC21,,1
+33913925,taxa sobre terreno de marinha.,UBC19,,1
+33913928,suporte a usuarios de t.i.,UBC10,,1
+33913929,honorarios advocaticios - onus da sucumbencia,UBC19,,0
+33913935,multas dedutiveis,UBC19,,0
+33913936,multas por infracao,UBC19,,0
+33913937,juros e multa de mora,UBC19,,0
+33913938,encargos financeiros dedutiveis,UBC19,,0
+33913939,encargos financeiros indedutiveis,UBC19,,0
+33913943,servicos de energia eletrica,UBC07,,1
+33913944,servicos de agua e esgoto,UBC08,,1
+33913947,servicos de comunicacao em geral,UBC16,,1
+33913948,servico de selecao e treinamento,UBC21,,1
+33913950,"serv.medico-hospital.,odontol.e laboratoriais",UBC22,,1
+33913951,servicos de analises e pesquisas cientificas,UBC15,,1
+33913957,servicos de proc. de dados,UBC10,,1
+33913958,servicos de telecomunicacoes,UBC10,,1
+33913959,"servicos de audio, video e foto",UBC16,,1
+33913963,servicos graficos e editoriais,UBC16,,1
+33913964,serv.de pericia medica/odontolog p/beneficios,UBC22,,1
+33913965,servicos de apoio ao ensino,UBC13,,1
+33913966,servicos judiciarios,UBC19,,0
+33913969,seguros em geral,UBC19,,1
+33913974,fretes e transp. de encomendas,UBC12,,1
+33913978,limpeza e conservacao,UBC04,,1
+33913979,"serv. de apoio admin., tecnico e operacional",UBC03,,1
+33913980,hospedagens,UBC10,,1
+33913981,servicos bancarios,UBC19,,1
+33913982,servicos de controle ambiental,UBC08,,1
+33913983,servicos de copias e reproducao de documentos,UBC16,,1
+33913990,servicos de publicidade legal,UBC16,,1
+33913991,servicos de publicidade mercadologica,UBC16,,1
+33913992,servicos de publicidade institucional,UBC16,,1
+33913993,servicos de publicidade de utilidade publica,UBC16,,1
+33913994,aquisicao de softwares,UBC10,,1
+33913997,comunicacao de dados,UBC10,,1
+33913999,outros servicos de terceiros-pessoa juridica,UBC15,,1
+33914011,suporte de infraestrutura de tic,UBC10,,1
+33914701,imposto s/ propriedade territorial rural-itr,UBC19,,0
+33914703,imposto de renda,UBC19,,0
+33914704,adicional do imposto de renda,UBC19,,0
+33914706,imposto sobre produtos industrializados - ipi,UBC19,,0
+33914710,taxas,UBC19,,0
+33914712,contribuicao p/ o pis/pasep,UBC19,,0
+33914713,contribuicao social s/ lucro,UBC19,,0
+33914714,cpmf,UBC19,,0
+33914715,multas dedutiveis,UBC19,,0
+33914716,juros,UBC19,,0
+33914718,contribuicao previdenciaria - servicos terceiros (pf),UBC19,,0
+33914719,inss - diarias,UBC19,,0
+33914720,contribuicao previdenciaria - servicos terceiros (pj),UBC19,,0
+33914725,imposto sobre importacao,UBC19,,0
+33914726,salario-educacao sobre diarias,UBC19,,0
+33914727,multas indedutiveis,UBC19,,0
+33914728,contribuicao fomento da radiodifusao publica,UBC19,,0
+33914730,refis,UBC19,,0
+33914731,contribuicao para o desenvolvmento da industria cinema-tografica nacional - condecine - intra,UBC19,,0
+33914733,impostos e contribuicoes - recolhimento agregado in rfb,UBC19,,0
+33914799,outras obrigacoes tributarias e contributivas,UBC19,,0
+33919101,sentencas judiciais,UBC19,,0
+33919103,sentencas judiciais de pequeno valor,UBC19,,0
+33919233,passagens e despesas com locomocao,UBC20,33,0
+33919239,servicos de terceiros - pessoa juridica,UBC20,39,1
+33919240,servicos de tecnologia da informacao e comunicacao - pj,UBC20,40,1
+33919247,obrigacoes tributarias e contributivas,UBC20,47,0
+33919250,multas e juros,UBC20,50,0
+33919285,servicos de publicidade legal,UBC20,85,0
+33919292,material de consumo,UBC20,92,0
+33919293,indenizacoes e restituicoes,UBC20,93,0
+33919301,indenizacoes,UBC19,,0
+33919302,restituicoes,UBC19,,0
+33919306,ressarcimento custos-utilizacao dependencias,UBC19,,0

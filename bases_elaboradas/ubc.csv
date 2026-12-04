@@ -1,0 +1,23 @@
+id_ubc,nome_ubc,descricao
+UBC01,Auxílio financeiro a estudantes,Bolsas e auxílios financeiros a estudantes (elemento 18).
+UBC02,Alimentação,"Fornecimento de alimentação, gêneros de alimentação e serviços de copa e cozinha."
+UBC03,"Apoio administrativo, técnico e operacional","Apoio administrativo, técnico e operacional, por serviço ou locação de mão de obra, e terceirização (elemento 34)."
+UBC04,"Limpeza, conservação e serviços domésticos",Serviços e locação de mão de obra de limpeza e conservação e serviços domésticos.
+UBC05,"Vigilância, segurança e brigada","Vigilância ostensiva e monitorada, brigada de incêndio, socorro e salvamento, manobra e patrulhamento."
+UBC06,Manutenção e conservação de bens,"Manutenção e conservação de bens móveis, imóveis, máquinas, veículos e vias."
+UBC07,Energia elétrica e gás,"Serviços de energia elétrica, gás e contribuição de iluminação pública."
+UBC08,"Água, esgoto, resíduos e controle ambiental","Serviços de água, esgoto e resíduos sólidos, incineração e destruição, e controle ambiental."
+UBC09,"Locação de imóveis, bens e condomínios","Locação de imóveis, máquinas e bens, condomínios e tributos do locatário."
+UBC10,Tecnologia da informação e comunicação,"Serviços, softwares, locação e material de TIC (elemento 40 e subitens de TIC), telecomunicações e hospedagens."
+UBC11,Material de consumo e distribuição gratuita,"Material de consumo (elemento 30) e de distribuição gratuita (elemento 32), exceto alimentação, TIC e passagens."
+UBC12,"Transporte, locomoção e logística","Diárias, passagens, locomoção, estacionamento e vale-transporte; fretes, armazenagem, capatazia, conservação de mercadorias e almoxarifado virtual."
+UBC13,Serviços de apoio ao ensino,Serviços de apoio ao ensino (subitem 39 65).
+UBC14,"Pessoal eventual: estágios, GECC e temporários","Estagiários e auxílio-transporte de estagiários, gratificação por encargo de curso e concurso (36 28) e contratação por tempo determinado (elemento 04)."
+UBC15,Serviços técnicos profissionais e consultoria,"Serviços técnicos profissionais (pessoa física e jurídica), consultoria e auditoria, análises e pesquisas científicas, produção industrial e outros serviços de terceiros não especificados."
+UBC16,"Comunicação, publicidade e serviços gráficos","Comunicação, produções jornalísticas, áudio, vídeo e foto, serviços gráficos e editoriais, cópias, publicidade, patrocínios, promoção e direitos autorais."
+UBC17,Transferências a instituições,"Transferências a estados, municípios, instituições privadas e organismos internacionais (modalidades 30, 40, 42, 50 e 80)."
+UBC18,Auxílio a pesquisadores e benefícios,"Auxílio a pesquisadores (20), auxílios a pessoas físicas (48) e benefícios a servidores (08, 46, 49, PAT)."
+UBC19,"Obrigações legais: tributos, encargos, indenizações e sentenças","Obrigações tributárias e contributivas (47), obrigações patronais, seguros, taxas, serviços bancários, comissões, juros, multas e encargos financeiros; indenizações, restituições, sentenças, depósitos judiciais, honorários e perícias judiciais."
+UBC20,Despesas de exercícios anteriores,Despesas de exercícios anteriores (elemento 92); o elemento de origem fica em natureza_despesa.csv.
+UBC21,"Seleção, capacitação, eventos e assinaturas","Seleção e treinamento, exposições, congressos e conferências, festividades, premiações, assinaturas de periódicos e anuidades."
+UBC22,Serviços de saúde e assistência social,"Serviços médicos, odontológicos e laboratoriais, perícias médicas, reabilitação, assistência social e serviços funerários."

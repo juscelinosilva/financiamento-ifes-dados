@@ -27,6 +27,9 @@ cadunico_curso.csv,matriculas_faixa_025_050sm,inteiro,4963,0,97
 cadunico_curso.csv,matriculas_faixa_050_100sm,inteiro,4963,0,90
 cadunico_curso.csv,matriculas_faixa_100_150sm,inteiro,4963,0,42
 cadunico_curso.csv,ind_cadunico,decimal,4963,0,883
+campus_novo_pac.csv,id_ies,inteiro,10,0,10
+campus_novo_pac.csv,id_municipio,inteiro,10,0,10
+campus_novo_pac.csv,credenciado_2025,inteiro,10,0,2
 cine_ch_ativos.csv,id_cine,texto,293,0,268
 cine_ch_ativos.csv,rotulo_cine_brasil,texto,293,0,268
 cine_ch_ativos.csv,grau,texto,293,0,4
@@ -128,6 +131,9 @@ ifes.csv,nome_municipio_sede,texto,71,0,64
 ifes.csv,sede_capital,inteiro,71,0,2
 ifes.csv,uf_sede,texto,71,0,27
 ifes.csv,regiao_sede,texto,71,0,5
+ifes.csv,ato_criacao,texto,71,0,68
+ifes.csv,data_criacao,texto,71,0,56
+ifes.csv,observacao,texto,71,60,10
 parametros_vigente.csv,id_cine,texto,270,0,270
 parametros_vigente.csv,rotulo_cine_brasil,texto,270,0,268
 parametros_vigente.csv,duracao_padrao_vigente,decimal,270,0,6
@@ -150,3 +156,14 @@ uf.csv,part_alimentacao,decimal,27,0,27
 uf.csv,part_moradia,decimal,27,0,27
 uf.csv,f_estimado,decimal,27,0,27
 uf.csv,f_ajustado,decimal,27,0,27
+ubc.csv,id_ubc,texto,22,0,22
+ubc.csv,nome_ubc,texto,22,0,22
+ubc.csv,descricao,texto,22,0,22
+natureza_despesa.csv,id_natureza_despesa,inteiro,596,0,596
+natureza_despesa.csv,nome_natureza_despesa,texto,596,0,438
+natureza_despesa.csv,id_ubc,texto,596,0,22
+natureza_despesa.csv,elemento_origem,inteiro,596,547,37
+natureza_despesa.csv,terceirizado,inteiro,596,0,2
+fonte.csv,id_fonte,inteiro,104,0,104
+fonte.csv,nome_fonte,texto,104,0,61
+fonte.csv,id_propria,inteiro,104,0,2

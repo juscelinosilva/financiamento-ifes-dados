@@ -12,3 +12,6 @@
 *.tmp
 # sistema
 .DS_Store
+# fora da publicação
+Claude outputs/
+bases_elaboradas/campus_novo_pac.csv

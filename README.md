@@ -6,7 +6,7 @@ Base de referência para uso geral das Instituições Federais de Ensino Superio
 
 As IFES podem reproduzir os cálculos, conferir os valores da sua instituição e reutilizar as bases em análises próprias. Todos os dados são **públicos e agregados** (por curso, turno, IFES, município ou UF); não há dados individuais de estudantes.
 
-Para começar, leia a nota `nt_bases_dados`, que descreve as fontes, as regras de construção e as verificações de cada base. As bases se relacionam pelos identificadores `id_ies`, `id_curso`, `id_cine_grau`, `id_municipio` e `id_uf`.
+Para começar, leia a nota `nt_bases_dados`, que descreve as fontes, as regras de construção e as verificações de cada base. As bases se relacionam pelos identificadores `id_ies`, `id_curso`, `id_cine_grau`, `id_municipio` e `id_uf`; as de custeio, por `id_natureza_despesa`, `id_ubc` e `id_fonte`, e às IFES pela unidade orçamentária (`id_uo`).
 
 ## Estrutura
 
@@ -31,9 +31,12 @@ Convenções: nomes de colunas em `snake_case`; identificadores com prefixo `id_
 | `cadunico_curso.csv` | Matrículas por faixa de renda *per capita* no Cadastro Único, por curso das IFES |
 | `bonus.csv` | Bônus de turno, de interiorização e de fora de sede, por IFES, município e turno |
 | `base_municipios.csv` | Municípios: Amazônia Legal, classificação REGIC e IDHM 2010 |
-| `ifes.csv` | Cadastro das IFES: sigla, município e UF da sede, região |
+| `ifes.csv` | Cadastro das IFES: sigla, unidade orçamentária, município e UF da sede, região, ato e data de criação e federalização |
 | `uf.csv` | UFs com a cesta de alimentos e o aluguel de referência |
 | `fato_pof_uf.csv` | Pesquisa de Orçamentos Familiares por UF e classe de renda |
+| `ubc.csv` | Unidades Básicas de Custeio (22), que agrupam as naturezas de despesa de custeio por finalidade |
+| `natureza_despesa.csv` | Naturezas de despesa de custeio (grupo 3), com a UBC, o elemento de origem das despesas de exercícios anteriores e a marca de serviço terceirizado |
+| `fonte.csv` | Fontes de recursos, com a marca de recurso próprio |
 
 A origem de cada base, as regras de construção e as verificações estão na nota `nt_bases_dados`. Os microdados do Censo e as demais fontes originais não fazem parte do repositório; as fontes são citadas nas notas.
 
@@ -42,6 +45,7 @@ A origem de cada base, as regras de construção e as verificações estão na n
 | Arquivo (`notas/`) | Tema |
 |---|---|
 | `nt_bases_dados.pdf` | Bases de dados da graduação das IFES |
+| `nt_ubc.pdf` | Unidades Básicas de Custeio (UBCs) |
 | `nt_mef_vigente.pdf` | Estimativa vigente do aluno equivalente e comparação com o MEF |
 | `nt_mef_indicadores.pdf` | Modelo de Estoque-Fluxo de Matrículas (MEF) |
 | `nt_ajuste_alimentacao_moradia.pdf` | Fator de Ajuste Alimentação–Moradia |
