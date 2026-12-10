@@ -156,12 +156,13 @@ uf.csv,part_alimentacao,decimal,27,0,27
 uf.csv,part_moradia,decimal,27,0,27
 uf.csv,f_estimado,decimal,27,0,27
 uf.csv,f_ajustado,decimal,27,0,27
-ubc.csv,id_ubc,texto,22,0,22
-ubc.csv,nome_ubc,texto,22,0,22
-ubc.csv,descricao,texto,22,0,22
+ubc.csv,id_ubc,texto,21,0,21
+ubc.csv,nome_ubc,texto,21,0,21
+ubc.csv,categoria,texto,21,0,5
+ubc.csv,descricao,texto,21,0,21
 natureza_despesa.csv,id_natureza_despesa,inteiro,596,0,596
 natureza_despesa.csv,nome_natureza_despesa,texto,596,0,438
-natureza_despesa.csv,id_ubc,texto,596,0,22
+natureza_despesa.csv,id_ubc,texto,596,0,21
 natureza_despesa.csv,elemento_origem,inteiro,596,547,37
 natureza_despesa.csv,terceirizado,inteiro,596,0,2
 fonte.csv,id_fonte,inteiro,104,0,104

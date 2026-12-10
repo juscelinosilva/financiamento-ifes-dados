@@ -34,7 +34,7 @@ Convenções: nomes de colunas em `snake_case`; identificadores com prefixo `id_
 | `ifes.csv` | Cadastro das IFES: sigla, unidade orçamentária, município e UF da sede, região, ato e data de criação e federalização |
 | `uf.csv` | UFs com a cesta de alimentos e o aluguel de referência |
 | `fato_pof_uf.csv` | Pesquisa de Orçamentos Familiares por UF e classe de renda |
-| `ubc.csv` | Unidades Básicas de Custeio (22), que agrupam as naturezas de despesa de custeio por finalidade |
+| `ubc.csv` | Unidades Básicas de Custeio (21), que agrupam as naturezas de despesa de custeio por finalidade |
 | `natureza_despesa.csv` | Naturezas de despesa de custeio (grupo 3), com a UBC, o elemento de origem das despesas de exercícios anteriores e a marca de serviço terceirizado |
 | `fonte.csv` | Fontes de recursos, com a marca de recurso próprio |
 
