@@ -30,6 +30,7 @@ Convenções: nomes de colunas em `snake_case`; identificadores com prefixo `id_
 | `cine_duracao.csv` | Duração padrão por rótulo-grau CINE, com a carga horária normativa |
 | `cine_ch_ativos.csv`, `cine_ch_inativos.csv`, `cine_ch_sem_curso.csv` | Carga horária mínima normativa por rótulo CINE, segundo a situação do rótulo |
 | `fato_docentes_pos.csv` | Vínculos de docentes com programas de pós-graduação *stricto sensu*, por IFES e ano, 2013 a 2025 |
+| `fato_forca_trabalho.csv` | Técnico-administrativos e docentes em exercício por regime de trabalho, por IFES e ano, 2010 a 2025 |
 | `campus_novo_pac.csv` | Campi do Novo PAC, com o município e a marca de credenciamento na CERES/MEC em 2025 |
 | `parametros_vigente.csv` | Duração e retenção padrão da estimativa vigente do aluno equivalente, por rótulo CINE |
 | `cadunico_curso.csv` | Matrículas por faixa de renda *per capita* no Cadastro Único, por curso das IFES |

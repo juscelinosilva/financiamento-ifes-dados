@@ -1287,6 +1287,61 @@
    }
   },
   {
+   "name": "fato_forca_trabalho",
+   "path": "bases_elaboradas/fato_forca_trabalho.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Tabela fato da força de trabalho das IFES por ano, 2010–2025: técnico-administrativos e docentes em exercício, por regime de trabalho, a partir do Censo da Educação Superior (nota ; ).",
+   "schema": {
+    "fields": [
+     {
+      "name": "ano",
+      "type": "integer",
+      "description": "Ano do Censo."
+     },
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IFES, chave de ifes.csv."
+     },
+     {
+      "name": "tecnicos",
+      "type": "integer",
+      "description": "Técnico-administrativos em educação da IFES."
+     },
+     {
+      "name": "docentes_integral_de",
+      "type": "integer",
+      "description": "Docentes em exercício em tempo integral com dedicação exclusiva."
+     },
+     {
+      "name": "docentes_integral_sem_de",
+      "type": "integer",
+      "description": "Docentes em exercício em tempo integral sem dedicação exclusiva."
+     },
+     {
+      "name": "docentes_parcial",
+      "type": "integer",
+      "description": "Docentes em exercício em tempo parcial."
+     }
+    ],
+    "primaryKey": [
+     "ano",
+     "id_ies"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ies",
+      "reference": {
+       "resource": "ifes",
+       "fields": "id_ies"
+      }
+     }
+    ]
+   }
+  },
+  {
    "name": "fato_aluno_equivalente",
    "path": "resultados_elaborados/fato_aluno_equivalente.csv",
    "format": "csv",

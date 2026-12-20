@@ -168,6 +168,12 @@ fonte.csv,id_propria,inteiro,104,0,2,,,"1 se são recursos próprios da UO: espe
 fato_docentes_pos.csv,ano,inteiro,866,0,13,PK,,Ano de referência da CAPES.
 fato_docentes_pos.csv,id_ies,inteiro,866,0,71,PK,ifes.id_ies,"Código da IFES, chave de ifes.csv."
 fato_docentes_pos.csv,vinculos_docentes_pos,inteiro,866,0,689,,,"Soma, sobre os programas da IFES, dos docentes da IFES informados pela CAPES; o docente que atua em mais de um programa é contado em cada um."
+fato_forca_trabalho.csv,ano,inteiro,1059,0,16,PK,,Ano do Censo.
+fato_forca_trabalho.csv,id_ies,inteiro,1059,0,71,PK,ifes.id_ies,"Código da IFES, chave de ifes.csv."
+fato_forca_trabalho.csv,tecnicos,inteiro,1059,0,861,,,Técnico-administrativos em educação da IFES.
+fato_forca_trabalho.csv,docentes_integral_de,inteiro,1059,0,834,,,Docentes em exercício em tempo integral com dedicação exclusiva.
+fato_forca_trabalho.csv,docentes_integral_sem_de,inteiro,1059,0,390,,,Docentes em exercício em tempo integral sem dedicação exclusiva.
+fato_forca_trabalho.csv,docentes_parcial,inteiro,1059,0,316,,,Docentes em exercício em tempo parcial.
 fato_aluno_equivalente.csv,ano,inteiro,5804,0,1,PK,,Ano do Censo (2025).
 fato_aluno_equivalente.csv,id_ies,inteiro,5804,0,71,PK,ifes.id_ies,"Código da IFES, chave de ifes.csv."
 fato_aluno_equivalente.csv,sigla_ies,texto,5804,0,71,,,Sigla da IFES.
