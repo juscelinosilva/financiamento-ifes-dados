@@ -203,3 +203,9 @@ uf.csv,part_alimentacao,decimal,27,0,27
 uf.csv,part_moradia,decimal,27,0,27
 uf.csv,f_estimado,decimal,27,0,27
 uf.csv,f_ajustado,decimal,27,0,27
+matriz_financiamento.csv,id_matriz,inteiro,18,0,18
+matriz_financiamento.csv,nome_matriz,texto,18,0,18
+fato_simec.csv,ano,inteiro,3736,0,6
+fato_simec.csv,id_uo,inteiro,3736,0,69
+fato_simec.csv,id_matriz,inteiro,3736,0,18
+fato_simec.csv,ploa,inteiro,3736,0,2929

@@ -6,7 +6,7 @@ Base de referência para uso geral das Instituições Federais de Ensino Superio
 
 As IFES podem reproduzir os cálculos, conferir os valores da sua instituição e reutilizar as bases em análises próprias. Todos os dados são **públicos e agregados** (por curso, turno, IFES, município ou UF); não há dados individuais de estudantes.
 
-Para começar, leia a nota `nt_bases_dados`, que descreve as fontes, as regras de construção e as verificações de cada base. As bases se relacionam pelos identificadores `id_ies`, `id_curso`, `id_cine_grau`, `id_municipio` e `id_uf`; as de custeio, por `id_natureza_despesa`, `id_ubc` e `id_fonte`, e às IFES pela unidade orçamentária (`id_uo`).
+Para começar, leia a nota `nt_bases_dados`, que descreve as fontes e as regras de construção de cada base. As bases se relacionam pelos identificadores `id_ies`, `id_curso`, `id_cine_grau`, `id_municipio` e `id_uf`; as de custeio, por `id_natureza_despesa`, `id_ubc` e `id_fonte`, e às IFES pela unidade orçamentária (`id_uo`).
 
 ## Estrutura
 
@@ -29,6 +29,8 @@ Convenções: nomes de colunas em `snake_case`; identificadores com prefixo `id_
 | `cine_ch_ativos.csv`, `cine_ch_inativos.csv`, `cine_ch_sem_curso.csv` | Carga horária mínima normativa por rótulo CINE, segundo a situação do rótulo |
 | `matricula_referencia.csv` | Matrícula de Referência e Aluno Equivalente de 2025 por curso e turno, com os coeficientes do MEF, a origem da referência (MEF ou matrícula observada) e os bônus |
 | `fato_docentes_pos.csv` | Vínculos de docentes com programas de pós-graduação *stricto sensu*, por IFES e ano, 2013 a 2025 |
+| `matriz_financiamento.csv` | Modelos de financiamento do orçamento das IFES no SIMEC (OCC, PNAES, CONDETUF, REUNI e outros), 18 linhas |
+| `fato_simec.csv` | PLOA de cada IFES por modelo de financiamento do SIMEC, 2022 a 2027 (2027: PLOA enviado ao Congresso) |
 | `campus_novo_pac.csv` | Campi do Novo PAC, com o município e a marca de credenciamento na CERES/MEC em 2025 |
 | `pesos_curso_2025.xlsx` | Planilha dos pesos de custo por curso de graduação: itens de infraestrutura usados, score, peso e Matrícula de Referência de 2025, mais as ABI com menos de 10 anos e os parâmetros |
 | `parametros_vigente.csv` | Duração e retenção padrão da estimativa vigente do aluno equivalente, por rótulo CINE |
@@ -42,7 +44,7 @@ Convenções: nomes de colunas em `snake_case`; identificadores com prefixo `id_
 | `natureza_despesa.csv` | Naturezas de despesa de custeio (grupo 3), com a UBC, o elemento de origem das despesas de exercícios anteriores e a marca de serviço terceirizado |
 | `fonte.csv` | Fontes de recursos, com a marca de recurso próprio |
 
-A origem de cada base, as regras de construção e as verificações estão na nota `nt_bases_dados`. A planilha `pesos_curso_2025.xlsx` está descrita na nota `nt_pesos_curso`, e a `campus_novo_pac.csv`, na `nt_novos_campi_pac`. Os microdados do Censo e as demais fontes originais não fazem parte do repositório; as fontes são citadas nas notas.
+A origem de cada base e as regras de construção estão na nota `nt_bases_dados`. A planilha `pesos_curso_2025.xlsx` está descrita na nota `nt_pesos_curso`, e a `campus_novo_pac.csv`, na `nt_novos_campi_pac`. Os microdados do Censo e as demais fontes originais não fazem parte do repositório; as fontes são citadas nas notas.
 
 ## Notas técnicas
 
