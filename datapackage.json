@@ -1287,8 +1287,8 @@
    }
   },
   {
-   "name": "fato_forca_trabalho",
-   "path": "bases_elaboradas/fato_forca_trabalho.csv",
+   "name": "docente_e_tecnicos",
+   "path": "bases_elaboradas/docente_e_tecnicos.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
