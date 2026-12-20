@@ -18,7 +18,7 @@ id_cine,rotulo_cine_brasil,grau,id_cine_grau,situacao,carga_horaria_minima_norma
 0414M01,Marketing,T,0414M01T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
 0416G01,Gestão comercial,T,0416G01T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0
 0421M01,Mediação,T,0421M01T,sem_curso_ifes,,,8.0,inep,0,0
-0421S01,Serviços jurídicos e cartoriais,T,0421S01T,sem_curso_ifes,,,8.0,inep,0,0
+0421S01,Serviços jurídicos e cartoriais,T,0421S01T,sem_curso_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Gestão de Serviços Judiciais e Notariais",8.0,inep,0,0
 0499P01,"Programas abrangendo negócios, administração e direito em processo de definição da classificação",,,sem_curso_ifes,,,,,0,0
 0599P01,"Programas abrangendo ciências naturais, matemática e estatística em processo de definição da classificação",,,sem_curso_ifes,,,,,0,0
 0612B01,Banco de dados,T,0612B01T,sem_curso_ifes,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,0,0

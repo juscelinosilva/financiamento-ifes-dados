@@ -3,7 +3,7 @@ id_cine,rotulo_cine_brasil,grau,id_cine_grau,situacao,carga_horaria_minima_norma
 0114E01,Economia doméstica formação de professor,L,0114E01L,historico_inativo,3200.0,Resolução CNE/CP nº 4/2024,2,rotulo_formacao_professor,0,0,2009,2017
 0114E08,Estatística formação de professor,L,0114E08L,historico_inativo,3200.0,Resolução CNE/CP nº 4/2024,2,rotulo_formacao_professor,0,0,2009,2012
 0115L21,Letras tradutor e intérprete formação de professor,L,0115L21L,historico_inativo,3200.0,Resolução CNE/CP nº 4/2024,2,rotulo_formacao_professor,0,0,2010,2014
-0221T01,Teologia,B,0221T01B,historico_inativo,,,4,ppc,0,0,2009,2014
+0221T01,Teologia,B,0221T01B,historico_inativo,2900.0,Resolução CNE/CES nº 4/2016 (art. 12; DCN de Teologia),4,ppc,0,0,2009,2014
 0412G01,Gestão financeira,T,0412G01T,historico_inativo,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1,norma,0,0,2014,2022
 0413G08,Gestão de serviços,T,0413G08T,historico_inativo,,"Grau T por equivalência de perfil (UFAM, Administração Universitária: 2.100 h, 3 anos, autorização 2001); sem norma ou PPC localizado",3,equivalencia,0,0,2011,2018
 0710E01,Engenharia,B,0710E01B,historico_inativo,3600.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Engenharias')",1,norma,0,0,2009,2023

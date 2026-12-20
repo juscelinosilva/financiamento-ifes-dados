@@ -61,7 +61,7 @@ id_cine,rotulo_cine_brasil,grau,id_cine_grau,situacao,carga_horaria_minima_norma
 0188P01,Programas interdisciplinares abrangendo educação,L,0188P01L,ativo_ifes,3200.0,Resolução CNE/CP nº 4/2024,5.0,censo_2024,25,6,2010,2024
 0211A01,Animação,B,0211A01B,ativo_ifes,,,5.0,censo_2024,3,3,2009,2024
 0211C01,Cinema e audiovisual,B,0211C01B,ativo_ifes,2700.0,"Resolução CNE/CES nº 2/2007 (Anexo, grupo 'Cinema e Audiovisual/Comunicação Social')",1.0,norma,16,16,2009,2024
-0211D01,Design gráfico,B,0211D01B,ativo_ifes,,,5.0,censo_2024,4,3,2009,2024
+0211D01,Design gráfico,B,0211D01B,ativo_ifes,2400.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Design'; por equivalência de denominação)",5.0,censo_2024,4,3,2009,2024
 0211D01,Design gráfico,T,0211D01T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2009,2024
 0211P01,Produção audiovisual,B,0211P01B,ativo_ifes,,,5.0,censo_2024,1,1,2023,2024
 0211P02,Produção cênica,T,0211P02T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,3,3,2009,2024
@@ -72,8 +72,8 @@ id_cine,rotulo_cine_brasil,grau,id_cine_grau,situacao,carga_horaria_minima_norma
 0211P05,Produção multimídia,T,0211P05T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2013,2024
 0212D01,Desenho industrial,B,0212D01B,ativo_ifes,2400.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Design'; por equivalência de denominação)",3.0,equivalencia,2,2,2009,2024
 0212D02,Design,B,0212D02B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,24,21,2009,2024
-0212D03,Design de interiores,B,0212D03B,ativo_ifes,,,5.0,censo_2024,2,2,2009,2024
-0212D04,Design de produto,B,0212D04B,ativo_ifes,,,5.0,censo_2024,4,4,2009,2024
+0212D03,Design de interiores,B,0212D03B,ativo_ifes,2400.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Design'; por equivalência de denominação)",5.0,censo_2024,2,2,2009,2024
+0212D04,Design de produto,B,0212D04B,ativo_ifes,2400.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Design'; por equivalência de denominação)",5.0,censo_2024,4,4,2009,2024
 0212D04,Design de produto,T,0212D04T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2010,2024
 0212M01,Moda,B,0212M01B,ativo_ifes,2700.0,Resolução CNE/CES nº 3/2026 (art. 11),1.0,norma,6,6,2009,2024
 0212M01,Moda,T,0212M01T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2009,2024
@@ -119,7 +119,7 @@ id_cine,rotulo_cine_brasil,grau,id_cine_grau,situacao,carga_horaria_minima_norma
 0312C01,Ciência política,B,0312C01B,ativo_ifes,2400.0,"Resolução CNE/CES nº 17/2002 (art. 3º) c/c Resolução CNE/CES nº 2/2007 (Anexo, 'Ciências Sociais')",1.0,norma,9,9,2009,2024
 0312C02,Ciências sociais,B,0312C02B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,50,44,2009,2024
 0312G01,Geografia,B,0312G01B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,50,45,2009,2024
-0312R01,Relações internacionais,B,0312R01B,ativo_ifes,,Sem norma nacional que defina a carga horária mínima,1.0,norma,25,24,2009,2024
+0312R01,Relações internacionais,B,0312R01B,ativo_ifes,2700.0,Resolução CNE/CES nº 4/2017 (art. 9º; DCN de Relações Internacionais),1.0,norma,25,24,2009,2024
 0312S01,Sociologia,B,0312S01B,ativo_ifes,2400.0,"Resolução CNE/CES nº 17/2002 (art. 3º) c/c Resolução CNE/CES nº 2/2007 (Anexo, 'Ciências Sociais')",1.0,norma,1,1,2011,2024
 0313P01,Psicologia,B,0313P01B,ativo_ifes,4000.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,57,47,2009,2024
 0321C01,Comunicação social,B,0321C01B,ativo_ifes,2700.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Comunicação Social')",1.0,norma,4,3,2009,2024
@@ -146,7 +146,7 @@ id_cine,rotulo_cine_brasil,grau,id_cine_grau,situacao,carga_horaria_minima_norma
 0413G09,Gestão do agronegócio,B,0413G09B,ativo_ifes,,,5.0,censo_2024,3,2,2009,2024
 0413G09,Gestão do agronegócio,T,0413G09T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,3,3,2009,2024
 0413G11,Gestão hospitalar,T,0413G11T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2011,2024
-0413G12,Gestão pública,B,0413G12B,ativo_ifes,,,5.0,censo_2024,6,6,2009,2024
+0413G12,Gestão pública,B,0413G12B,ativo_ifes,3000.0,"Resolução CNE/CES nº 1/2014 (art. 11; DCN de Administração Pública, que abrange a Gestão Pública)",5.0,censo_2024,6,6,2009,2024
 0413G12,Gestão pública,T,0413G12T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,5,5,2009,2024
 0413L01,Logística,T,0413L01T,ativo_ifes,1600.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2009,2024
 0414P01,Publicidade e propaganda,B,0414P01B,ativo_ifes,2700.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Comunicação Social')",1.0,norma,21,18,2009,2024
@@ -166,7 +166,7 @@ id_cine,rotulo_cine_brasil,grau,id_cine_grau,situacao,carga_horaria_minima_norma
 0521C01,Ciências ambientais,B,0521C01B,ativo_ifes,,,5.0,censo_2024,9,9,2009,2024
 0521E01,Ecologia,B,0521E01B,ativo_ifes,,,5.0,censo_2024,6,6,2009,2024
 0531Q01,Química,B,0531Q01B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,49,41,2009,2024
-0531Q02,Química industrial e tecnológica,B,0531Q02B,ativo_ifes,,,5.0,censo_2024,26,24,2009,2024
+0531Q02,Química industrial e tecnológica,B,0531Q02B,ativo_ifes,2400.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Química'; por equivalência de denominação)",5.0,censo_2024,26,24,2009,2024
 0531Q02,Química industrial e tecnológica,T,0531Q02T,ativo_ifes,2400.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Cosméticos e Processos Químicos",5.0,censo_2024,3,3,2009,2024
 0532G01,Geofísica,B,0532G01B,ativo_ifes,,,5.0,censo_2024,7,7,2009,2024
 0532G02,Geologia,B,0532G02B,ativo_ifes,3600.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,27,27,2009,2024
@@ -180,17 +180,17 @@ id_cine,rotulo_cine_brasil,grau,id_cine_grau,situacao,carga_horaria_minima_norma
 0541M01,Matemática,B,0541M01B,ativo_ifes,2400.0,Resolução CNE/CES nº 2/2007 (Anexo),1.0,norma,38,34,2009,2024
 0541M02,Matemática aplicada e computacional,B,0541M02B,ativo_ifes,2400.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Matemática'; por equivalência de denominação)",3.0,equivalencia,13,13,2009,2024
 0542C01,Ciências atuariais,B,0542C01B,ativo_ifes,,,5.0,censo_2024,11,11,2009,2024
-0542E01,Estatística,B,0542E01B,ativo_ifes,3000.0,"Resolução CNE/CES nº 2/2007 (Anexo); DCN: Parecer CNE/CES nº 1/2026, homologado em 10/11/2026",1.0,norma,26,26,2009,2024
+0542E01,Estatística,B,0542E01B,ativo_ifes,3000.0,Resolução CNE/CES nº 2/2026 (art. 20),1.0,norma,26,26,2009,2024
 0588P01,"Programas interdisciplinares abrangendo ciências naturais, matemática e estatística",B,0588P01B,ativo_ifes,,,5.0,censo_2024,45,22,2009,2024
 0612R01,Redes de computadores,T,0612R01T,ativo_ifes,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,2,2,2009,2024
 0612S01,Segurança da informação,T,0612S01T,ativo_ifes,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,1,1,2024,2024
 0613C01,Ciência da computação,B,0613C01B,ativo_ifes,3200.0,"Resolução CNE/CES nº 5/2016, art. 11, II",1.0,norma,69,54,2012,2024
 0613E01,Engenharia de software,B,0613E01B,ativo_ifes,3200.0,"Resolução CNE/CES nº 5/2016, art. 11, II",1.0,norma,12,10,2009,2024
-0613I01,Inteligência artificial,B,0613I01B,ativo_ifes,3000.0,"DCN de Estatística por equivalência (Parecer CNE/CES nº 1/2026, homologado em 10/11/2026)",3.0,equivalencia,1,1,2024,2024
+0613I01,Inteligência artificial,B,0613I01B,ativo_ifes,,,5.0,censo_2024,1,1,2024,2024
 0613S01,Sistemas de informação,B,0613S01B,ativo_ifes,3000.0,"Resolução CNE/CES nº 2/2007 (Anexo, 'Sistema de Informação')",1.0,norma,55,39,2014,2024
-0613S01,Sistemas de informação,T,0613S01T,ativo_ifes,,,5.0,censo_2024,7,5,2024,2024
+0613S01,Sistemas de informação,T,0613S01T,ativo_ifes,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024); correspondência INEP: Análise e Desenvolvimento de Sistemas",5.0,censo_2024,7,5,2024,2024
 0613S02,Sistemas para internet,T,0613S02T,ativo_ifes,2000.0,"Catálogo Nacional de Cursos Superiores de Tecnologia — 4ª edição (Portaria MEC nº 514, de 4 de junho de 2024)",1.0,norma,4,3,2010,2024
-0681C01,Ciência de dados,B,0681C01B,ativo_ifes,3000.0,"DCN de Estatística por equivalência (Parecer CNE/CES nº 1/2026, homologado em 10/11/2026)",3.0,equivalencia,4,3,2024,2024
+0681C01,Ciência de dados,B,0681C01B,ativo_ifes,3000.0,"Resolução CNE/CES nº 2/2026 (art. 20; 'Estatística e Ciência de Dados', por equivalência de denominação)",3.0,equivalencia,4,3,2024,2024
 0681C01,Ciência de dados,T,0681C01T,ativo_ifes,,,5.0,censo_2024,1,1,2024,2024
 0681C02,Computação e Tecnologias da Informação e Comunicação (TIC) em biociências e saúde,B,0681C02B,ativo_ifes,,,5.0,censo_2024,2,2,2024,2024
 0681C02,Computação e Tecnologias da Informação e Comunicação (TIC) em biociências e saúde,T,0681C02T,ativo_ifes,,,5.0,censo_2024,1,1,2024,2024
