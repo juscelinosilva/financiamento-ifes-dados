@@ -12,10 +12,12 @@ Para começar, leia a nota `nt_bases_dados`, que descreve as fontes e as regras 
 
 | Conteúdo | Quantidade |
 |---|---|
-| Tabelas em `bases_elaboradas/` | 27 (11 fato e 16 dimensão) |
-| Tabelas em `resultados_elaborados/` | 3 (2 fato e 1 dimensão), mais a planilha `pesos_curso_2025.xlsx` |
-| Total de tabelas (CSV) | 30 (13 fato e 17 dimensão) |
+| Tabelas em `bases_elaboradas/` | 27 (11 fato e 16 dimensão), com 205.192 linhas e 2.408.190 valores |
+| Tabelas em `resultados_elaborados/` | 3 (2 fato e 1 dimensão), com 9.558 linhas e 200.708 valores, mais a planilha `pesos_curso_2025.xlsx` |
+| Total de tabelas (CSV) | 30 (13 fato e 17 dimensão), com 214.750 linhas e 2.608.898 valores |
 | Notas técnicas em `notas/` | 15 (PDF) |
+
+Valores são o número de linhas vezes o de colunas de cada tabela. As linhas não incluem o cabeçalho.
 
 Convenção dos nomes: `tb_f_` é uma tabela **fato**, que guarda medidas (contagens, valores, notas) por chave, como `tb_f_curso_ano` (matrículas por curso e ano); `tb_d_` é uma tabela **dimensão**, que guarda os atributos descritivos de uma entidade, como `tb_d_ifes` (sigla, município e UF de cada IFES). O nome termina, quando útil, com a granularidade (`_ies`, `_curso`, `_programa`, `_uf`) e com o nível de ensino (`_grad`, `_pos`).
 
