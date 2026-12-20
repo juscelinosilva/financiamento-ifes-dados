@@ -20,35 +20,35 @@ notas/                 notas técnicas em PDF
 
 ## Bases elaboradas
 
-Convenções: tabelas fato têm o prefixo `tb_f_` e tabelas dimensão, `tb_dim_`; nomes de colunas em `snake_case`; identificadores com prefixo `id_`; indicadores 0/1 com o nome direto do atributo; turno com as letras N, I, M e V (noturno, integral, matutino e vespertino); chave do rótulo CINE com o grau (`id_cine_grau`).
+Convenções: tabelas fato têm o prefixo `tb_f_` e tabelas dimensão, `tb_d_`; nomes de colunas em `snake_case`; identificadores com prefixo `id_`; indicadores 0/1 com o nome direto do atributo; turno com as letras N, I, M e V (noturno, integral, matutino e vespertino); chave do rótulo CINE com o grau (`id_cine_grau`).
 
 | Arquivo | Conteúdo |
 |---|---|
 | `tb_f_curso_ano.csv` | Censo da Educação Superior (cursos de graduação das IFES), por curso e ano, 2010 a 2025, com o rótulo-grau CINE |
 | `tb_f_curso_ano_turno.csv` | Vagas, ingressantes, matrículas e concluintes por curso, ano e turno |
-| `tb_dim_curso.csv` | Ano de início de cada curso e indicador de curso novo |
-| `tb_dim_cine_duracao.csv` | Duração padrão por rótulo-grau CINE, com a carga horária normativa |
-| `tb_dim_cine_ch_ativos.csv`, `tb_dim_cine_ch_inativos.csv`, `tb_dim_cine_ch_sem_curso.csv` | Carga horária mínima normativa por rótulo CINE, segundo a situação do rótulo |
-| `tb_f_docentes_pos.csv` | Vínculos de docentes com programas de pós-graduação *stricto sensu*, por IFES e ano, 2013 a 2025 |
-| `tb_f_docente_e_tecnicos.csv` | Técnico-administrativos e docentes em exercício por regime de trabalho, por IFES e ano, 2010 a 2025 |
-| `tb_dim_campus_novo_pac.csv` | Campi do Novo PAC, com o município e a marca de credenciamento na CERES/MEC em 2025 |
-| `tb_dim_parametros_vigente.csv` | Duração e retenção padrão da estimativa vigente do aluno equivalente, por rótulo CINE |
+| `tb_d_curso.csv` | Ano de início de cada curso e indicador de curso novo |
+| `tb_d_cine_duracao.csv` | Duração padrão por rótulo-grau CINE, com a carga horária normativa |
+| `tb_d_cine_carga_horaria_ativo.csv`, `tb_d_cine_carga_horaria_inativo.csv`, `tb_d_cine_carga_horaria_sem_curso.csv` | Carga horária mínima normativa por rótulo CINE, segundo a situação do rótulo |
+| `tb_f_docente_pos_ies.csv` | Vínculos de docentes com programas de pós-graduação *stricto sensu*, por IFES e ano, 2013 a 2025 |
+| `tb_f_forca_trabalho_ies.csv` | Técnico-administrativos e docentes em exercício por regime de trabalho, por IFES e ano, 2010 a 2025 |
+| `tb_d_campus_novo_pac.csv` | Campi do Novo PAC, com o município e a marca de credenciamento na CERES/MEC em 2025 |
+| `tb_d_parametro_cine.csv` | Duração e retenção padrão da estimativa vigente do aluno equivalente, por rótulo CINE |
 | `tb_f_cadunico_curso.csv` | Matrículas por faixa de renda *per capita* no Cadastro Único, por curso das IFES |
-| `tb_dim_bonus.csv` | Bônus de turno, de interiorização e de fora de sede, por IFES, município e turno |
-| `tb_dim_municipio.csv` | Municípios: Amazônia Legal, classificação REGIC e IDHM 2010 |
-| `tb_dim_ifes.csv` | Cadastro das IFES: sigla, unidade orçamentária, município e UF da sede, região, ato e data de criação e federalização |
-| `tb_dim_uf.csv` | UFs com a cesta de alimentos e o aluguel de referência |
+| `tb_d_bonus.csv` | Bônus de turno, de interiorização e de fora de sede, por IFES, município e turno |
+| `tb_d_municipio.csv` | Municípios: Amazônia Legal, classificação REGIC e IDHM 2010 |
+| `tb_d_ifes.csv` | Cadastro das IFES: sigla, unidade orçamentária, município e UF da sede, região, ato e data de criação e federalização |
+| `tb_d_uf.csv` | UFs com a cesta de alimentos e o aluguel de referência |
 | `tb_f_pof_uf.csv` | Pesquisa de Orçamentos Familiares por UF e classe de renda |
-| `tb_dim_ubc.csv` | Unidades Básicas de Custeio (21), que agrupam as naturezas de despesa de custeio por finalidade |
-| `tb_dim_natureza_despesa.csv` | Naturezas de despesa de custeio (grupo 3), com a UBC, o elemento de origem das despesas de exercícios anteriores e a marca de serviço terceirizado |
-| `tb_dim_fonte.csv` | Fontes de recursos, com a marca de recurso próprio |
-| `tb_f_discentes_pos.csv` | Discentes matriculados e titulados no mestrado e no doutorado por IFES e programa de pós-graduação, 2025 |
-| `tb_f_qualidade_pos.csv` | Nota CAPES dos programas de pós-graduação das IFES, 2024 e 2025 |
-| `tb_dim_programa_pos.csv` | Programas de pós-graduação: nome, área de avaliação, ano de início e modalidade |
-| `tb_f_qualidade_graduacao.csv` | Conceito Enade, IDD e CPC dos cursos presenciais (CPC 2021 a 2023; Enade 2025 das licenciaturas e de Medicina) |
-| `tb_f_residencia_saude.csv` | Residência médica e multiprofissional em saúde por IFES, instituição e programa, com as bolsas, 2026 |
+| `tb_d_ubc.csv` | Unidades Básicas de Custeio (21), que agrupam as naturezas de despesa de custeio por finalidade |
+| `tb_d_natureza_despesa.csv` | Naturezas de despesa de custeio (grupo 3), com a UBC, o elemento de origem das despesas de exercícios anteriores e a marca de serviço terceirizado |
+| `tb_d_fonte_recurso.csv` | Fontes de recursos, com a marca de recurso próprio |
+| `tb_f_discente_pos_programa.csv` | Discentes matriculados e titulados no mestrado e no doutorado por IFES e programa de pós-graduação, 2025 |
+| `tb_f_nota_capes_programa.csv` | Nota CAPES dos programas de pós-graduação das IFES, 2024 e 2025 |
+| `tb_d_programa_pos.csv` | Programas de pós-graduação: nome, área de avaliação, ano de início e modalidade |
+| `tb_f_cpc_enade_curso.csv` | Conceito Enade, IDD e CPC dos cursos presenciais (CPC 2021 a 2023; Enade 2025 das licenciaturas e de Medicina) |
+| `tb_f_residencia_programa.csv` | Residência médica e multiprofissional em saúde por IFES, instituição e programa, com as bolsas, 2026 |
 | `tb_f_residencia_multi_profissao.csv` | Bolsas da residência multiprofissional por categoria profissional, 2026 |
-| `tb_dim_hospital_residencia.csv` | Instituições (CNPJ) das residências em saúde e a IFES a que se ligam |
+| `tb_d_hospital_residencia.csv` | Instituições (CNPJ) das residências em saúde e a IFES a que se ligam |
 
 ## Resultados elaborados
 
@@ -56,12 +56,12 @@ Resultados dos modelos de financiamento, calculados a partir das bases acima. Di
 
 | Arquivo | Conteúdo |
 |---|---|
-| `tb_f_aluno_equivalente_graduacao.csv` | Matrícula de Referência e Aluno Equivalente de 2025 por curso e turno, com os coeficientes do MEF, a origem da referência (MEF ou matrícula observada) e os bônus |
-| `tb_f_orcamento_matriz.csv` | Resultado da distribuição do orçamento: PLOA de cada IFES por modelo de financiamento, 2022 a 2027 (2027: PLOA enviado ao Congresso) |
-| `tb_dim_matriz_financiamento.csv` | Modelos de financiamento (matrizes) pelos quais o SIMEC distribui o orçamento das IFES: OCC, PNAES, CONDETUF, REUNI e outros, 18 linhas |
+| `tb_f_aluno_equivalente_grad.csv` | Matrícula de Referência e Aluno Equivalente de 2025 por curso e turno, com os coeficientes do MEF, a origem da referência (MEF ou matrícula observada) e os bônus |
+| `tb_f_ploa_matriz_ies.csv` | Resultado da distribuição do orçamento: PLOA de cada IFES por modelo de financiamento, 2022 a 2027 (2027: PLOA enviado ao Congresso) |
+| `tb_d_matriz_financiamento.csv` | Modelos de financiamento (matrizes) pelos quais o SIMEC distribui o orçamento das IFES: OCC, PNAES, CONDETUF, REUNI e outros, 18 linhas |
 | `pesos_curso_2025.xlsx` | Planilha dos pesos de custo por curso de graduação: itens de infraestrutura usados, score, peso e Matrícula de Referência de 2025, mais as ABI com menos de 10 anos e os parâmetros |
 
-A origem de cada base e as regras de construção estão na nota `nt_bases_dados`; o aluno equivalente, na `nt_mef_indicadores` e na `nt_mef_vigente`. A planilha `pesos_curso_2025.xlsx` está descrita na nota `nt_pesos_curso`, e a `tb_dim_campus_novo_pac.csv`, na `nt_novos_campi_pac`. Chaves e relações entre os arquivos estão em `datapackage.json`. Os microdados do Censo e as demais fontes originais não fazem parte do repositório; as fontes são citadas nas notas.
+A origem de cada base e as regras de construção estão na nota `nt_bases_dados`; o aluno equivalente, na `nt_mef_indicadores` e na `nt_mef_vigente`. A planilha `pesos_curso_2025.xlsx` está descrita na nota `nt_pesos_curso`, e a `tb_d_campus_novo_pac.csv`, na `nt_novos_campi_pac`. Chaves e relações entre os arquivos estão em `datapackage.json`. Os microdados do Censo e as demais fontes originais não fazem parte do repositório; as fontes são citadas nas notas.
 
 ## Notas técnicas
 
@@ -89,7 +89,7 @@ Diretoria de Modelos de Financiamento da Rede de IFES (DMF/SESu/MEC), com a Coor
 
 ## Valores de 2027
 
-Os valores de 2027 em `tb_f_orcamento_matriz.csv` são os do PLOA enviado ao Congresso Nacional e podem mudar na tramitação.
+Os valores de 2027 em `tb_f_ploa_matriz_ies.csv` são os do PLOA enviado ao Congresso Nacional e podem mudar na tramitação.
 
 ## Licença e citação
 

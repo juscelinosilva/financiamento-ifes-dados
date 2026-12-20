@@ -97,28 +97,28 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "tb_dim_ifes",
+       "resource": "tb_d_ifes",
        "fields": "id_ies"
       }
      },
      {
       "fields": "id_curso",
       "reference": {
-       "resource": "tb_dim_curso",
+       "resource": "tb_d_curso",
        "fields": "id_curso"
       }
      },
      {
       "fields": "id_municipio",
       "reference": {
-       "resource": "tb_dim_municipio",
+       "resource": "tb_d_municipio",
        "fields": "id_municipio"
       }
      },
      {
       "fields": "id_cine_grau",
       "reference": {
-       "resource": "tb_dim_cine_duracao",
+       "resource": "tb_d_cine_duracao",
        "fields": "id_cine_grau"
       }
      }
@@ -200,28 +200,28 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "tb_dim_ifes",
+       "resource": "tb_d_ifes",
        "fields": "id_ies"
       }
      },
      {
       "fields": "id_curso",
       "reference": {
-       "resource": "tb_dim_curso",
+       "resource": "tb_d_curso",
        "fields": "id_curso"
       }
      },
      {
       "fields": "id_municipio",
       "reference": {
-       "resource": "tb_dim_municipio",
+       "resource": "tb_d_municipio",
        "fields": "id_municipio"
       }
      },
      {
       "fields": "id_cine_grau",
       "reference": {
-       "resource": "tb_dim_cine_duracao",
+       "resource": "tb_d_cine_duracao",
        "fields": "id_cine_grau"
       }
      }
@@ -229,8 +229,8 @@
    }
   },
   {
-   "name": "tb_dim_curso",
-   "path": "bases_elaboradas/tb_dim_curso.csv",
+   "name": "tb_d_curso",
+   "path": "bases_elaboradas/tb_d_curso.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -285,7 +285,7 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "tb_dim_ifes",
+       "resource": "tb_d_ifes",
        "fields": "id_ies"
       }
      }
@@ -293,8 +293,8 @@
    }
   },
   {
-   "name": "tb_dim_municipio",
-   "path": "bases_elaboradas/tb_dim_municipio.csv",
+   "name": "tb_d_municipio",
+   "path": "bases_elaboradas/tb_d_municipio.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -338,8 +338,8 @@
    }
   },
   {
-   "name": "tb_dim_cine_ch_ativos",
-   "path": "bases_elaboradas/tb_dim_cine_ch_ativos.csv",
+   "name": "tb_d_cine_carga_horaria_ativo",
+   "path": "bases_elaboradas/tb_d_cine_carga_horaria_ativo.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -418,8 +418,8 @@
    }
   },
   {
-   "name": "tb_dim_cine_ch_inativos",
-   "path": "bases_elaboradas/tb_dim_cine_ch_inativos.csv",
+   "name": "tb_d_cine_carga_horaria_inativo",
+   "path": "bases_elaboradas/tb_d_cine_carga_horaria_inativo.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -498,8 +498,8 @@
    }
   },
   {
-   "name": "tb_dim_cine_ch_sem_curso",
-   "path": "bases_elaboradas/tb_dim_cine_ch_sem_curso.csv",
+   "name": "tb_d_cine_carga_horaria_sem_curso",
+   "path": "bases_elaboradas/tb_d_cine_carga_horaria_sem_curso.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -565,8 +565,8 @@
    }
   },
   {
-   "name": "tb_dim_cine_duracao",
-   "path": "bases_elaboradas/tb_dim_cine_duracao.csv",
+   "name": "tb_d_cine_duracao",
+   "path": "bases_elaboradas/tb_d_cine_duracao.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -646,7 +646,7 @@
      {
       "name": "sigla_ies",
       "type": "string",
-      "description": "Sigla da IES, a de tb_dim_ifes.csv (UFCIRJ e UFCIMG com esses nomes)."
+      "description": "Sigla da IES, a de tb_d_ifes.csv (UFCIRJ e UFCIMG com esses nomes)."
      },
      {
       "name": "categoria_administrativa",
@@ -727,14 +727,14 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "tb_dim_ifes",
+       "resource": "tb_d_ifes",
        "fields": "id_ies"
       }
      },
      {
       "fields": "id_curso",
       "reference": {
-       "resource": "tb_dim_curso",
+       "resource": "tb_d_curso",
        "fields": "id_curso"
       }
      }
@@ -742,8 +742,8 @@
    }
   },
   {
-   "name": "tb_dim_uf",
-   "path": "bases_elaboradas/tb_dim_uf.csv",
+   "name": "tb_d_uf",
+   "path": "bases_elaboradas/tb_d_uf.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -778,7 +778,7 @@
      {
       "name": "id_municipio_capital",
       "type": "integer",
-      "description": "Código IBGE (7 dígitos) da capital de referência, chave de tb_dim_municipio.csv."
+      "description": "Código IBGE (7 dígitos) da capital de referência, chave de tb_d_municipio.csv."
      },
      {
       "name": "itens_cesta",
@@ -848,7 +848,7 @@
      {
       "fields": "id_municipio_capital",
       "reference": {
-       "resource": "tb_dim_municipio",
+       "resource": "tb_d_municipio",
        "fields": "id_municipio"
       }
      }
@@ -867,7 +867,7 @@
      {
       "name": "id_uf",
       "type": "integer",
-      "description": "Código IBGE da UF, chave de tb_dim_uf.csv."
+      "description": "Código IBGE da UF, chave de tb_d_uf.csv."
      },
      {
       "name": "id_pof",
@@ -934,7 +934,7 @@
      {
       "fields": "id_uf",
       "reference": {
-       "resource": "tb_dim_uf",
+       "resource": "tb_d_uf",
        "fields": "id_uf"
       }
      }
@@ -942,8 +942,8 @@
    }
   },
   {
-   "name": "tb_dim_bonus",
-   "path": "bases_elaboradas/tb_dim_bonus.csv",
+   "name": "tb_d_bonus",
+   "path": "bases_elaboradas/tb_d_bonus.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -990,14 +990,14 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "tb_dim_ifes",
+       "resource": "tb_d_ifes",
        "fields": "id_ies"
       }
      },
      {
       "fields": "id_municipio",
       "reference": {
-       "resource": "tb_dim_municipio",
+       "resource": "tb_d_municipio",
        "fields": "id_municipio"
       }
      }
@@ -1005,8 +1005,8 @@
    }
   },
   {
-   "name": "tb_dim_parametros_vigente",
-   "path": "bases_elaboradas/tb_dim_parametros_vigente.csv",
+   "name": "tb_d_parametro_cine",
+   "path": "bases_elaboradas/tb_d_parametro_cine.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1040,8 +1040,8 @@
    }
   },
   {
-   "name": "tb_dim_ifes",
-   "path": "bases_elaboradas/tb_dim_ifes.csv",
+   "name": "tb_d_ifes",
+   "path": "bases_elaboradas/tb_d_ifes.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1116,7 +1116,7 @@
      {
       "fields": "id_municipio_sede",
       "reference": {
-       "resource": "tb_dim_municipio",
+       "resource": "tb_d_municipio",
        "fields": "id_municipio"
       }
      }
@@ -1124,8 +1124,8 @@
    }
   },
   {
-   "name": "tb_dim_ubc",
-   "path": "bases_elaboradas/tb_dim_ubc.csv",
+   "name": "tb_d_ubc",
+   "path": "bases_elaboradas/tb_d_ubc.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1159,8 +1159,8 @@
    }
   },
   {
-   "name": "tb_dim_natureza_despesa",
-   "path": "bases_elaboradas/tb_dim_natureza_despesa.csv",
+   "name": "tb_d_natureza_despesa",
+   "path": "bases_elaboradas/tb_d_natureza_despesa.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1180,7 +1180,7 @@
      {
       "name": "id_ubc",
       "type": "string",
-      "description": "UBC da natureza, chave de tb_dim_ubc.csv."
+      "description": "UBC da natureza, chave de tb_d_ubc.csv."
      },
      {
       "name": "elemento_origem",
@@ -1200,7 +1200,7 @@
      {
       "fields": "id_ubc",
       "reference": {
-       "resource": "tb_dim_ubc",
+       "resource": "tb_d_ubc",
        "fields": "id_ubc"
       }
      }
@@ -1208,8 +1208,8 @@
    }
   },
   {
-   "name": "tb_dim_fonte",
-   "path": "bases_elaboradas/tb_dim_fonte.csv",
+   "name": "tb_d_fonte_recurso",
+   "path": "bases_elaboradas/tb_d_fonte_recurso.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1238,8 +1238,8 @@
    }
   },
   {
-   "name": "tb_f_docentes_pos",
-   "path": "bases_elaboradas/tb_f_docentes_pos.csv",
+   "name": "tb_f_docente_pos_ies",
+   "path": "bases_elaboradas/tb_f_docente_pos_ies.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1254,7 +1254,7 @@
      {
       "name": "id_ies",
       "type": "integer",
-      "description": "Código da IFES, chave de tb_dim_ifes.csv."
+      "description": "Código da IFES, chave de tb_d_ifes.csv."
      },
      {
       "name": "vinculos_docentes_pos",
@@ -1270,7 +1270,7 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "tb_dim_ifes",
+       "resource": "tb_d_ifes",
        "fields": "id_ies"
       }
      }
@@ -1278,8 +1278,8 @@
    }
   },
   {
-   "name": "tb_f_docente_e_tecnicos",
-   "path": "bases_elaboradas/tb_f_docente_e_tecnicos.csv",
+   "name": "tb_f_forca_trabalho_ies",
+   "path": "bases_elaboradas/tb_f_forca_trabalho_ies.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1294,7 +1294,7 @@
      {
       "name": "id_ies",
       "type": "integer",
-      "description": "Código da IFES, chave de tb_dim_ifes.csv."
+      "description": "Código da IFES, chave de tb_d_ifes.csv."
      },
      {
       "name": "tecnicos",
@@ -1325,7 +1325,7 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "tb_dim_ifes",
+       "resource": "tb_d_ifes",
        "fields": "id_ies"
       }
      }
@@ -1333,8 +1333,8 @@
    }
   },
   {
-   "name": "tb_f_aluno_equivalente_graduacao",
-   "path": "resultados_elaborados/tb_f_aluno_equivalente_graduacao.csv",
+   "name": "tb_f_aluno_equivalente_grad",
+   "path": "resultados_elaborados/tb_f_aluno_equivalente_grad.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1349,7 +1349,7 @@
      {
       "name": "id_ies",
       "type": "integer",
-      "description": "Código da IFES, chave de tb_dim_ifes.csv."
+      "description": "Código da IFES, chave de tb_d_ifes.csv."
      },
      {
       "name": "sigla_ies",
@@ -1374,7 +1374,7 @@
      {
       "name": "id_cine_grau",
       "type": "string",
-      "description": "Chave do rótulo-grau CINE, chave de tb_dim_cine_duracao.csv."
+      "description": "Chave do rótulo-grau CINE, chave de tb_d_cine_duracao.csv."
      },
      {
       "name": "duracao_padrao_anos",
@@ -1512,28 +1512,28 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "tb_dim_ifes",
+       "resource": "tb_d_ifes",
        "fields": "id_ies"
       }
      },
      {
       "fields": "id_curso",
       "reference": {
-       "resource": "tb_dim_curso",
+       "resource": "tb_d_curso",
        "fields": "id_curso"
       }
      },
      {
       "fields": "id_municipio",
       "reference": {
-       "resource": "tb_dim_municipio",
+       "resource": "tb_d_municipio",
        "fields": "id_municipio"
       }
      },
      {
       "fields": "id_cine_grau",
       "reference": {
-       "resource": "tb_dim_cine_duracao",
+       "resource": "tb_d_cine_duracao",
        "fields": "id_cine_grau"
       }
      }
@@ -1541,8 +1541,8 @@
    }
   },
   {
-   "name": "tb_dim_matriz_financiamento",
-   "path": "resultados_elaborados/tb_dim_matriz_financiamento.csv",
+   "name": "tb_d_matriz_financiamento",
+   "path": "resultados_elaborados/tb_d_matriz_financiamento.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1566,8 +1566,8 @@
    }
   },
   {
-   "name": "tb_f_orcamento_matriz",
-   "path": "resultados_elaborados/tb_f_orcamento_matriz.csv",
+   "name": "tb_f_ploa_matriz_ies",
+   "path": "resultados_elaborados/tb_f_ploa_matriz_ies.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1582,12 +1582,12 @@
      {
       "name": "id_uo",
       "type": "integer",
-      "description": "Unidade orçamentária da IFES, chave de tb_dim_ifes.csv."
+      "description": "Unidade orçamentária da IFES, chave de tb_d_ifes.csv."
      },
      {
       "name": "id_matriz",
       "type": "integer",
-      "description": "Modelo de financiamento, chave de tb_dim_matriz_financiamento.csv."
+      "description": "Modelo de financiamento, chave de tb_d_matriz_financiamento.csv."
      },
      {
       "name": "ploa",
@@ -1604,14 +1604,14 @@
      {
       "fields": "id_uo",
       "reference": {
-       "resource": "tb_dim_ifes",
+       "resource": "tb_d_ifes",
        "fields": "id_uo"
       }
      },
      {
       "fields": "id_matriz",
       "reference": {
-       "resource": "tb_dim_matriz_financiamento",
+       "resource": "tb_d_matriz_financiamento",
        "fields": "id_matriz"
       }
      }
@@ -1619,8 +1619,8 @@
    }
   },
   {
-   "name": "tb_f_discentes_pos",
-   "path": "bases_elaboradas/tb_f_discentes_pos.csv",
+   "name": "tb_f_discente_pos_programa",
+   "path": "bases_elaboradas/tb_f_discente_pos_programa.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1635,12 +1635,12 @@
      {
       "name": "id_ies",
       "type": "integer",
-      "description": "Código da IFES, chave de tb_dim_ifes.csv."
+      "description": "Código da IFES, chave de tb_d_ifes.csv."
      },
      {
       "name": "id_programa",
       "type": "string",
-      "description": "Código do programa na CAPES, chave de tb_dim_programa_pos.csv."
+      "description": "Código do programa na CAPES, chave de tb_d_programa_pos.csv."
      },
      {
       "name": "mestrado_matriculados",
@@ -1672,14 +1672,14 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "tb_dim_ifes",
+       "resource": "tb_d_ifes",
        "fields": "id_ies"
       }
      },
      {
       "fields": "id_programa",
       "reference": {
-       "resource": "tb_dim_programa_pos",
+       "resource": "tb_d_programa_pos",
        "fields": "id_programa"
       }
      }
@@ -1687,8 +1687,8 @@
    }
   },
   {
-   "name": "tb_f_qualidade_pos",
-   "path": "bases_elaboradas/tb_f_qualidade_pos.csv",
+   "name": "tb_f_nota_capes_programa",
+   "path": "bases_elaboradas/tb_f_nota_capes_programa.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1703,12 +1703,12 @@
      {
       "name": "id_ies",
       "type": "integer",
-      "description": "Código da IFES, chave de tb_dim_ifes.csv."
+      "description": "Código da IFES, chave de tb_d_ifes.csv."
      },
      {
       "name": "id_programa",
       "type": "string",
-      "description": "Código do programa na CAPES, chave de tb_dim_programa_pos.csv."
+      "description": "Código do programa na CAPES, chave de tb_d_programa_pos.csv."
      },
      {
       "name": "nota_programa",
@@ -1725,14 +1725,14 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "tb_dim_ifes",
+       "resource": "tb_d_ifes",
        "fields": "id_ies"
       }
      },
      {
       "fields": "id_programa",
       "reference": {
-       "resource": "tb_dim_programa_pos",
+       "resource": "tb_d_programa_pos",
        "fields": "id_programa"
       }
      }
@@ -1740,8 +1740,8 @@
    }
   },
   {
-   "name": "tb_dim_programa_pos",
-   "path": "bases_elaboradas/tb_dim_programa_pos.csv",
+   "name": "tb_d_programa_pos",
+   "path": "bases_elaboradas/tb_d_programa_pos.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1790,8 +1790,8 @@
    }
   },
   {
-   "name": "tb_f_qualidade_graduacao",
-   "path": "bases_elaboradas/tb_f_qualidade_graduacao.csv",
+   "name": "tb_f_cpc_enade_curso",
+   "path": "bases_elaboradas/tb_f_cpc_enade_curso.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1806,12 +1806,12 @@
      {
       "name": "id_ies",
       "type": "integer",
-      "description": "Código da IFES, chave de tb_dim_ifes.csv."
+      "description": "Código da IFES, chave de tb_d_ifes.csv."
      },
      {
       "name": "id_curso",
       "type": "integer",
-      "description": "Código do curso, chave de tb_dim_curso.csv."
+      "description": "Código do curso, chave de tb_d_curso.csv."
      },
      {
       "name": "id_area_avaliacao",
@@ -1907,14 +1907,14 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "tb_dim_ifes",
+       "resource": "tb_d_ifes",
        "fields": "id_ies"
       }
      },
      {
       "fields": "id_curso",
       "reference": {
-       "resource": "tb_dim_curso",
+       "resource": "tb_d_curso",
        "fields": "id_curso"
       }
      }
@@ -1922,8 +1922,8 @@
    }
   },
   {
-   "name": "tb_dim_hospital_residencia",
-   "path": "bases_elaboradas/tb_dim_hospital_residencia.csv",
+   "name": "tb_d_hospital_residencia",
+   "path": "bases_elaboradas/tb_d_hospital_residencia.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1948,7 +1948,7 @@
      {
       "name": "id_ies",
       "type": "integer",
-      "description": "Código da IFES a que a instituição se vincula, chave de tb_dim_ifes.csv."
+      "description": "Código da IFES a que a instituição se vincula, chave de tb_d_ifes.csv."
      }
     ],
     "primaryKey": [
@@ -1958,7 +1958,7 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "tb_dim_ifes",
+       "resource": "tb_d_ifes",
        "fields": "id_ies"
       }
      }
@@ -1966,8 +1966,8 @@
    }
   },
   {
-   "name": "tb_f_residencia_saude",
-   "path": "bases_elaboradas/tb_f_residencia_saude.csv",
+   "name": "tb_f_residencia_programa",
+   "path": "bases_elaboradas/tb_f_residencia_programa.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1982,12 +1982,12 @@
      {
       "name": "id_ies",
       "type": "integer",
-      "description": "Código da IFES, chave de tb_dim_ifes.csv."
+      "description": "Código da IFES, chave de tb_d_ifes.csv."
      },
      {
       "name": "id_hospital",
       "type": "integer",
-      "description": "CNPJ da instituição, chave de tb_dim_hospital_residencia.csv."
+      "description": "CNPJ da instituição, chave de tb_d_hospital_residencia.csv."
      },
      {
       "name": "tipo_residencia",
@@ -2026,14 +2026,14 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "tb_dim_ifes",
+       "resource": "tb_d_ifes",
        "fields": "id_ies"
       }
      },
      {
       "fields": "id_hospital",
       "reference": {
-       "resource": "tb_dim_hospital_residencia",
+       "resource": "tb_d_hospital_residencia",
        "fields": "id_hospital"
       }
      }
@@ -2057,12 +2057,12 @@
      {
       "name": "id_ies",
       "type": "integer",
-      "description": "Código da IFES, chave de tb_dim_ifes.csv."
+      "description": "Código da IFES, chave de tb_d_ifes.csv."
      },
      {
       "name": "id_hospital",
       "type": "integer",
-      "description": "CNPJ da instituição, chave de tb_dim_hospital_residencia.csv."
+      "description": "CNPJ da instituição, chave de tb_d_hospital_residencia.csv."
      },
      {
       "name": "programa",
@@ -2091,14 +2091,14 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "tb_dim_ifes",
+       "resource": "tb_d_ifes",
        "fields": "id_ies"
       }
      },
      {
       "fields": "id_hospital",
       "reference": {
-       "resource": "tb_dim_hospital_residencia",
+       "resource": "tb_d_hospital_residencia",
        "fields": "id_hospital"
       }
      }
@@ -2106,8 +2106,8 @@
    }
   },
   {
-   "name": "tb_dim_campus_novo_pac",
-   "path": "bases_elaboradas/tb_dim_campus_novo_pac.csv",
+   "name": "tb_d_campus_novo_pac",
+   "path": "bases_elaboradas/tb_d_campus_novo_pac.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -2117,12 +2117,12 @@
      {
       "name": "id_ies",
       "type": "integer",
-      "description": "Código da IFES, chave de tb_dim_ifes.csv."
+      "description": "Código da IFES, chave de tb_d_ifes.csv."
      },
      {
       "name": "id_municipio",
       "type": "integer",
-      "description": "Código IBGE do município do campus, chave de tb_dim_municipio.csv."
+      "description": "Código IBGE do município do campus, chave de tb_d_municipio.csv."
      },
      {
       "name": "credenciado_2025",
@@ -2138,14 +2138,14 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "tb_dim_ifes",
+       "resource": "tb_d_ifes",
        "fields": "id_ies"
       }
      },
      {
       "fields": "id_municipio",
       "reference": {
-       "resource": "tb_dim_municipio",
+       "resource": "tb_d_municipio",
        "fields": "id_municipio"
       }
      }
