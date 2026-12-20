@@ -11,8 +11,10 @@ Para começar, leia a nota `nt_bases_dados`, que descreve as fontes e as regras 
 ## Estrutura
 
 ```
-bases_elaboradas/      arquivos .csv elaborados (UTF-8, vírgula como separador, ponto decimal) e a planilha pesos_curso_2025.xlsx
-dicionario_colunas.csv nome, tipo, nulos e valores distintos de cada coluna de cada base
+bases_elaboradas/      bases elaboradas a partir de dados observados (UTF-8, vírgula como separador, ponto decimal)
+resultados_elaborados/ resultados dos modelos: aluno equivalente, orçamento distribuído por matriz e pesos de custo por curso
+datapackage.json       descrição legível por máquina: colunas, tipos, chaves primárias e estrangeiras de cada arquivo
+dicionario_colunas.csv tipo, nulos, chaves e descrição de cada coluna de cada arquivo
 notas/                 notas técnicas em PDF
 ```
 
@@ -27,12 +29,8 @@ Convenções: nomes de colunas em `snake_case`; identificadores com prefixo `id_
 | `curso_ano_inicio.csv` | Ano de início de cada curso e indicador de curso novo |
 | `cine_duracao.csv` | Duração padrão por rótulo-grau CINE, com a carga horária normativa |
 | `cine_ch_ativos.csv`, `cine_ch_inativos.csv`, `cine_ch_sem_curso.csv` | Carga horária mínima normativa por rótulo CINE, segundo a situação do rótulo |
-| `aluno_equivalente.csv` | Matrícula de Referência e Aluno Equivalente de 2025 por curso e turno, com os coeficientes do MEF, a origem da referência (MEF ou matrícula observada) e os bônus |
 | `fato_docentes_pos.csv` | Vínculos de docentes com programas de pós-graduação *stricto sensu*, por IFES e ano, 2013 a 2025 |
-| `matriz_financiamento.csv` | Modelos de financiamento do orçamento das IFES no SIMEC (OCC, PNAES, CONDETUF, REUNI e outros), 18 linhas |
-| `fato_simec.csv` | PLOA de cada IFES por modelo de financiamento do SIMEC, 2022 a 2027 (2027: PLOA enviado ao Congresso) |
 | `campus_novo_pac.csv` | Campi do Novo PAC, com o município e a marca de credenciamento na CERES/MEC em 2025 |
-| `pesos_curso_2025.xlsx` | Planilha dos pesos de custo por curso de graduação: itens de infraestrutura usados, score, peso e Matrícula de Referência de 2025, mais as ABI com menos de 10 anos e os parâmetros |
 | `parametros_vigente.csv` | Duração e retenção padrão da estimativa vigente do aluno equivalente, por rótulo CINE |
 | `cadunico_curso.csv` | Matrículas por faixa de renda *per capita* no Cadastro Único, por curso das IFES |
 | `bonus.csv` | Bônus de turno, de interiorização e de fora de sede, por IFES, município e turno |
@@ -44,13 +42,26 @@ Convenções: nomes de colunas em `snake_case`; identificadores com prefixo `id_
 | `natureza_despesa.csv` | Naturezas de despesa de custeio (grupo 3), com a UBC, o elemento de origem das despesas de exercícios anteriores e a marca de serviço terceirizado |
 | `fonte.csv` | Fontes de recursos, com a marca de recurso próprio |
 
-A origem de cada base e as regras de construção estão na nota `nt_bases_dados`. A planilha `pesos_curso_2025.xlsx` está descrita na nota `nt_pesos_curso`, e a `campus_novo_pac.csv`, na `nt_novos_campi_pac`. Os microdados do Censo e as demais fontes originais não fazem parte do repositório; as fontes são citadas nas notas.
+## Resultados elaborados
+
+Resultados dos modelos de financiamento, calculados a partir das bases acima. Diferem das bases por não serem dados observados.
+
+| Arquivo | Conteúdo |
+|---|---|
+| `fato_aluno_equivalente.csv` | Matrícula de Referência e Aluno Equivalente de 2025 por curso e turno, com os coeficientes do MEF, a origem da referência (MEF ou matrícula observada) e os bônus |
+| `fato_orcamento_matriz.csv` | Resultado da distribuição do orçamento: PLOA de cada IFES por modelo de financiamento, 2022 a 2027 (2027: PLOA enviado ao Congresso) |
+| `matriz_financiamento.csv` | Modelos de financiamento (matrizes) pelos quais o SIMEC distribui o orçamento das IFES: OCC, PNAES, CONDETUF, REUNI e outros, 18 linhas |
+| `pesos_curso_2025.xlsx` | Planilha dos pesos de custo por curso de graduação: itens de infraestrutura usados, score, peso e Matrícula de Referência de 2025, mais as ABI com menos de 10 anos e os parâmetros |
+
+A origem de cada base e as regras de construção estão na nota `nt_bases_dados`; o aluno equivalente, na `nt_mef_indicadores` e na `nt_mef_vigente`. A planilha `pesos_curso_2025.xlsx` está descrita na nota `nt_pesos_curso`, e a `campus_novo_pac.csv`, na `nt_novos_campi_pac`. Chaves e relações entre os arquivos estão em `datapackage.json`. Os microdados do Censo e as demais fontes originais não fazem parte do repositório; as fontes são citadas nas notas.
 
 ## Notas técnicas
 
 | Arquivo (`notas/`) | Tema |
 |---|---|
 | `nt_bases_dados.pdf` | Bases de dados da graduação das IFES |
+| `nt_base_turno.pdf` | Base por turno: construção e rótulo de turno |
+| `nt_regra_abi.pdf` | Cursos de Área Básica de Ingresso: regra de permanência nas bases |
 | `nt_ubc.pdf` | Unidades Básicas de Custeio (UBCs) |
 | `nt_mef_vigente.pdf` | Estimativa vigente do aluno equivalente e comparação com o MEF |
 | `nt_mef_indicadores.pdf` | Modelo de Estoque-Fluxo de Matrículas (MEF) |
@@ -68,9 +79,9 @@ A origem de cada base e as regras de construção estão na nota `nt_bases_dados
 
 Diretoria de Modelos de Financiamento da Rede de IFES (DMF/SESu/MEC), com a Coordenação-Geral de Planejamento e Orçamento das Instituições Federais de Educação Superior (CGPO), coordenada por Aline Pereira Leal, e a Coordenação-Geral de Estudos e Estratégias de Financiamento (CGEEF), coordenada por Wescley de Freitas Barbosa.
 
-## Valores do PLOA 2027
+## Valores de 2027
 
-Os valores do PNAES enviados ao PLOA 2027 não fazem parte deste repositório.
+Os valores de 2027 em `fato_orcamento_matriz.csv` são os do PLOA enviado ao Congresso Nacional e podem mudar na tramitação.
 
 ## Licença e citação
 

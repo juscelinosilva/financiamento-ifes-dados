@@ -1,0 +1,1623 @@
+{
+ "name": "financiamento-ifes-dados",
+ "title": "Bases de dados do financiamento das IFES (DMF/SESu/MEC)",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ],
+ "resources": [
+  {
+   "name": "fato_curso_ano",
+   "path": "bases_elaboradas/fato_curso_ano.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Uma linha por curso e ano de 2010 a 2025, sem os curso-anos de ABI com 10 anos ou mais (77.183 linhas; 71 IFES). Acrescenta o rótulo-grau CINE (id_cine_grau). O turno não consta desta base: vagas, ingressantes, matrículas e concluintes por turno estão em fato_curso_ano_turno.csv, e as colunas de matrículas por deficiência, faixa etária, reserva de vagas e apoio social não são divididas por turno na fonte.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ano",
+      "type": "integer",
+      "description": "Ano do Censo."
+     },
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IES."
+     },
+     {
+      "name": "id_curso",
+      "type": "integer",
+      "description": "Código do curso."
+     },
+     {
+      "name": "id_municipio",
+      "type": "integer",
+      "description": "Código IBGE do município (da fonte)."
+     },
+     {
+      "name": "nome_curso",
+      "type": "string",
+      "description": "Nome do curso."
+     },
+     {
+      "name": "id_cine",
+      "type": "string",
+      "description": "Código do rótulo CINE Brasil, sem aspas."
+     },
+     {
+      "name": "nome_curso_cine",
+      "type": "string",
+      "description": "Nome do rótulo CINE Brasil."
+     },
+     {
+      "name": "tipo_grau_academico",
+      "type": "integer",
+      "description": "Código do grau: 1 bacharelado, 2 licenciatura, 3 tecnológico; 0 em todos os cursos ABI. Quando o Censo vinha vazio (43 curso-anos), foi preenchido com o grau do rótulo e, em Biotecnologia da UFAM (2010–2014), com bacharelado, definido pela DMF. Sem nulos."
+     },
+     {
+      "name": "id_cine_grau",
+      "type": "string",
+      "description": "Chave do rótulo-grau, código misto: id_cine seguido da letra do grau (B bacharelado, L licenciatura, T tecnológico, N neutro, nos ABIs); 312 valores distintos."
+     },
+     {
+      "name": "origem_id_cine_grau",
+      "type": "string",
+      "description": "Como o grau foi atribuído: censo_ano, mesmo_curso_outro_ano, mapa_codigo_antigo."
+     },
+     {
+      "name": "matriculas_deficiencia",
+      "type": "integer",
+      "description": "Matrículas de estudantes com deficiência (da fonte)."
+     },
+     {
+      "name": "matriculas_18_24",
+      "type": "integer",
+      "description": "Matrículas de estudantes de 18 a 24 anos (da fonte)."
+     },
+     {
+      "name": "matriculas_reserva_vaga",
+      "type": "integer",
+      "description": "Matrículas por reserva de vagas (da fonte)."
+     },
+     {
+      "name": "matriculas_apoio_social",
+      "type": "integer",
+      "description": "Matrículas com apoio social (da fonte)."
+     }
+    ],
+    "primaryKey": [
+     "ano",
+     "id_ies",
+     "id_curso"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ies",
+      "reference": {
+       "resource": "ifes",
+       "fields": "id_ies"
+      }
+     },
+     {
+      "fields": "id_curso",
+      "reference": {
+       "resource": "curso_ano_inicio",
+       "fields": "id_curso"
+      }
+     },
+     {
+      "fields": "id_municipio",
+      "reference": {
+       "resource": "base_municipios",
+       "fields": "id_municipio"
+      }
+     },
+     {
+      "fields": "id_cine_grau",
+      "reference": {
+       "resource": "cine_duracao",
+       "fields": "id_cine_grau"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "fato_curso_ano_turno",
+   "path": "bases_elaboradas/fato_curso_ano_turno.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Tabela fato da matrícula de referência: uma linha por curso, ano e turno (87.603 linhas), só com chaves, o indicador de turno estimado e as medidas. Os atributos do município, do grau e os bônus ficam nas dimensões. Os curso-anos de ABI só constam se o curso tinha menos de 10 anos no ano.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ano",
+      "type": "integer",
+      "description": "Ano do Censo."
+     },
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IES."
+     },
+     {
+      "name": "id_curso",
+      "type": "integer",
+      "description": "Código do curso."
+     },
+     {
+      "name": "id_municipio",
+      "type": "integer",
+      "description": "Código IBGE do município."
+     },
+     {
+      "name": "id_cine_grau",
+      "type": "string",
+      "description": "Chave do rótulo-grau, código misto: id_cine seguido da letra do grau (B bacharelado, L licenciatura, T tecnológico, N neutro, nos ABIs)."
+     },
+     {
+      "name": "turno",
+      "type": "string",
+      "description": "Turno da linha: N noturno; I, M e V para o diurno (I também nos cursos com mais de um turno diurno)."
+     },
+     {
+      "name": "turno_estimado",
+      "type": "integer",
+      "description": "1 se o rótulo do turno é estimado."
+     },
+     {
+      "name": "vagas",
+      "type": "integer",
+      "description": "Vagas ofertadas no turno da linha."
+     },
+     {
+      "name": "ingressantes",
+      "type": "integer",
+      "description": "Ingressantes no turno da linha."
+     },
+     {
+      "name": "matriculas",
+      "type": "integer",
+      "description": "Matrículas no turno da linha."
+     },
+     {
+      "name": "concluintes",
+      "type": "integer",
+      "description": "Concluintes no turno da linha."
+     }
+    ],
+    "primaryKey": [
+     "ano",
+     "id_ies",
+     "id_curso",
+     "turno"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ies",
+      "reference": {
+       "resource": "ifes",
+       "fields": "id_ies"
+      }
+     },
+     {
+      "fields": "id_curso",
+      "reference": {
+       "resource": "curso_ano_inicio",
+       "fields": "id_curso"
+      }
+     },
+     {
+      "fields": "id_municipio",
+      "reference": {
+       "resource": "base_municipios",
+       "fields": "id_municipio"
+      }
+     },
+     {
+      "fields": "id_cine_grau",
+      "reference": {
+       "resource": "cine_duracao",
+       "fields": "id_cine_grau"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "curso_ano_inicio",
+   "path": "bases_elaboradas/curso_ano_inicio.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Uma linha por curso (6.448), com o ano de início do curso e o identificador de curso novo. O id_ies é o da IES mais recente do curso.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IES mais recente do curso."
+     },
+     {
+      "name": "id_curso",
+      "type": "integer",
+      "description": "Código do curso."
+     },
+     {
+      "name": "nome_curso",
+      "type": "string",
+      "description": "Nome do curso."
+     },
+     {
+      "name": "ano_inicio",
+      "type": "integer",
+      "description": "Ano de início do curso."
+     },
+     {
+      "name": "ano_referencia",
+      "type": "integer",
+      "description": "Ano de referência da idade do curso (2025; parâmetro alterável)."
+     },
+     {
+      "name": "curso_novo",
+      "type": "integer",
+      "description": "1 se ano_referencia - ano_inicio < 10; 0 caso contrário."
+     },
+     {
+      "name": "fonte_ano_inicio",
+      "type": "string",
+      "description": "Origem do ano de início: emec, emec_sucessor, censo_primeiro_ano ou censo_2025_dt_inicio (data de início de funcionamento do Censo 2025, para cursos novos)."
+     },
+     {
+      "name": "ano_inicio_impreciso",
+      "type": "integer",
+      "description": "1 se o ano de início é o primeiro ano do Censo disponível e pode ser anterior; 0 caso contrário."
+     }
+    ],
+    "primaryKey": [
+     "id_curso"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ies",
+      "reference": {
+       "resource": "ifes",
+       "fields": "id_ies"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "base_municipios",
+   "path": "bases_elaboradas/base_municipios.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Uma linha por município (5.571), com a Amazônia Legal, a classificação REGIC 2018 e o IDHM de 2010.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_municipio",
+      "type": "integer",
+      "description": "Código IBGE (7 dígitos)."
+     },
+     {
+      "name": "nome_municipio",
+      "type": "string",
+      "description": "Nome do município."
+     },
+     {
+      "name": "uf",
+      "type": "string",
+      "description": "Sigla da unidade da federação."
+     },
+     {
+      "name": "amazonia_legal",
+      "type": "integer",
+      "description": "1 se o município pertence à Amazônia Legal, conforme o art. 2º da Lei Complementar nº 124/2007 ; 0 caso contrário."
+     },
+     {
+      "name": "regic",
+      "type": "string",
+      "description": "Nível hierárquico REGIC 2018 (1A, 1B, 1C, 2A, 2B, 2C, 3A, 3B, 4A, 4B, 5); integrantes de arranjo populacional recebem o nível da Cidade."
+     },
+     {
+      "name": "idhm_2010",
+      "type": "number",
+      "description": "Índice de Desenvolvimento Humano Municipal de 2010 (PNUD, Ipea e Fundação João Pinheiro). Nulo em 6 municípios criados depois de 2010."
+     }
+    ],
+    "primaryKey": [
+     "id_municipio"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "uf",
+      "reference": {
+       "resource": "uf",
+       "fields": "sigla_uf"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "cine_ch_ativos",
+   "path": "bases_elaboradas/cine_ch_ativos.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Rótulos-grau com curso de IFES no Censo 2024 ou 2025 (293), com a carga horária normativa e a origem do grau.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_cine",
+      "type": "string",
+      "description": "Código do rótulo CINE Brasil."
+     },
+     {
+      "name": "rotulo_cine_brasil",
+      "type": "string",
+      "description": "Nome do rótulo."
+     },
+     {
+      "name": "grau",
+      "type": "string",
+      "description": "Grau do rótulo: B, L, T ou N (neutro, ABI)."
+     },
+     {
+      "name": "id_cine_grau",
+      "type": "string",
+      "description": "Chave do rótulo-grau, código misto: id_cine seguido da letra do grau (B bacharelado, L licenciatura, T tecnológico, N neutro, nos ABIs)."
+     },
+     {
+      "name": "situacao",
+      "type": "string",
+      "description": "Situação do rótulo: ativo_ifes, historico_inativo ou sem_curso_ifes."
+     },
+     {
+      "name": "carga_horaria_minima_normativa_h",
+      "type": "integer",
+      "description": "Carga horária mínima normativa (horas), quando há norma."
+     },
+     {
+      "name": "norma",
+      "type": "string",
+      "description": "Norma que fixa a carga horária (texto livre)."
+     },
+     {
+      "name": "id_origem_grau",
+      "type": "integer",
+      "description": "Código da origem do grau (1 norma; 2 rótulo de formação de professor; 3 equivalência; 4 PPC; 5 Censo 2024; 6 Censo histórico; 7 neutro ABI; 8 INEP; 9 Censo 2025)."
+     },
+     {
+      "name": "origem_grau",
+      "type": "string",
+      "description": "Nome da origem do grau, conforme id_origem_grau."
+     },
+     {
+      "name": "n_cursos_censo_2024",
+      "type": "integer",
+      "description": "Número de cursos do rótulo no Censo 2024."
+     },
+     {
+      "name": "n_ies_censo_2024",
+      "type": "integer",
+      "description": "Número de IES com o rótulo no Censo 2024."
+     },
+     {
+      "name": "primeiro_ano_censo",
+      "type": "integer",
+      "description": "Primeiro ano do rótulo-grau no Censo."
+     },
+     {
+      "name": "ultimo_ano_censo",
+      "type": "integer",
+      "description": "Último ano do rótulo-grau no Censo."
+     }
+    ],
+    "primaryKey": [
+     "id_cine_grau"
+    ]
+   }
+  },
+  {
+   "name": "cine_ch_inativos",
+   "path": "bases_elaboradas/cine_ch_inativos.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Rótulos-grau que tiveram curso de IFES no Censo, mas não em 2024 nem em 2025 (23).",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_cine",
+      "type": "string",
+      "description": "Código do rótulo CINE Brasil."
+     },
+     {
+      "name": "rotulo_cine_brasil",
+      "type": "string",
+      "description": "Nome do rótulo."
+     },
+     {
+      "name": "grau",
+      "type": "string",
+      "description": "Grau do rótulo: B, L, T ou N (neutro, ABI)."
+     },
+     {
+      "name": "id_cine_grau",
+      "type": "string",
+      "description": "Chave do rótulo-grau, código misto: id_cine seguido da letra do grau (B bacharelado, L licenciatura, T tecnológico, N neutro, nos ABIs)."
+     },
+     {
+      "name": "situacao",
+      "type": "string",
+      "description": "Situação do rótulo: ativo_ifes, historico_inativo ou sem_curso_ifes."
+     },
+     {
+      "name": "carga_horaria_minima_normativa_h",
+      "type": "integer",
+      "description": "Carga horária mínima normativa (horas), quando há norma."
+     },
+     {
+      "name": "norma",
+      "type": "string",
+      "description": "Norma que fixa a carga horária (texto livre)."
+     },
+     {
+      "name": "id_origem_grau",
+      "type": "integer",
+      "description": "Código da origem do grau (1 norma; 2 rótulo de formação de professor; 3 equivalência; 4 PPC; 5 Censo 2024; 6 Censo histórico; 7 neutro ABI; 8 INEP; 9 Censo 2025)."
+     },
+     {
+      "name": "origem_grau",
+      "type": "string",
+      "description": "Nome da origem do grau, conforme id_origem_grau."
+     },
+     {
+      "name": "n_cursos_censo_2024",
+      "type": "integer",
+      "description": "Número de cursos do rótulo no Censo 2024."
+     },
+     {
+      "name": "n_ies_censo_2024",
+      "type": "integer",
+      "description": "Número de IES com o rótulo no Censo 2024."
+     },
+     {
+      "name": "primeiro_ano_censo",
+      "type": "integer",
+      "description": "Primeiro ano do rótulo-grau no Censo."
+     },
+     {
+      "name": "ultimo_ano_censo",
+      "type": "integer",
+      "description": "Último ano do rótulo-grau no Censo."
+     }
+    ],
+    "primaryKey": [
+     "id_cine_grau"
+    ]
+   }
+  },
+  {
+   "name": "cine_ch_sem_curso",
+   "path": "bases_elaboradas/cine_ch_sem_curso.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Rótulos do CINE Brasil sem curso de IFES no Censo (99; 13 sem grau definido, que ficam fora da tabela de duração).",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_cine",
+      "type": "string",
+      "description": "Código do rótulo CINE Brasil."
+     },
+     {
+      "name": "rotulo_cine_brasil",
+      "type": "string",
+      "description": "Nome do rótulo."
+     },
+     {
+      "name": "grau",
+      "type": "string",
+      "description": "Grau do rótulo: B, L, T ou N (neutro, ABI)."
+     },
+     {
+      "name": "id_cine_grau",
+      "type": "string",
+      "description": "Chave do rótulo-grau, código misto: id_cine seguido da letra do grau (B bacharelado, L licenciatura, T tecnológico, N neutro, nos ABIs)."
+     },
+     {
+      "name": "situacao",
+      "type": "string",
+      "description": "Situação do rótulo: ativo_ifes, historico_inativo ou sem_curso_ifes."
+     },
+     {
+      "name": "carga_horaria_minima_normativa_h",
+      "type": "integer",
+      "description": "Carga horária mínima normativa (horas), quando há norma."
+     },
+     {
+      "name": "norma",
+      "type": "string",
+      "description": "Norma que fixa a carga horária (texto livre)."
+     },
+     {
+      "name": "id_origem_grau",
+      "type": "integer",
+      "description": "Código da origem do grau (1 norma; 2 rótulo de formação de professor; 3 equivalência; 4 PPC; 5 Censo 2024; 6 Censo histórico; 7 neutro ABI; 8 INEP; 9 Censo 2025)."
+     },
+     {
+      "name": "origem_grau",
+      "type": "string",
+      "description": "Nome da origem do grau, conforme id_origem_grau."
+     },
+     {
+      "name": "n_cursos_censo_2024",
+      "type": "integer",
+      "description": "Número de cursos do rótulo no Censo 2024."
+     },
+     {
+      "name": "n_ies_censo_2024",
+      "type": "integer",
+      "description": "Número de IES com o rótulo no Censo 2024."
+     }
+    ]
+   }
+  },
+  {
+   "name": "cine_duracao",
+   "path": "bases_elaboradas/cine_duracao.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Uma linha por rótulo-grau (402), com a carga horária normativa e a duração padrão (; regra em ).",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_cine_grau",
+      "type": "string",
+      "description": "Chave do rótulo-grau, código misto: id_cine seguido da letra do grau (B bacharelado, L licenciatura, T tecnológico, N neutro, nos ABIs)."
+     },
+     {
+      "name": "id_cine",
+      "type": "string",
+      "description": "Código do rótulo CINE Brasil."
+     },
+     {
+      "name": "rotulo_cine_brasil",
+      "type": "string",
+      "description": "Nome do rótulo."
+     },
+     {
+      "name": "grau",
+      "type": "string",
+      "description": "Grau (B, L, T, N)."
+     },
+     {
+      "name": "id_area_geral",
+      "type": "integer",
+      "description": "Código da área geral CINE."
+     },
+     {
+      "name": "area_geral",
+      "type": "string",
+      "description": "Nome da área geral CINE."
+     },
+     {
+      "name": "ch_normativa_h",
+      "type": "integer",
+      "description": "Carga horária mínima normativa (horas); nula nos ABIs, nos rótulos sem norma e quando a duração vem da mediana."
+     },
+     {
+      "name": "norma_ch",
+      "type": "string",
+      "description": "Norma que fixa a carga horária mínima normativa (resolução, catálogo, equivalência ou projeto pedagógico), conforme os arquivos de estrutura CINE. Nula nos ABIs, nos rótulos sem norma e nos que têm carga horária pela mediana."
+     },
+     {
+      "name": "duracao_padrao_anos",
+      "type": "number",
+      "description": "Duração padrão adotada (anos). Nula nos 10 ABIs."
+     },
+     {
+      "name": "origem_duracao",
+      "type": "string",
+      "description": "Regra que definiu a duração: anexo_dcn, ch_800_teto, mediana_area_geral, igual_pedagogia ou sem_referencia."
+     }
+    ],
+    "primaryKey": [
+     "id_cine_grau"
+    ]
+   }
+  },
+  {
+   "name": "cadunico_curso",
+   "path": "bases_elaboradas/cadunico_curso.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Uma linha por curso de graduação presencial das 71 IFES do estudo, com as matrículas do Censo de 2024 cruzadas com o Cadastro Único (competência 202502). As demais instituições públicas do arquivo de origem (Institutos Federais, faculdades e centro universitário federais, estaduais e municipais) não constam. Matrícula é o vínculo em situação cursando ou formado. As faixas de renda são disjuntas, com o salário mínimo de 2024 (R\\$1.412), e o indicador de vulnerabilidade é 0,6 da faixa até 1/4 de salário mínimo, 0,3 da faixa de 1/4 a 1/2 e 0,1 da faixa de 1/2 a 1.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IES no Censo."
+     },
+     {
+      "name": "sigla_ies",
+      "type": "string",
+      "description": "Sigla da IES, a de ifes.csv (UFCIRJ e UFCIMG com esses nomes)."
+     },
+     {
+      "name": "categoria_administrativa",
+      "type": "string",
+      "description": "Pública Federal, Pública Estadual ou Pública Municipal."
+     },
+     {
+      "name": "organizacao_academica",
+      "type": "string",
+      "description": "Organização acadêmica: Universidade, Centro Universitário, Faculdade, Instituto Federal de Educação, Ciência e Tecnologia, ou Centro Federal de Educação Tecnológica."
+     },
+     {
+      "name": "id_curso",
+      "type": "integer",
+      "description": "Código do curso no Censo."
+     },
+     {
+      "name": "nome_curso",
+      "type": "string",
+      "description": "Nome do curso conforme a base de origem."
+     },
+     {
+      "name": "id_cine",
+      "type": "string",
+      "description": "Rótulo-grau CINE do curso."
+     },
+     {
+      "name": "ano_referencia",
+      "type": "integer",
+      "description": "Ano do Censo (2024)."
+     },
+     {
+      "name": "competencia_cadunico",
+      "type": "integer",
+      "description": "Competência do Cadastro Único usada no cruzamento (AAAAMM)."
+     },
+     {
+      "name": "matriculas_total",
+      "type": "integer",
+      "description": "Matrículas do curso no Censo (vínculo cursando ou formado)."
+     },
+     {
+      "name": "matriculas_cadunico",
+      "type": "integer",
+      "description": "Matrículas encontradas no Cadastro Único."
+     },
+     {
+      "name": "matriculas_faixa_ate_025sm",
+      "type": "integer",
+      "description": "Matrículas com renda familiar per capita de até 1/4 de salário mínimo."
+     },
+     {
+      "name": "matriculas_faixa_025_050sm",
+      "type": "integer",
+      "description": "Matrículas na faixa de mais de 1/4 até 1/2 salário mínimo."
+     },
+     {
+      "name": "matriculas_faixa_050_100sm",
+      "type": "integer",
+      "description": "Matrículas na faixa de mais de 1/2 até 1 salário mínimo."
+     },
+     {
+      "name": "matriculas_faixa_100_150sm",
+      "type": "integer",
+      "description": "Matrículas na faixa de mais de 1 até 1,5 salário mínimo. Não entra no indicador."
+     },
+     {
+      "name": "ind_cadunico",
+      "type": "number",
+      "description": "Indicador de vulnerabilidade: 0,6 vezes a faixa até 1/4, mais 0,3 vezes a faixa de 1/4 a 1/2, mais 0,1 vezes a faixa de 1/2 a 1."
+     }
+    ],
+    "primaryKey": [
+     "id_ies",
+     "id_curso"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ies",
+      "reference": {
+       "resource": "ifes",
+       "fields": "id_ies"
+      }
+     },
+     {
+      "fields": "id_curso",
+      "reference": {
+       "resource": "curso_ano_inicio",
+       "fields": "id_curso"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "uf",
+   "path": "bases_elaboradas/uf.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Dimensão de unidades da federação (27), com os dados do Fator de Ajuste Alimentação–Moradia: a cesta básica da capital de referência (CONAB/DIEESE, outubro de 2026), a despesa média das famílias de até dois salários mínimos (POF 2024–2025), os índices, as participações no consumo e o fator de ajuste (nota ; ). O fator é aplicado pela UF do município do curso.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_uf",
+      "type": "integer",
+      "description": "Código IBGE da UF (2 dígitos)."
+     },
+     {
+      "name": "sigla_uf",
+      "type": "string",
+      "description": "Sigla da unidade da federação."
+     },
+     {
+      "name": "nome_uf",
+      "type": "string",
+      "description": "Nome da unidade da federação."
+     },
+     {
+      "name": "regiao",
+      "type": "string",
+      "description": "Região geográfica da UF: Norte, Nordeste, Centro-Oeste, Sudeste ou Sul."
+     },
+     {
+      "name": "capital_referencia",
+      "type": "string",
+      "description": "Capital cujos preços representam a UF na cesta de alimentos."
+     },
+     {
+      "name": "id_municipio_capital",
+      "type": "integer",
+      "description": "Código IBGE (7 dígitos) da capital de referência, chave de base_municipios.csv."
+     },
+     {
+      "name": "itens_cesta",
+      "type": "integer",
+      "description": "Número de itens da cesta: 12 nas capitais do Norte e do Nordeste e 13 nas demais."
+     },
+     {
+      "name": "competencia_cesta",
+      "type": "integer",
+      "description": "Mês do valor da cesta (AAAAMM)."
+     },
+     {
+      "name": "cesta_rs",
+      "type": "number",
+      "description": "Custo mensal da cesta de alimentos na capital de referência (R\\$)."
+     },
+     {
+      "name": "aluguel_rs",
+      "type": "number",
+      "description": "POF 2024–2025: despesa média mensal familiar com aluguel, inclusive o aluguel estimado do imóvel próprio ou cedido (R\\$)."
+     },
+     {
+      "name": "consumo_rs",
+      "type": "number",
+      "description": "POF 2024–2025: despesa média mensal familiar de consumo (R\\$)."
+     },
+     {
+      "name": "alimentacao_rs",
+      "type": "number",
+      "description": "POF 2024–2025: despesa média mensal familiar com alimentação (R\\$)."
+     },
+     {
+      "name": "indice_alimentacao",
+      "type": "number",
+      "description": "Índice de alimentação: cesta da UF dividida pela média simples das 27 UFs."
+     },
+     {
+      "name": "indice_moradia",
+      "type": "number",
+      "description": "Índice de moradia: aluguel da UF dividido pela média simples das 27 UFs."
+     },
+     {
+      "name": "part_alimentacao",
+      "type": "number",
+      "description": "Participação da alimentação no consumo da UF."
+     },
+     {
+      "name": "part_moradia",
+      "type": "number",
+      "description": "Participação do aluguel no consumo da UF."
+     },
+     {
+      "name": "f_estimado",
+      "type": "number",
+      "description": "Fator estimado: 1 mais as participações vezes os desvios dos índices em relação a 1."
+     },
+     {
+      "name": "f_ajustado",
+      "type": "number",
+      "description": "Fator de ajuste: fator estimado dividido pelo menor valor entre as UFs (mínimo 1)."
+     }
+    ],
+    "primaryKey": [
+     "id_uf"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_municipio_capital",
+      "reference": {
+       "resource": "base_municipios",
+       "fields": "id_municipio"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "fato_pof_uf",
+   "path": "bases_elaboradas/fato_pof_uf.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Despesa média mensal familiar por UF, edição da POF e classe de rendimento (até dois salários mínimos e total das famílias), para as 27 UFs. A POF 2017–2018 só traz a classe até dois salários mínimos, e só com consumo, alimentação e aluguel.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_uf",
+      "type": "integer",
+      "description": "Código IBGE da UF, chave de uf.csv."
+     },
+     {
+      "name": "id_pof",
+      "type": "integer",
+      "description": "Edição da POF: 1 (2017–2018) ou 2 (2024–2025)."
+     },
+     {
+      "name": "periodo",
+      "type": "string",
+      "description": "Período de coleta da edição (2017-2018 ou 2024-2025)."
+     },
+     {
+      "name": "classe_renda",
+      "type": "string",
+      "description": "Classe de rendimento das famílias: ate_2_sm (até dois salários mínimos da época) ou total (todas as classes)."
+     },
+     {
+      "name": "num_familias",
+      "type": "integer",
+      "description": "Número de famílias da classe na UF (POF 2024–2025)."
+     },
+     {
+      "name": "tamanho_medio_familia",
+      "type": "number",
+      "description": "Tamanho médio da família, em pessoas (POF 2024–2025)."
+     },
+     {
+      "name": "despesa_consumo_rs",
+      "type": "number",
+      "description": "Despesa média mensal familiar de consumo, monetária e não monetária (R\\$)."
+     },
+     {
+      "name": "alimentacao_rs",
+      "type": "number",
+      "description": "Despesa média mensal familiar com alimentação (R\\$)."
+     },
+     {
+      "name": "aluguel_rs",
+      "type": "number",
+      "description": "Despesa média mensal familiar com aluguel, inclusive o aluguel estimado do imóvel próprio ou cedido (R\\$)."
+     },
+     {
+      "name": "aluguel_monetario_rs",
+      "type": "number",
+      "description": "Parte monetária do aluguel (R\\$), POF 2024–2025."
+     },
+     {
+      "name": "aluguel_nao_monetario_rs",
+      "type": "number",
+      "description": "Parte não monetária do aluguel, isto é, o aluguel estimado (R\\$), POF 2024–2025."
+     },
+     {
+      "name": "limite_renda_rs",
+      "type": "integer",
+      "description": "Limite superior, em R\\$ mensais, da classe até dois salários mínimos da época da edição (1.908 na POF 2017–2018; 3.036 na POF 2024–2025); vazio na classe total."
+     }
+    ],
+    "primaryKey": [
+     "id_uf",
+     "id_pof",
+     "classe_renda"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_uf",
+      "reference": {
+       "resource": "uf",
+       "fields": "id_uf"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "bonus",
+   "path": "bases_elaboradas/bonus.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Dimensão dos bônus (931 linhas): uma linha por combinação de IES, município de oferta e turno observada na tabela fato.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IES."
+     },
+     {
+      "name": "id_municipio",
+      "type": "integer",
+      "description": "Código IBGE do município de oferta."
+     },
+     {
+      "name": "turno",
+      "type": "string",
+      "description": "Rótulo do turno."
+     },
+     {
+      "name": "bonus_turno",
+      "type": "number",
+      "description": "Bônus de turno: I 0; M e V 0,10; N 0,20."
+     },
+     {
+      "name": "bonus_interior",
+      "type": "number",
+      "description": "Bônus de interiorização do nível REGIC do município (0 a 0,20)."
+     },
+     {
+      "name": "bonus_fora_sede",
+      "type": "number",
+      "description": "0,10 se o município de oferta não é o da sede da IFES; 0 na sede."
+     }
+    ],
+    "primaryKey": [
+     "id_ies",
+     "id_municipio",
+     "turno"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ies",
+      "reference": {
+       "resource": "ifes",
+       "fields": "id_ies"
+      }
+     },
+     {
+      "fields": "id_municipio",
+      "reference": {
+       "resource": "base_municipios",
+       "fields": "id_municipio"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "parametros_vigente",
+   "path": "bases_elaboradas/parametros_vigente.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Dimensão com os parâmetros tabelados da estimativa vigente da matrícula (duração padrão e retenção padrão por rótulo CINE, 270 rótulos). Usada para calcular a estimativa vigente e compará-la com a Matrícula de Referência.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_cine",
+      "type": "string",
+      "description": "Código do rótulo CINE Brasil (7 caracteres)."
+     },
+     {
+      "name": "rotulo_cine_brasil",
+      "type": "string",
+      "description": "Nome do rótulo CINE Brasil."
+     },
+     {
+      "name": "duracao_padrao_vigente",
+      "type": "number",
+      "description": "Duração padrão, em anos, da tabela vigente."
+     },
+     {
+      "name": "retencao_padrao_vigente",
+      "type": "number",
+      "description": "Retenção padrão do grupo de área do rótulo, usada na estimativa vigente (de 0,05 a 0,133). Parâmetro tabelado herdado da matriz OCC, calculado de forma agregada por conjuntos de cursos no início do uso do modelo."
+     }
+    ],
+    "primaryKey": [
+     "id_cine"
+    ]
+   }
+  },
+  {
+   "name": "ifes",
+   "path": "bases_elaboradas/ifes.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Cadastro das IFES com o município sede: as 71 IFES do estudo, inclusive UFCIRJ e UFCIMG (antigos CEFET/RJ e CEFET/MG).",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IES (INEP)."
+     },
+     {
+      "name": "sigla_ies",
+      "type": "string",
+      "description": "Sigla da IES."
+     },
+     {
+      "name": "nome_ies",
+      "type": "string",
+      "description": "Nome da IES."
+     },
+     {
+      "name": "id_uo",
+      "type": "integer",
+      "description": "Código da unidade orçamentária."
+     },
+     {
+      "name": "id_municipio_sede",
+      "type": "integer",
+      "description": "Código IBGE do município sede."
+     },
+     {
+      "name": "nome_municipio_sede",
+      "type": "string",
+      "description": "Nome do município sede."
+     },
+     {
+      "name": "sede_capital",
+      "type": "integer",
+      "description": "1 se a sede é capital de UF."
+     },
+     {
+      "name": "uf_sede",
+      "type": "string",
+      "description": "UF da sede."
+     },
+     {
+      "name": "regiao_sede",
+      "type": "string",
+      "description": "Região da sede."
+     },
+     {
+      "name": "ato_criacao",
+      "type": "string",
+      "description": "Ato que criou a universidade (lei, decreto-lei ou decreto, federal ou estadual), ou a lei que a criou por transformação ou desmembramento."
+     },
+     {
+      "name": "data_criacao",
+      "type": "string",
+      "description": "Data de criação da universidade (AAAA-MM-DD); data de referência."
+     },
+     {
+      "name": "observacao",
+      "type": "string",
+      "description": "Federalização (ato e data), quando a universidade foi criada como estadual ou particular."
+     }
+    ],
+    "primaryKey": [
+     "id_ies"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_municipio_sede",
+      "reference": {
+       "resource": "base_municipios",
+       "fields": "id_municipio"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "ubc",
+   "path": "bases_elaboradas/ubc.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Dimensão das Unidades Básicas de Custeio (21 UBCs), que agrupam as naturezas de despesa de custeio por finalidade e motor de custo, sem UBC genérica (nota ; ).",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_ubc",
+      "type": "string",
+      "description": "Código da UBC (UBC01 a UBC21)."
+     },
+     {
+      "name": "nome_ubc",
+      "type": "string",
+      "description": "Nome da UBC."
+     },
+     {
+      "name": "categoria",
+      "type": "string",
+      "description": "Categoria da UBC pelo motor de custo: Estudantes; Infraestrutura; Pessoal e serviços; Operação; Obrigações, transferências e benefícios."
+     },
+     {
+      "name": "descricao",
+      "type": "string",
+      "description": "Naturezas de despesa (elementos e subitens) que compõem a UBC."
+     }
+    ],
+    "primaryKey": [
+     "id_ubc"
+    ]
+   }
+  },
+  {
+   "name": "natureza_despesa",
+   "path": "bases_elaboradas/natureza_despesa.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Dimensão das naturezas de despesa do grupo 3 (596 naturezas de oito dígitos), cada uma associada a uma única UBC, com o elemento de origem das despesas de exercícios anteriores e a marca de serviço terceirizado (nota ; ).",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_natureza_despesa",
+      "type": "integer",
+      "description": "Natureza de despesa, oito dígitos: categoria, grupo, modalidade, elemento e subitem."
+     },
+     {
+      "name": "nome_natureza_despesa",
+      "type": "string",
+      "description": "Nome da natureza (grafia do cadastro de origem, com os erros de codificação corrigidos)."
+     },
+     {
+      "name": "id_ubc",
+      "type": "string",
+      "description": "UBC da natureza, chave de ubc.csv."
+     },
+     {
+      "name": "elemento_origem",
+      "type": "integer",
+      "description": "Nas despesas de exercícios anteriores (UBC19, elemento 92), elemento de origem da despesa (dois últimos dígitos da natureza); vazio nas demais."
+     },
+     {
+      "name": "terceirizado",
+      "type": "integer",
+      "description": "1 se é contratação de serviço ou de mão de obra de terceiros (elementos 34, 35, 36, 37, 39 e 40 em aplicação direta, e DEA pelo elemento de origem), exceto juros, multas, encargos, custas judiciais, GECC, estagiários, benefícios e taxas."
+     }
+    ],
+    "primaryKey": [
+     "id_natureza_despesa"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ubc",
+      "reference": {
+       "resource": "ubc",
+       "fields": "id_ubc"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "fonte",
+   "path": "bases_elaboradas/fonte.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Dimensão das fontes de recursos (104 códigos, de três dígitos até 2022 e de quatro a partir de 2023), com a marca de recursos próprios da unidade orçamentária.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_fonte",
+      "type": "integer",
+      "description": "Código da fonte de recursos."
+     },
+     {
+      "name": "nome_fonte",
+      "type": "string",
+      "description": "Nome da fonte."
+     },
+     {
+      "name": "id_propria",
+      "type": "integer",
+      "description": "1 se são recursos próprios da UO: especificações 50, 63, 70, 80, 81, 82, 95 e 96 nos códigos de três dígitos; 049, 050, 051, 081, 095 e 096 nos de quatro."
+     }
+    ],
+    "primaryKey": [
+     "id_fonte"
+    ]
+   }
+  },
+  {
+   "name": "fato_docentes_pos",
+   "path": "bases_elaboradas/fato_docentes_pos.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Tabela fato dos vínculos de docentes com programas de pós-graduação stricto sensu, por IFES e ano, 2013–2025, a partir dos docentes por programa da CAPES (nota ; ).",
+   "schema": {
+    "fields": [
+     {
+      "name": "ano",
+      "type": "integer",
+      "description": "Ano de referência da CAPES."
+     },
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IFES, chave de ifes.csv."
+     },
+     {
+      "name": "vinculos_docentes_pos",
+      "type": "integer",
+      "description": "Soma, sobre os programas da IFES, dos docentes da IFES informados pela CAPES; o docente que atua em mais de um programa é contado em cada um."
+     }
+    ],
+    "primaryKey": [
+     "ano",
+     "id_ies"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ies",
+      "reference": {
+       "resource": "ifes",
+       "fields": "id_ies"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "fato_aluno_equivalente",
+   "path": "resultados_elaborados/fato_aluno_equivalente.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Matrícula de Referência de 2025 por curso e turno nas IFES, base do rateio dos modelos de financiamento da graduação (notas e ). Nos cursos consolidados, com 10 anos ou mais, é estimada pelo Modelo de Estoque-Fluxo de Matrículas (MEF); nos cursos novos, com menos de 10 anos, é a matrícula observada.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ano",
+      "type": "integer",
+      "description": "Ano do Censo (2025)."
+     },
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IFES, chave de ifes.csv."
+     },
+     {
+      "name": "sigla_ies",
+      "type": "string",
+      "description": "Sigla da IFES."
+     },
+     {
+      "name": "id_curso",
+      "type": "integer",
+      "description": "Código do curso no Censo."
+     },
+     {
+      "name": "turno",
+      "type": "string",
+      "description": "Turno consolidado: M matutino, V vespertino, N noturno, I integral."
+     },
+     {
+      "name": "id_municipio",
+      "type": "integer",
+      "description": "Código IBGE do município de oferta do curso."
+     },
+     {
+      "name": "id_cine_grau",
+      "type": "string",
+      "description": "Chave do rótulo-grau CINE, chave de cine_duracao.csv."
+     },
+     {
+      "name": "duracao_padrao_anos",
+      "type": "number",
+      "description": "Duração padrão $d$ do rótulo-grau, em anos (nota ); vazio quando o rótulo não tem duração definida."
+     },
+     {
+      "name": "duracao_inteira",
+      "type": "integer",
+      "description": "Duração padrão arredondada para cima, em anos inteiros ($\\lceil d\\rceil$); é a usada no cálculo da Matrícula de Referência."
+     },
+     {
+      "name": "ano_inicio",
+      "type": "integer",
+      "description": "Ano de início do curso."
+     },
+     {
+      "name": "consolidado",
+      "type": "integer",
+      "description": "1 se o curso tem 10 anos ou mais (Matrícula de Referência pelo MEF); 0 se é curso novo (matrícula observada)."
+     },
+     {
+      "name": "ingressantes",
+      "type": "integer",
+      "description": "Ingressantes do curso-turno em 2025."
+     },
+     {
+      "name": "concluintes",
+      "type": "integer",
+      "description": "Concluintes do curso-turno em 2025."
+     },
+     {
+      "name": "matriculas",
+      "type": "integer",
+      "description": "Matrículas observadas do curso-turno em 2025."
+     },
+     {
+      "name": "excedente",
+      "type": "integer",
+      "description": "Excedente de ingressantes sobre concluintes, $x=\\max(n-c,0)$ (nota )."
+     },
+     {
+      "name": "num_permanencia",
+      "type": "integer",
+      "description": "Numerador do Coeficiente de Permanência na janela de três Censos."
+     },
+     {
+      "name": "den_permanencia",
+      "type": "integer",
+      "description": "Denominador do Coeficiente de Permanência."
+     },
+     {
+      "name": "coef_permanencia",
+      "type": "number",
+      "description": "Coeficiente de Permanência, razão entre numerador e denominador; vazio sem janela completa."
+     },
+     {
+      "name": "num_formacao",
+      "type": "integer",
+      "description": "Numerador do Coeficiente de Formação Regular."
+     },
+     {
+      "name": "den_formacao",
+      "type": "integer",
+      "description": "Denominador do Coeficiente de Formação Regular."
+     },
+     {
+      "name": "coef_formacao",
+      "type": "number",
+      "description": "Coeficiente de Formação Regular, razão entre numerador e denominador; vazio sem janela completa."
+     },
+     {
+      "name": "coef_permanencia_trunc",
+      "type": "number",
+      "description": "Coeficiente de Permanência truncado em $[0,1]$."
+     },
+     {
+      "name": "coef_formacao_trunc",
+      "type": "number",
+      "description": "Coeficiente de Formação Regular truncado em $[0,1]$."
+     },
+     {
+      "name": "lambda",
+      "type": "number",
+      "description": "Parâmetro $\\lambda$ do MEF (0,6 em 2025)."
+     },
+     {
+      "name": "coef_continuidade",
+      "type": "number",
+      "description": "Coeficiente de Continuidade, $\\lambda\\mathrm{FCR}+(1-\\lambda)\\mathrm{FP}$, com os coeficientes truncados."
+     },
+     {
+      "name": "matricula_referencia",
+      "type": "number",
+      "description": "Matrícula de Referência: nos cursos consolidados, $\\lceil d\\rceil(c+xF_{cont})$, isto é, o estoque regular mais o excedente ponderado pelo Coeficiente de Continuidade; nos novos, a matrícula observada."
+     },
+     {
+      "name": "origem_referencia",
+      "type": "string",
+      "description": "MEF (curso consolidado) ou observada (curso novo)."
+     },
+     {
+      "name": "bonus_turno",
+      "type": "number",
+      "description": "Bônus do turno do curso (0 a 0,2)."
+     },
+     {
+      "name": "bonus_interior",
+      "type": "number",
+      "description": "Bônus de interiorização do município do curso (0 a 0,2)."
+     },
+     {
+      "name": "bonus_amazonia",
+      "type": "number",
+      "description": "Bônus da Amazônia Legal (0 ou 0,1)."
+     },
+     {
+      "name": "fator_bonus",
+      "type": "number",
+      "description": "Produto dos três fatores, $(1+\\text{bônus de turno})(1+\\text{interiorização})(1+\\text{Amazônia})$."
+     },
+     {
+      "name": "aluno_equivalente",
+      "type": "number",
+      "description": "Aluno Equivalente de graduação do curso-turno: Matrícula de Referência vezes o fator de bônus."
+     }
+    ],
+    "primaryKey": [
+     "ano",
+     "id_ies",
+     "id_curso",
+     "turno"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ies",
+      "reference": {
+       "resource": "ifes",
+       "fields": "id_ies"
+      }
+     },
+     {
+      "fields": "id_curso",
+      "reference": {
+       "resource": "curso_ano_inicio",
+       "fields": "id_curso"
+      }
+     },
+     {
+      "fields": "id_municipio",
+      "reference": {
+       "resource": "base_municipios",
+       "fields": "id_municipio"
+      }
+     },
+     {
+      "fields": "id_cine_grau",
+      "reference": {
+       "resource": "cine_duracao",
+       "fields": "id_cine_grau"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "matriz_financiamento",
+   "path": "resultados_elaborados/matriz_financiamento.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Dimensão dos modelos de financiamento (18) pelos quais o SIMEC distribui o orçamento das IFES, como OCC, PNAES, REUNI e CONDETUF.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_matriz",
+      "type": "integer",
+      "description": "Código do modelo de financiamento no SIMEC."
+     },
+     {
+      "name": "nome_matriz",
+      "type": "string",
+      "description": "Nome do modelo de financiamento."
+     }
+    ],
+    "primaryKey": [
+     "id_matriz"
+    ]
+   }
+  },
+  {
+   "name": "fato_orcamento_matriz",
+   "path": "resultados_elaborados/fato_orcamento_matriz.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Resultado da distribuição do orçamento por modelo de financiamento: valor do PLOA que cada unidade orçamentária recebe por meio de cada matriz, 2022–2027.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ano",
+      "type": "integer",
+      "description": "Ano do PLOA."
+     },
+     {
+      "name": "id_uo",
+      "type": "integer",
+      "description": "Unidade orçamentária da IFES, chave de ifes.csv."
+     },
+     {
+      "name": "id_matriz",
+      "type": "integer",
+      "description": "Modelo de financiamento, chave de matriz_financiamento.csv."
+     },
+     {
+      "name": "ploa",
+      "type": "integer",
+      "description": "Valor do PLOA, em reais."
+     }
+    ],
+    "primaryKey": [
+     "ano",
+     "id_uo",
+     "id_matriz"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_uo",
+      "reference": {
+       "resource": "ifes",
+       "fields": "id_uo"
+      }
+     },
+     {
+      "fields": "id_matriz",
+      "reference": {
+       "resource": "matriz_financiamento",
+       "fields": "id_matriz"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "campus_novo_pac",
+   "path": "bases_elaboradas/campus_novo_pac.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Campi novos do PAC: município, IES e se o campus foi credenciado em 2025 (nota nt_novos_campi_pac).",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IFES, chave de ifes.csv."
+     },
+     {
+      "name": "id_municipio",
+      "type": "integer",
+      "description": "Código IBGE do município do campus, chave de base_municipios.csv."
+     },
+     {
+      "name": "credenciado_2025",
+      "type": "integer",
+      "description": "1 se o campus foi credenciado na CERES/MEC em 2025; 0 caso contrário."
+     }
+    ],
+    "primaryKey": [
+     "id_ies",
+     "id_municipio"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ies",
+      "reference": {
+       "resource": "ifes",
+       "fields": "id_ies"
+      }
+     },
+     {
+      "fields": "id_municipio",
+      "reference": {
+       "resource": "base_municipios",
+       "fields": "id_municipio"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
