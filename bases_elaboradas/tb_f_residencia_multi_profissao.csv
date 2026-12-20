@@ -1,0 +1,950 @@
+ano,id_ies,id_hospital,programa,profissao,bolsas_financiadas
+2026,1,33004540000100,Anestesiologia E Medicina De Emergência Veterinária,Medicina Veterinária,2
+2026,1,33004540000100,Clínica Cirúrgica De Animais De Companhia,Medicina Veterinária,4
+2026,1,33004540000100,Clínica Médica De Animais De Companhia,Medicina Veterinária,5
+2026,1,33004540000100,Clínica Médica E Cirúrgica De Grandes Animais,Medicina Veterinária,2
+2026,1,33004540000100,Diagnóstico Por Imagem Em Medicina Veterinária,Medicina Veterinária,2
+2026,1,33004540000100,Gestão Hospitalar - Gestão Hospitalar Para O Sus,Enfermagem,2
+2026,1,33004540000100,Gestão Hospitalar - Gestão Hospitalar Para O Sus,Farmácia,1
+2026,1,33004540000100,Gestão Hospitalar - Gestão Hospitalar Para O Sus,Nutrição,1
+2026,1,33004540000100,Gestão Hospitalar - Gestão Hospitalar Para O Sus,Saúde Coletiva,2
+2026,1,33004540000100,Medicina De Animais Silvestres,Medicina Veterinária,2
+2026,1,33004540000100,Medicina Veterinária Preventiva,Medicina Veterinária,3
+2026,1,33004540000100,Patologia Animal,Medicina Veterinária,2
+2026,1,33004540000100,Patologia Clínica Veterinária,Medicina Veterinária,2
+2026,1,33004540000100,Saúde Do Adulto E Do Idoso Com Ênfase Em Atenção Cardiovascular,Enfermagem,1
+2026,2,00038174000658,Anestesiologia Veterinária,Medicina Veterinária,3
+2026,2,00038174000658,Atenção Ao Câncer,Enfermagem,2
+2026,2,00038174000658,Atenção Ao Câncer,Fisioterapia,1
+2026,2,00038174000658,Atenção Ao Câncer,Nutrição,4
+2026,2,00038174000658,Atenção Ao Câncer,Odontologia,3
+2026,2,00038174000658,Atenção Ao Câncer,Psicologia,3
+2026,2,00038174000658,Atenção Ao Câncer,Serviço Social,2
+2026,2,00038174000658,Atenção Ao Câncer,Terapia Ocupacional,1
+2026,2,00038174000658,Atenção Básica / Saúde da Família,Enfermagem,4
+2026,2,00038174000658,Atenção Básica / Saúde da Família,Farmácia,2
+2026,2,00038174000658,Atenção Básica / Saúde da Família,Nutrição,3
+2026,2,00038174000658,Atenção Básica / Saúde da Família,Odontologia,3
+2026,2,00038174000658,Atenção Básica / Saúde da Família,Saúde Coletiva,7
+2026,2,00038174000658,Atenção Em Pneumologia,Farmácia,2
+2026,2,00038174000658,Atenção Em Pneumologia,Fisioterapia,2
+2026,2,00038174000658,Atenção Em Pneumologia,Serviço Social,1
+2026,2,00038174000658,Atenção Em Pneumologia,Terapia Ocupacional,1
+2026,2,00038174000658,Clínica Cirúrgica De Pequenos Animais,Medicina Veterinária,1
+2026,2,00038174000658,Clínica Médica De Pequenos Animais,Medicina Veterinária,3
+2026,2,00038174000658,Clínica Médica E Cirúrgica De Animais Silvestres,Medicina Veterinária,3
+2026,2,00038174000658,Clínica Médica E Cirúrgica De Grandes Animais,Medicina Veterinária,2
+2026,2,00038174000658,Doenças Infecto-Contagiosas E Parasitárias,Medicina Veterinária,1
+2026,2,00038174000658,Patologia Animal,Medicina Veterinária,3
+2026,2,00038174000658,Patologia Clínica Veterinária,Medicina Veterinária,3
+2026,3,13031547000104,Atenção Básica / Saúde da Família,Educação Física,2
+2026,3,13031547000104,Atenção Básica / Saúde da Família,Enfermagem,2
+2026,3,13031547000104,Atenção Básica / Saúde da Família,Farmácia,1
+2026,3,13031547000104,Atenção Básica / Saúde da Família,Fonoaudiologia,1
+2026,3,13031547000104,Atenção Hospitalar,Enfermagem,2
+2026,3,13031547000104,Atenção Hospitalar,Farmácia,2
+2026,3,13031547000104,Atenção Hospitalar,Fisioterapia,2
+2026,3,13031547000104,Atenção Hospitalar,Fonoaudiologia,2
+2026,3,13031547000104,Atenção Hospitalar,Nutrição,2
+2026,3,13031547000104,Atenção Hospitalar,Terapia Ocupacional,2
+2026,3,13031547000104,Atenção À Saúde Do Adulto E Idoso,Enfermagem,3
+2026,3,13031547000104,Atenção À Saúde Do Adulto E Idoso,Farmácia,4
+2026,3,13031547000104,Atenção À Saúde Do Adulto E Idoso,Fisioterapia,4
+2026,3,13031547000104,Atenção À Saúde Do Adulto E Idoso,Fonoaudiologia,4
+2026,3,13031547000104,Atenção À Saúde Do Adulto E Idoso,Nutrição,4
+2026,3,13031547000104,Atenção À Saúde Do Adulto E Idoso,Odontologia,3
+2026,3,13031547000104,Atenção À Saúde Do Adulto E Idoso,Psicologia,4
+2026,3,13031547000104,Atenção À Saúde Do Adulto E Idoso,Serviço Social,6
+2026,3,13031547000104,Enfermagem Obstétrica,Enfermagem,6
+2026,3,13031547000104,Física Médica,Física Médica,2
+2026,3,13031547000104,Saúde Da Família,Enfermagem,3
+2026,3,13031547000104,Saúde Da Família,Farmácia,1
+2026,3,13031547000104,Saúde Da Família,Terapia Ocupacional,1
+2026,3,13031547000104,Saúde Mental,Educação Física,2
+2026,3,13031547000104,Saúde Mental,Enfermagem,2
+2026,3,13031547000104,Saúde Mental,Farmácia,3
+2026,3,13031547000104,Saúde Mental,Psicologia,2
+2026,3,13031547000104,Saúde Mental,Serviço Social,2
+2026,3,13031547000104,Vigilância Em Saúde,Enfermagem,1
+2026,3,13031547000104,Vigilância Em Saúde,Farmácia,2
+2026,3,13031547000104,Vigilância Em Saúde,Nutrição,2
+2026,4,04378626000197,Atenção Em Terapia Intensiva,Fisioterapia,5
+2026,4,04378626000197,Enfermagem Obstétrica,Enfermagem,6
+2026,4,04378626000197,Intensivismo / Medicina Intensiva,Enfermagem,2
+2026,4,04378626000197,Intensivismo / Medicina Intensiva,Farmácia,1
+2026,4,04378626000197,Intensivismo / Medicina Intensiva,Nutrição,2
+2026,4,04378626000197,Patologia Bucal,Odontologia,2
+2026,4,04378626000197,Reabilitação Física,Educação Física,1
+2026,4,04378626000197,Reabilitação Física,Enfermagem,1
+2026,4,04378626000197,Reabilitação Física,Fisioterapia,2
+2026,4,04378626000197,Reabilitação Física,Serviço Social,1
+2026,5,06517387000134,Anestesiologia Veterinária,Medicina Veterinária,2
+2026,5,06517387000134,Atenção Em Alta Complexidade,Enfermagem,4
+2026,5,06517387000134,Atenção Em Alta Complexidade,Farmácia,4
+2026,5,06517387000134,Atenção Em Alta Complexidade,Fisioterapia,2
+2026,5,06517387000134,Atenção Em Alta Complexidade,Nutrição,3
+2026,5,06517387000134,Atenção Em Alta Complexidade,Psicologia,2
+2026,5,06517387000134,Cirurgia E Traumatologia Bucomaxilofacial,Odontologia,3
+2026,5,06517387000134,Enfermagem Obstétrica,Enfermagem,7
+2026,5,06517387000134,Medicina De Animais De Companhia,Medicina Veterinária,19
+2026,5,06517387000134,Reprodução Animal,Medicina Veterinária,2
+2026,8,25944455000196,Clínica Médica E Cirúrgica,Medicina Veterinária,16
+2026,12,94877586000110,Atenção Básica / Saúde da Família,Educação Física,1
+2026,12,94877586000110,Atenção Básica / Saúde da Família,Enfermagem,2
+2026,12,94877586000110,Atenção Básica / Saúde da Família,Psicologia,1
+2026,12,94877586000110,Saúde Do Adulto E Do Idoso Com Ênfase Em Atenção Cardiovascular,Educação Física,2
+2026,12,94877586000110,Saúde Do Adulto E Do Idoso Com Ênfase Em Atenção Cardiovascular,Enfermagem,2
+2026,12,94877586000110,Saúde Do Adulto E Do Idoso Com Ênfase Em Atenção Cardiovascular,Psicologia,2
+2026,17,25648387000118,Atenção Ao Câncer,Enfermagem,2
+2026,17,25648387000118,Atenção Ao Câncer,Farmácia,1
+2026,17,25648387000118,Atenção Ao Câncer,Nutrição,1
+2026,17,25648387000118,Atenção Ao Câncer,Odontologia,2
+2026,17,25648387000118,Atenção Ao Câncer,Psicologia,1
+2026,17,25648387000118,Atenção Ao Câncer,Serviço Social,1
+2026,17,25648387000118,Atenção Integral No Sistema Público De Saúde - Necessidades Especiais,Enfermagem,1
+2026,17,25648387000118,Atenção Integral No Sistema Público De Saúde - Necessidades Especiais,Fisioterapia,1
+2026,17,25648387000118,Atenção Integral No Sistema Público De Saúde - Necessidades Especiais,Nutrição,1
+2026,17,25648387000118,Atenção Integral No Sistema Público De Saúde - Necessidades Especiais,Odontologia,1
+2026,17,25648387000118,Cirurgia E Traumatologia Bucomaxilofacial,Odontologia,6
+2026,17,25648387000118,Clínica Cirúrgica De Animais De Companhia,Medicina Veterinária,3
+2026,17,25648387000118,Clínica Médica De Animais De Companhia,Medicina Veterinária,5
+2026,17,25648387000118,Clínica Médica E Cirúrgica De Grandes Animais,Medicina Veterinária,2
+2026,17,25648387000118,Diagnóstico Por Imagem Em Medicina Veterinária,Medicina Veterinária,3
+2026,17,25648387000118,Intensivismo / Medicina Intensiva,Enfermagem,2
+2026,17,25648387000118,Intensivismo / Medicina Intensiva,Fisioterapia,4
+2026,17,25648387000118,Intensivismo / Medicina Intensiva,Nutrição,1
+2026,17,25648387000118,Intensivismo / Medicina Intensiva,Odontologia,1
+2026,17,25648387000118,Intensivismo / Medicina Intensiva,Psicologia,1
+2026,17,25648387000118,Intensivismo / Medicina Intensiva,Serviço Social,2
+2026,17,25648387000118,Medicina De Animais Silvestres,Medicina Veterinária,2
+2026,17,25648387000118,Medicina Veterinária Preventiva,Medicina Veterinária,2
+2026,17,25648387000118,Nutrição Clínica,Enfermagem,1
+2026,17,25648387000118,Nutrição Clínica,Nutrição,2
+2026,17,25648387000118,Nutrição Clínica,Psicologia,2
+2026,17,25648387000118,Patologia Animal,Medicina Veterinária,2
+2026,17,25648387000118,Patologia Clínica Veterinária,Medicina Veterinária,2
+2026,17,25648387000118,Saúde Coletiva,Enfermagem,2
+2026,17,25648387000118,Saúde Coletiva,Odontologia,2
+2026,17,25648387000118,Saúde Coletiva,Psicologia,2
+2026,17,25648387000118,Saúde Da Criança,Enfermagem,2
+2026,17,25648387000118,Saúde Da Criança,Fisioterapia,2
+2026,17,25648387000118,Saúde Da Criança,Nutrição,1
+2026,17,25648387000118,Saúde Da Criança,Psicologia,1
+2026,17,25648387000118,Saúde Mental,Enfermagem,1
+2026,17,25648387000118,Saúde Mental,Psicologia,1
+2026,17,25648387000118,Saúde Mental,Serviço Social,1
+2026,107,21186804000105,Atenção Básica / Saúde da Família,Enfermagem,7
+2026,107,21186804000105,Saúde Da Criança E Do Adolescente,Enfermagem,1
+2026,107,21186804000105,Saúde Da Criança E Do Adolescente,Fisioterapia,1
+2026,107,21186804000105,Saúde Da Criança E Do Adolescente,Nutrição,1
+2026,107,21186804000105,Saúde Da Criança E Do Adolescente,Odontologia,1
+2026,107,21186804000105,Saúde Da Criança E Do Adolescente,Psicologia,1
+2026,548,06279103000119,Atenção Cardiovascular,Enfermagem,1
+2026,548,06279103000119,Atenção Cardiovascular,Fisioterapia,1
+2026,548,06279103000119,Atenção Cardiovascular,Psicologia,2
+2026,548,06279103000119,Atenção Cardiovascular,Serviço Social,1
+2026,548,06279103000119,Atenção À Saúde Renal,Educação Física,2
+2026,548,06279103000119,Atenção À Saúde Renal,Enfermagem,2
+2026,548,06279103000119,Atenção À Saúde Renal,Farmácia,1
+2026,548,06279103000119,Atenção À Saúde Renal,Fisioterapia,1
+2026,548,06279103000119,Atenção À Saúde Renal,Nutrição,2
+2026,548,06279103000119,Atenção À Saúde Renal,Odontologia,1
+2026,548,06279103000119,Atenção À Saúde Renal,Psicologia,1
+2026,548,06279103000119,Atenção À Saúde Renal,Serviço Social,1
+2026,548,06279103000119,Cirurgia E Traumatologia Bucomaxilofacial,Odontologia,4
+2026,548,06279103000119,Clínica Médica E Cirúrgica,Enfermagem,6
+2026,548,06279103000119,Clínica Médica E Cirúrgica,Farmácia,2
+2026,548,06279103000119,Clínica Médica E Cirúrgica,Fisioterapia,4
+2026,548,06279103000119,Clínica Médica E Cirúrgica,Fonoaudiologia,1
+2026,548,06279103000119,Clínica Médica E Cirúrgica,Nutrição,1
+2026,548,06279103000119,Clínica Médica E Cirúrgica,Odontologia,2
+2026,548,06279103000119,Clínica Médica E Cirúrgica,Psicologia,2
+2026,548,06279103000119,Intensivismo / Medicina Intensiva,Enfermagem,1
+2026,548,06279103000119,Intensivismo / Medicina Intensiva,Farmácia,1
+2026,548,06279103000119,Intensivismo / Medicina Intensiva,Fisioterapia,1
+2026,548,06279103000119,Intensivismo / Medicina Intensiva,Fonoaudiologia,1
+2026,548,06279103000119,Intensivismo / Medicina Intensiva,Nutrição,1
+2026,548,06279103000119,Intensivismo / Medicina Intensiva,Psicologia,1
+2026,548,06279103000119,Intensivismo / Medicina Intensiva,Terapia Ocupacional,1
+2026,548,06279103000119,Neonatologia,Enfermagem,3
+2026,548,06279103000119,Neonatologia,Farmácia,1
+2026,548,06279103000119,Neonatologia,Fisioterapia,1
+2026,548,06279103000119,Neonatologia,Fonoaudiologia,1
+2026,548,06279103000119,Neonatologia,Psicologia,1
+2026,548,06279103000119,Neonatologia,Terapia Ocupacional,1
+2026,548,06279103000119,Saúde Da Criança,Enfermagem,4
+2026,548,06279103000119,Saúde Da Criança,Farmácia,2
+2026,548,06279103000119,Saúde Da Criança,Fisioterapia,2
+2026,548,06279103000119,Saúde Da Criança,Nutrição,1
+2026,548,06279103000119,Saúde Da Criança,Odontologia,2
+2026,548,06279103000119,Saúde Da Criança,Serviço Social,1
+2026,548,06279103000119,Saúde Da Criança,Terapia Ocupacional,1
+2026,548,06279103000119,Saúde Da Mulher,Enfermagem,4
+2026,548,06279103000119,Saúde Da Mulher,Farmácia,2
+2026,548,06279103000119,Saúde Da Mulher,Psicologia,1
+2026,548,06279103000119,Saúde Da Mulher,Serviço Social,1
+2026,549,04071106000137,Atenção Básica / Saúde da Família,Educação Física,1
+2026,549,04071106000137,Atenção Básica / Saúde da Família,Enfermagem,2
+2026,549,04071106000137,Atenção Básica / Saúde da Família,Fisioterapia,1
+2026,549,04071106000137,Atenção Básica / Saúde da Família,Nutrição,1
+2026,549,04071106000137,Atenção Básica / Saúde da Família,Psicologia,1
+2026,549,04071106000137,Atenção Básica / Saúde da Família,Serviço Social,2
+2026,549,04071106000137,Enfermagem Obstétrica,Enfermagem,6
+2026,549,04071106000137,Intensivismo / Medicina Intensiva,Enfermagem,3
+2026,549,04071106000137,Intensivismo / Medicina Intensiva,Fisioterapia,2
+2026,549,04071106000137,Intensivismo / Medicina Intensiva,Nutrição,2
+2026,569,34621748000123,Atenção Ao Câncer,Biomedicina,2
+2026,569,34621748000123,Atenção Ao Câncer,Enfermagem,3
+2026,569,34621748000123,Atenção Ao Câncer,Farmácia,2
+2026,569,34621748000123,Atenção Ao Câncer,Fisioterapia,4
+2026,569,34621748000123,Atenção Ao Câncer,Nutrição,2
+2026,569,34621748000123,Atenção Ao Câncer,Psicologia,2
+2026,569,34621748000123,Atenção Ao Câncer,Serviço Social,2
+2026,569,34621748000123,Atenção Integral No Sistema Público De Saúde,Biomedicina,2
+2026,569,34621748000123,Atenção Integral No Sistema Público De Saúde,Enfermagem,2
+2026,569,34621748000123,Atenção Integral No Sistema Público De Saúde,Odontologia,4
+2026,569,34621748000123,Atenção Integral No Sistema Público De Saúde,Serviço Social,2
+2026,569,34621748000123,Cirurgia E Traumatologia Bucomaxilofacial,Odontologia,5
+2026,569,34621748000123,Clínica De Grandes Animais,Medicina Veterinária,3
+2026,569,34621748000123,Clínica Médica E Cirúrgica De Animais Silvestres,Medicina Veterinária,5
+2026,569,34621748000123,Clínica Médica E Cirúrgica De Pequenos Animais,Medicina Veterinária,3
+2026,569,34621748000123,Enfermagem Obstétrica,Enfermagem,10
+2026,569,34621748000123,Intensivismo / Medicina Intensiva,Enfermagem,1
+2026,569,34621748000123,Intensivismo / Medicina Intensiva,Farmácia,1
+2026,569,34621748000123,Intensivismo / Medicina Intensiva,Fisioterapia,2
+2026,569,34621748000123,Intensivismo / Medicina Intensiva,Nutrição,2
+2026,569,34621748000123,Intensivismo / Medicina Intensiva,Odontologia,2
+2026,569,34621748000123,Intensivismo / Medicina Intensiva,Psicologia,2
+2026,569,34621748000123,Patologia Animal,Medicina Veterinária,4
+2026,569,34621748000123,Patologia Bucal,Biomedicina,2
+2026,569,34621748000123,Patologia Bucal,Enfermagem,2
+2026,569,34621748000123,Patologia Bucal,Odontologia,4
+2026,569,34621748000123,Patologia Bucal,Serviço Social,2
+2026,569,34621748000123,Saúde Coletiva,Enfermagem,3
+2026,569,34621748000123,Saúde Coletiva,Psicologia,1
+2026,569,34621748000123,Saúde Coletiva,Serviço Social,2
+2026,569,34621748000123,Saúde Do Idoso,Enfermagem,3
+2026,569,34621748000123,Saúde Do Idoso,Farmácia,2
+2026,569,34621748000123,Saúde Do Idoso,Fisioterapia,3
+2026,569,34621748000123,Saúde Do Idoso,Nutrição,2
+2026,569,34621748000123,Saúde Do Idoso,Psicologia,2
+2026,569,34621748000123,Saúde Do Idoso,Serviço Social,2
+2026,569,34621748000123,Saúde Do Idoso,Terapia Ocupacional,1
+2026,569,34621748000123,Saúde Materno Infantil,Biomedicina,4
+2026,569,34621748000123,Saúde Materno Infantil,Enfermagem,7
+2026,569,34621748000123,Saúde Materno Infantil,Farmácia,3
+2026,569,34621748000123,Saúde Materno Infantil,Fisioterapia,4
+2026,569,34621748000123,Saúde Materno Infantil,Psicologia,3
+2026,569,34621748000123,Saúde Materno Infantil,Serviço Social,2
+2026,570,24365710000183,Atenção Básica / Saúde da Família,Educação Física,1
+2026,570,24365710000183,Atenção Básica / Saúde da Família,Enfermagem,6
+2026,570,24365710000183,Atenção Básica / Saúde da Família,Farmácia,3
+2026,570,24365710000183,Atenção Básica / Saúde da Família,Fisioterapia,3
+2026,570,24365710000183,Atenção Básica / Saúde da Família,Medicina Veterinária,1
+2026,570,24365710000183,Atenção Básica / Saúde da Família,Nutrição,3
+2026,570,24365710000183,Atenção Básica / Saúde da Família,Odontologia,8
+2026,570,24365710000183,Atenção Básica / Saúde da Família,Psicologia,2
+2026,570,24365710000183,Atenção Básica / Saúde da Família,Serviço Social,4
+2026,570,24365710000183,Atenção Cardiovascular,Enfermagem,2
+2026,570,24365710000183,Atenção Cardiovascular,Farmácia,1
+2026,570,24365710000183,Atenção Cardiovascular,Fisioterapia,2
+2026,570,24365710000183,Atenção Cardiovascular,Nutrição,1
+2026,570,24365710000183,Atenção Cardiovascular,Psicologia,1
+2026,570,24365710000183,Atenção À Saúde Da Mulher E Da Criança,Enfermagem,1
+2026,570,24365710000183,Atenção À Saúde Da Mulher E Da Criança,Farmácia,2
+2026,570,24365710000183,Atenção À Saúde Da Mulher E Da Criança,Fisioterapia,2
+2026,570,24365710000183,Atenção À Saúde Da Mulher E Da Criança,Nutrição,2
+2026,570,24365710000183,Atenção À Saúde Da Mulher E Da Criança,Odontologia,2
+2026,570,24365710000183,Atenção À Saúde Da Mulher E Da Criança,Psicologia,2
+2026,570,24365710000183,Atenção À Saúde Da Mulher E Da Criança,Serviço Social,2
+2026,570,24365710000183,Cirurgia E Traumatologia Bucomaxilofacial,Odontologia,6
+2026,570,24365710000183,Intensivismo / Medicina Intensiva,Enfermagem,2
+2026,570,24365710000183,Intensivismo / Medicina Intensiva,Farmácia,2
+2026,570,24365710000183,Intensivismo / Medicina Intensiva,Fisioterapia,2
+2026,570,24365710000183,Intensivismo / Medicina Intensiva,Nutrição,2
+2026,570,24365710000183,Intensivismo / Medicina Intensiva,Psicologia,2
+2026,570,24365710000183,Intensivismo / Medicina Intensiva,Serviço Social,2
+2026,570,24365710000183,Neonatologia,Enfermagem,2
+2026,570,24365710000183,Neonatologia,Farmácia,2
+2026,570,24365710000183,Neonatologia,Fisioterapia,2
+2026,570,24365710000183,Neonatologia,Fonoaudiologia,2
+2026,570,24365710000183,Neonatologia,Nutrição,2
+2026,570,24365710000183,Neonatologia,Psicologia,2
+2026,570,24365710000183,Neonatologia,Serviço Social,2
+2026,570,24365710000183,Saúde Da Criança,Enfermagem,2
+2026,570,24365710000183,Saúde Da Criança,Fisioterapia,1
+2026,570,24365710000183,Saúde Da Criança,Nutrição,2
+2026,570,24365710000183,Saúde Da Criança,Odontologia,1
+2026,570,24365710000183,Saúde Da Criança,Psicologia,2
+2026,570,24365710000183,Saúde Da Criança,Serviço Social,1
+2026,570,24365710000183,Saúde Materno Infantil,Enfermagem,2
+2026,570,24365710000183,Saúde Materno Infantil,Farmácia,1
+2026,570,24365710000183,Saúde Materno Infantil,Fisioterapia,2
+2026,570,24365710000183,Saúde Materno Infantil,Nutrição,2
+2026,570,24365710000183,Saúde Materno Infantil,Psicologia,2
+2026,570,24365710000183,Saúde Materno Infantil,Serviço Social,2
+2026,571,75095679000149,Anestesiologia Veterinária,Medicina Veterinária,1
+2026,571,75095679000149,Atenção Básica / Saúde da Família,Enfermagem,2
+2026,571,75095679000149,Atenção Básica / Saúde da Família,Farmácia,4
+2026,571,75095679000149,Atenção Básica / Saúde da Família,Medicina Veterinária,2
+2026,571,75095679000149,Atenção Básica / Saúde da Família,Nutrição,4
+2026,571,75095679000149,Atenção Básica / Saúde da Família,Odontologia,3
+2026,571,75095679000149,Atenção Básica / Saúde da Família,Terapia Ocupacional,1
+2026,571,75095679000149,Atenção Cardiovascular,Enfermagem,1
+2026,571,75095679000149,Atenção Cardiovascular,Farmácia,2
+2026,571,75095679000149,Atenção Cardiovascular,Nutrição,2
+2026,571,75095679000149,Atenção Cardiovascular,Psicologia,2
+2026,571,75095679000149,Atenção À Saúde Da Criança E Do Adolescente,Enfermagem,3
+2026,571,75095679000149,Atenção À Saúde Da Criança E Do Adolescente,Fisioterapia,3
+2026,571,75095679000149,Atenção À Saúde Da Criança E Do Adolescente,Psicologia,2
+2026,571,75095679000149,Atenção À Saúde Do Adulto E Idoso,Farmácia,2
+2026,571,75095679000149,Atenção À Saúde Do Adulto E Idoso,Fisioterapia,4
+2026,571,75095679000149,Atenção À Saúde Do Adulto E Idoso,Nutrição,3
+2026,571,75095679000149,Atenção À Saúde Do Adulto E Idoso,Psicologia,1
+2026,571,75095679000149,Atenção À Saúde Do Adulto E Idoso,Terapia Ocupacional,1
+2026,571,75095679000149,Cirurgia E Traumatologia Bucomaxilofacial,Odontologia,4
+2026,571,75095679000149,Clínica Cirúrgica De Pequenos Animais,Medicina Veterinária,3
+2026,571,75095679000149,Clínica Médica De Pequenos Animais,Medicina Veterinária,3
+2026,571,75095679000149,Clínica Médica E Cirúrgica De Grandes Animais,Medicina Veterinária,1
+2026,571,75095679000149,Diagnóstico Por Imagem,Medicina Veterinária,2
+2026,571,75095679000149,Inspeção E Tecnologia De Produtos De Origem Animal,Medicina Veterinária,1
+2026,571,75095679000149,Laboratório De Anatomia Patológica,Medicina Veterinária,1
+2026,571,75095679000149,Medicina De Animais De Companhia,Medicina Veterinária,26
+2026,571,75095679000149,Medicina De Animais Silvestres,Medicina Veterinária,2
+2026,571,75095679000149,Medicina Veterinária Preventiva,Medicina Veterinária,1
+2026,571,75095679000149,Onco-Hematologia,Enfermagem,3
+2026,571,75095679000149,Onco-Hematologia,Farmácia,4
+2026,571,75095679000149,Onco-Hematologia,Nutrição,2
+2026,571,75095679000149,Onco-Hematologia,Odontologia,2
+2026,571,75095679000149,Onco-Hematologia,Psicologia,2
+2026,571,75095679000149,Onco-Hematologia,Serviço Social,1
+2026,571,75095679000149,Patologia Clínica Veterinária,Medicina Veterinária,1
+2026,571,75095679000149,Saúde Da Mulher,Enfermagem,2
+2026,571,75095679000149,Saúde Da Mulher,Psicologia,1
+2026,571,75095679000149,Saúde Da Mulher,Serviço Social,1
+2026,571,75095679000149,Urgência E Emergência,Enfermagem,3
+2026,571,75095679000149,Urgência E Emergência,Farmácia,1
+2026,571,75095679000149,Urgência E Emergência,Fisioterapia,4
+2026,571,75095679000149,Urgência E Emergência,Psicologia,2
+2026,571,75095679000149,Urgência E Emergência,Serviço Social,1
+2026,572,28523215003393,Anestesiologia Veterinária,Medicina Veterinária,2
+2026,572,28523215003393,Atenção Em Oncologia - Hematologia,Educação Física,1
+2026,572,28523215003393,Atenção Em Oncologia - Hematologia,Enfermagem,2
+2026,572,28523215003393,Atenção Em Oncologia - Hematologia,Farmácia,2
+2026,572,28523215003393,Atenção Em Oncologia - Hematologia,Nutrição,2
+2026,572,28523215003393,Atenção Em Oncologia - Hematologia,Serviço Social,1
+2026,572,28523215003393,"Atenção À Saúde Da Mulher, Da Criança E Do Adolescente",Educação Física,1
+2026,572,28523215003393,"Atenção À Saúde Da Mulher, Da Criança E Do Adolescente",Enfermagem,2
+2026,572,28523215003393,"Atenção À Saúde Da Mulher, Da Criança E Do Adolescente",Nutrição,1
+2026,572,28523215003393,"Atenção À Saúde Da Mulher, Da Criança E Do Adolescente",Serviço Social,1
+2026,572,28523215003393,Clínica Cirúrgica De Animais De Companhia,Medicina Veterinária,3
+2026,572,28523215003393,Clínica Médica De Pequenos Animais,Medicina Veterinária,6
+2026,572,28523215003393,Diagnóstico Por Imagem Em Medicina Veterinária,Medicina Veterinária,2
+2026,572,28523215003393,Enfermagem Obstétrica,Enfermagem,24
+2026,572,28523215003393,Intensivismo / Medicina Intensiva,Enfermagem,1
+2026,572,28523215003393,Intensivismo / Medicina Intensiva,Farmácia,1
+2026,572,28523215003393,Intensivismo / Medicina Intensiva,Nutrição,1
+2026,572,28523215003393,Patologia Animal,Medicina Veterinária,6
+2026,572,28523215003393,Patologia Clínica Veterinária,Medicina Veterinária,2
+2026,572,28523215003393,Saúde Do Idoso,Educação Física,2
+2026,572,28523215003393,Saúde Do Idoso,Enfermagem,1
+2026,572,28523215003393,Saúde Do Idoso,Nutrição,1
+2026,573,32479123000143,Clínica Cirúrgica De Animais De Companhia,Medicina Veterinária,2
+2026,573,32479123000143,Clínica Médica De Animais De Companhia,Medicina Veterinária,1
+2026,573,32479123000143,Patologia Clínica Veterinária,Medicina Veterinária,1
+2026,573,32479123000143,Saúde Da Criança,Enfermagem,1
+2026,573,32479123000143,Saúde Da Criança,Farmácia,1
+2026,573,32479123000143,Saúde Da Criança,Fonoaudiologia,2
+2026,573,32479123000143,Saúde Da Criança,Nutrição,3
+2026,573,32479123000143,Saúde Da Criança,Odontologia,2
+2026,573,32479123000143,Saúde Da Criança,Psicologia,3
+2026,573,32479123000143,Saúde Da Criança,Serviço Social,2
+2026,574,29427465000105,Anestesiologia E Medicina De Emergência Veterinária,Medicina Veterinária,3
+2026,574,29427465000105,Cardiologia e Doenças Respiratórias de Animais de Companhia,Medicina Veterinária,2
+2026,574,29427465000105,Clínica Cirúrgica De Animais De Companhia,Medicina Veterinária,2
+2026,574,29427465000105,Clínica Médica De Animais De Companhia,Medicina Veterinária,2
+2026,574,29427465000105,Clínica Médica E Cirúrgica De Grandes Animais,Medicina Veterinária,2
+2026,574,29427465000105,Clínica Médica dos Gatos Domésticos,Medicina Veterinária,1
+2026,574,29427465000105,Dermatologia de Animais de Companhia,Medicina Veterinária,1
+2026,574,29427465000105,Diagnóstico Microbiológico Veterinário,Medicina Veterinária,2
+2026,574,29427465000105,Diagnóstico Por Imagem Em Medicina Veterinária,Medicina Veterinária,2
+2026,574,29427465000105,Diagnóstico em Parasitologia Animal,Medicina Veterinária,2
+2026,574,29427465000105,Oftalmologia de Animais de Companhia,Medicina Veterinária,1
+2026,574,29427465000105,Oncologia de Animais de Companhia,Medicina Veterinária,2
+2026,574,29427465000105,Patologia Animal,Medicina Veterinária,1
+2026,574,29427465000105,Patologia Clínica Veterinária,Medicina Veterinária,3
+2026,575,17217985000104,Anestesiologia Em Animais De Companhia,Medicina Veterinária,2
+2026,575,17217985000104,Atenção Cardiovascular,Enfermagem,4
+2026,575,17217985000104,Atenção Cardiovascular,Fisioterapia,3
+2026,575,17217985000104,Atenção Cardiovascular,Nutrição,1
+2026,575,17217985000104,Atenção Cardiovascular,Psicologia,1
+2026,575,17217985000104,Atenção À Saúde Do Idoso,Enfermagem,3
+2026,575,17217985000104,Atenção À Saúde Do Idoso,Farmácia,1
+2026,575,17217985000104,Atenção À Saúde Do Idoso,Fisioterapia,4
+2026,575,17217985000104,Atenção À Saúde Do Idoso,Psicologia,1
+2026,575,17217985000104,Atenção À Saúde Do Idoso,Terapia Ocupacional,2
+2026,575,17217985000104,Cirurgia E Traumatologia Bucomaxilofacial,Odontologia,2
+2026,575,17217985000104,Clínica Cirúrgica De Animais De Companhia,Medicina Veterinária,5
+2026,575,17217985000104,Clínica Médica De Equídeos,Medicina Veterinária,2
+2026,575,17217985000104,Clínica Médica De Pequenos Animais,Medicina Veterinária,5
+2026,575,17217985000104,Clínica Médica De Ruminantes,Medicina Veterinária,2
+2026,575,17217985000104,Clínica Médica E Cirúrgica De Grandes Animais,Medicina Veterinária,1
+2026,575,17217985000104,Diagnóstico Por Imagem De Animais De Companhia,Medicina Veterinária,2
+2026,575,17217985000104,Enfermagem Obstétrica,Enfermagem,13
+2026,575,17217985000104,Medicina Veterinária Preventiva,Medicina Veterinária,1
+2026,575,17217985000104,Patologia Animal,Medicina Veterinária,2
+2026,575,17217985000104,Patologia Clínica Veterinária,Medicina Veterinária,3
+2026,575,17217985000104,Saúde Animal Integrada A Saúde Pública,Medicina Veterinária,3
+2026,575,17217985000104,Saúde Da Criança,Farmácia,2
+2026,575,17217985000104,Saúde Da Criança,Nutrição,2
+2026,575,17217985000104,Saúde Da Criança,Odontologia,2
+2026,575,17217985000104,Saúde Do Adulto E Idoso,Enfermagem,2
+2026,575,17217985000104,Saúde Do Adulto E Idoso,Farmácia,2
+2026,575,17217985000104,Saúde Do Adulto E Idoso,Fonoaudiologia,1
+2026,575,17217985000104,Saúde Do Adulto E Idoso,Nutrição,2
+2026,575,17217985000104,Saúde Do Adulto E Idoso,Terapia Ocupacional,2
+2026,575,17217985000104,Urgência E Emergência,Enfermagem,2
+2026,576,21195755000169,Atenção Básica / Saúde da Família,Enfermagem,5
+2026,576,21195755000169,Atenção Básica / Saúde da Família,Odontologia,2
+2026,576,21195755000169,Atenção Básica / Saúde da Família,Serviço Social,2
+2026,576,21195755000169,Atenção Hospitalar,Enfermagem,1
+2026,576,21195755000169,Atenção Hospitalar,Farmácia,7
+2026,576,21195755000169,Atenção Hospitalar,Fisioterapia,2
+2026,576,21195755000169,Atenção Hospitalar,Nutrição,2
+2026,576,21195755000169,Atenção Hospitalar,Psicologia,2
+2026,576,21195755000169,Atenção Hospitalar,Serviço Social,2
+2026,576,21195755000169,Saúde Do Adulto - Ênfase Em Doenças Crônico Degenerativas,Educação Física,2
+2026,576,21195755000169,Saúde Do Adulto - Ênfase Em Doenças Crônico Degenerativas,Enfermagem,1
+2026,576,21195755000169,Saúde Do Adulto - Ênfase Em Doenças Crônico Degenerativas,Farmácia,5
+2026,576,21195755000169,Saúde Do Adulto - Ênfase Em Doenças Crônico Degenerativas,Fisioterapia,1
+2026,576,21195755000169,Saúde Do Adulto - Ênfase Em Doenças Crônico Degenerativas,Nutrição,2
+2026,576,21195755000169,Saúde Do Adulto - Ênfase Em Doenças Crônico Degenerativas,Psicologia,2
+2026,576,21195755000169,Saúde Do Adulto - Ênfase Em Doenças Crônico Degenerativas,Serviço Social,2
+2026,577,24464109000148,Atenção À Saúde Do Adulto E Idoso,Enfermagem,5
+2026,577,24464109000148,Atenção À Saúde Do Adulto E Idoso,Farmácia,5
+2026,577,24464109000148,Atenção À Saúde Do Adulto E Idoso,Nutrição,4
+2026,577,24464109000148,Atenção À Saúde Do Adulto E Idoso,Psicologia,3
+2026,577,24464109000148,Atenção À Saúde Do Adulto E Idoso,Serviço Social,4
+2026,578,15180714000104,Anestesiologia E Medicina De Emergência Veterinária,Medicina Veterinária,2
+2026,578,15180714000104,Cirurgia De Pequenos Animais,Medicina Veterinária,4
+2026,578,15180714000104,Cirurgia E Traumatologia Bucomaxilofacial,Odontologia,4
+2026,578,15180714000104,Clínica De Grandes Animais,Medicina Veterinária,2
+2026,578,15180714000104,Clínica Médica De Pequenos Animais,Medicina Veterinária,4
+2026,578,15180714000104,Enfermagem Obstétrica,Enfermagem,10
+2026,578,15180714000104,Nutrição Clínica,Nutrição,15
+2026,578,15180714000104,Patologia Animal,Medicina Veterinária,2
+2026,578,15180714000104,Patologia Clínica Veterinária,Medicina Veterinária,2
+2026,578,15180714000104,Reprodução Animal,Medicina Veterinária,2
+2026,578,15180714000104,Saúde Coletiva,Fisioterapia,2
+2026,578,15180714000104,Saúde Coletiva,Fonoaudiologia,2
+2026,578,15180714000104,Saúde Coletiva,Nutrição,2
+2026,578,15180714000104,Saúde Coletiva,Odontologia,1
+2026,578,15180714000104,Saúde Coletiva,Psicologia,2
+2026,578,15180714000104,Saúde Coletiva,Saúde Coletiva,3
+2026,578,15180714000104,Saúde Da Criança,Enfermagem,1
+2026,578,15180714000104,Saúde Da Criança,Farmácia,1
+2026,578,15180714000104,Saúde Da Criança,Fisioterapia,1
+2026,578,15180714000104,Saúde Da Criança,Fonoaudiologia,1
+2026,578,15180714000104,Saúde Da Criança,Nutrição,1
+2026,578,15180714000104,Saúde Da Criança,Odontologia,1
+2026,578,15180714000104,Saúde Da Criança,Psicologia,1
+2026,578,15180714000104,Saúde Da Criança,Serviço Social,1
+2026,578,15180714000104,Saúde Do Adulto,Enfermagem,1
+2026,578,15180714000104,Saúde Do Adulto,Fisioterapia,1
+2026,578,15180714000104,Saúde Do Adulto,Fonoaudiologia,1
+2026,578,15180714000104,Saúde Do Adulto,Nutrição,1
+2026,578,15180714000104,Saúde Do Adulto,Odontologia,1
+2026,578,15180714000104,Saúde Do Adulto,Psicologia,1
+2026,578,15180714000104,Saúde Do Adulto,Serviço Social,1
+2026,578,15180714000104,Saúde Mental Coletiva,Enfermagem,1
+2026,578,15180714000104,Saúde Mental Coletiva,Farmácia,1
+2026,578,15180714000104,Saúde Mental Coletiva,Fonoaudiologia,1
+2026,578,15180714000104,Saúde Mental Coletiva,Nutrição,1
+2026,578,15180714000104,Saúde Mental Coletiva,Odontologia,1
+2026,578,15180714000104,Saúde Mental Coletiva,Psicologia,1
+2026,578,15180714000104,Saúde Mental Coletiva,Serviço Social,1
+2026,578,15180714000104,Urgência E Emergência,Enfermagem,4
+2026,578,15180714000104,Urgência E Emergência,Farmácia,2
+2026,578,15180714000104,Urgência E Emergência,Nutrição,2
+2026,578,15180714000104,Urgência E Emergência,Psicologia,2
+2026,579,24098477000110,Anestesiologia Veterinária,Medicina Veterinária,1
+2026,579,24098477000110,Atenção À Saúde Da Criança E Do Adolescente,Enfermagem,2
+2026,579,24098477000110,Atenção À Saúde Da Criança E Do Adolescente,Farmácia,1
+2026,579,24098477000110,Atenção À Saúde Da Criança E Do Adolescente,Fisioterapia,2
+2026,579,24098477000110,Atenção À Saúde Da Criança E Do Adolescente,Fonoaudiologia,1
+2026,579,24098477000110,Atenção À Saúde Da Criança E Do Adolescente,Nutrição,1
+2026,579,24098477000110,Atenção À Saúde Da Criança E Do Adolescente,Psicologia,1
+2026,579,24098477000110,Atenção À Saúde Da Criança E Do Adolescente,Serviço Social,1
+2026,579,24098477000110,Cirurgia E Traumatologia Bucomaxilofacial,Odontologia,4
+2026,579,24098477000110,Clínica Cirúrgica De Pequenos Animais,Medicina Veterinária,1
+2026,579,24098477000110,Clínica Médica De Pequenos Animais,Medicina Veterinária,2
+2026,579,24098477000110,Clínica Médica E Cirúrgica De Grandes Animais,Medicina Veterinária,1
+2026,579,24098477000110,Diagnóstico Por Imagem Em Medicina Veterinária,Medicina Veterinária,1
+2026,579,24098477000110,Intensivismo / Medicina Intensiva,Enfermagem,3
+2026,579,24098477000110,Intensivismo / Medicina Intensiva,Fisioterapia,2
+2026,579,24098477000110,Intensivismo / Medicina Intensiva,Fonoaudiologia,1
+2026,579,24098477000110,Intensivismo / Medicina Intensiva,Nutrição,3
+2026,579,24098477000110,Intensivismo / Medicina Intensiva,Odontologia,1
+2026,579,24098477000110,Intensivismo / Medicina Intensiva,Psicologia,1
+2026,579,24098477000110,Intensivismo / Medicina Intensiva,Serviço Social,1
+2026,579,24098477000110,Patologia Animal,Medicina Veterinária,1
+2026,579,24098477000110,Patologia Clínica Veterinária,Medicina Veterinária,2
+2026,579,24098477000110,Saúde Do Idoso,Enfermagem,1
+2026,579,24098477000110,Saúde Do Idoso,Farmácia,3
+2026,579,24098477000110,Saúde Do Idoso,Fisioterapia,2
+2026,579,24098477000110,Saúde Do Idoso,Fonoaudiologia,2
+2026,579,24098477000110,Saúde Do Idoso,Nutrição,2
+2026,579,24098477000110,Saúde Do Idoso,Odontologia,1
+2026,579,24098477000110,Saúde Do Idoso,Psicologia,1
+2026,579,24098477000110,Saúde Do Idoso,Serviço Social,2
+2026,579,24098477000110,Saúde Mental,Educação Física,3
+2026,579,24098477000110,Saúde Mental,Enfermagem,3
+2026,579,24098477000110,Saúde Mental,Farmácia,3
+2026,579,24098477000110,Saúde Mental,Nutrição,2
+2026,579,24098477000110,Saúde Mental,Psicologia,3
+2026,579,24098477000110,Saúde Mental,Serviço Social,4
+2026,579,24098477000110,Saúde Mental,Terapia Ocupacional,1
+2026,580,24134488000108,Atenção Básica / Saúde da Família,Educação Física,3
+2026,580,24134488000108,Atenção Básica / Saúde da Família,Enfermagem,2
+2026,580,24134488000108,Atenção Básica / Saúde da Família,Nutrição,3
+2026,580,24134488000108,Atenção Básica / Saúde da Família,Psicologia,3
+2026,580,24134488000108,Atenção Básica / Saúde da Família,Saúde Coletiva,3
+2026,580,24134488000108,Atenção Clínica Especializada: Ortopedia,Enfermagem,2
+2026,580,24134488000108,Atenção À Saúde Da Mulher,Enfermagem,3
+2026,580,24134488000108,Atenção À Saúde Renal,Enfermagem,4
+2026,580,24134488000108,Atenção À Saúde Renal,Farmácia,2
+2026,580,24134488000108,Atenção À Saúde Renal,Psicologia,2
+2026,580,24134488000108,Cirurgia E Anestesiologia,Enfermagem,2
+2026,580,24134488000108,Clínica Cirúrgica,Enfermagem,1
+2026,580,24134488000108,Enfermagem,Enfermagem,2
+2026,580,24134488000108,Enfermagem Em Nefrologia,Enfermagem,3
+2026,580,24134488000108,Enfermagem Em Urgência E Emergência,Enfermagem,2
+2026,580,24134488000108,Intensivismo / Medicina Intensiva,Enfermagem,2
+2026,580,24134488000108,Intensivismo / Medicina Intensiva,Farmácia,2
+2026,580,24134488000108,Intensivismo / Medicina Intensiva,Fisioterapia,3
+2026,580,24134488000108,Nutrição,Nutrição,9
+2026,580,24134488000108,Nutrição Clínica,Nutrição,3
+2026,580,24134488000108,Nutrição Hospitalar,Nutrição,3
+2026,580,24134488000108,Saúde Da Criança,Enfermagem,2
+2026,580,24134488000108,Saúde Da Família,Educação Física,1
+2026,580,24134488000108,Saúde Da Família,Enfermagem,2
+2026,580,24134488000108,Saúde Da Família,Farmácia,1
+2026,580,24134488000108,Saúde Da Família,Fisioterapia,1
+2026,580,24134488000108,Saúde Da Família,Fonoaudiologia,1
+2026,580,24134488000108,Saúde Da Família,Nutrição,1
+2026,580,24134488000108,Saúde Da Família,Odontologia,2
+2026,580,24134488000108,Saúde Da Família,Psicologia,1
+2026,580,24134488000108,Saúde Da Família,Saúde Coletiva,1
+2026,580,24134488000108,Saúde Da Família,Serviço Social,1
+2026,580,24134488000108,Saúde Da Mulher,Enfermagem,1
+2026,580,24134488000108,Saúde Da Mulher,Farmácia,1
+2026,580,24134488000108,Saúde Da Mulher,Psicologia,1
+2026,580,24134488000108,Saúde Da Mulher,Terapia Ocupacional,1
+2026,581,87020517000120,Adulto Crítico,Enfermagem,2
+2026,581,87020517000120,Adulto Crítico,Farmácia,1
+2026,581,87020517000120,Adulto Crítico,Fisioterapia,1
+2026,581,87020517000120,Adulto Crítico,Fonoaudiologia,1
+2026,581,87020517000120,Adulto Crítico,Nutrição,1
+2026,581,87020517000120,Adulto Crítico,Psicologia,1
+2026,581,87020517000120,Adulto Crítico,Serviço Social,1
+2026,581,87020517000120,Atenção Básica / Saúde da Família,Enfermagem,1
+2026,581,87020517000120,Atenção Básica / Saúde da Família,Farmácia,1
+2026,581,87020517000120,Atenção Básica / Saúde da Família,Nutrição,1
+2026,581,87020517000120,Atenção Básica / Saúde da Família,Serviço Social,1
+2026,581,87020517000120,Atenção Cardiovascular,Enfermagem,1
+2026,581,87020517000120,Atenção Cardiovascular,Fisioterapia,1
+2026,581,87020517000120,Atenção Cardiovascular,Nutrição,1
+2026,581,87020517000120,Controle De Infecção Hospitalar,Enfermagem,1
+2026,581,87020517000120,Controle De Infecção Hospitalar,Farmácia,1
+2026,581,87020517000120,Física Médica,Física Médica,3
+2026,581,87020517000120,Onco-Hematologia,Enfermagem,1
+2026,581,87020517000120,Onco-Hematologia,Nutrição,1
+2026,581,87020517000120,Onco-Hematologia,Psicologia,1
+2026,581,87020517000120,Reabilitação Psicossocial,Educação Física,1
+2026,581,87020517000120,Reabilitação Psicossocial,Nutrição,1
+2026,581,87020517000120,Reabilitação Psicossocial,Psicologia,1
+2026,581,87020517000120,Reabilitação Psicossocial,Serviço Social,1
+2026,581,87020517000120,Saúde Da Criança,Educação Física,2
+2026,581,87020517000120,Saúde Da Criança,Enfermagem,2
+2026,581,87020517000120,Saúde Da Criança,Fisioterapia,2
+2026,581,87020517000120,Saúde Da Criança,Fonoaudiologia,1
+2026,581,87020517000120,Saúde Da Criança,Nutrição,2
+2026,581,87020517000120,Saúde Da Criança,Psicologia,2
+2026,581,87020517000120,Saúde Da Criança,Serviço Social,2
+2026,581,87020517000120,Saúde Mental,Educação Física,1
+2026,581,87020517000120,Saúde Mental,Enfermagem,1
+2026,581,87020517000120,Saúde Mental,Psicologia,1
+2026,581,92969856000198,Anestesiologia Veterinária,Medicina Veterinária,4
+2026,581,92969856000198,Cirurgia De Pequenos Animais,Medicina Veterinária,5
+2026,581,92969856000198,Cirurgia E Traumatologia Bucomaxilofacial,Odontologia,4
+2026,581,92969856000198,Clínica Médica De Pequenos Animais,Medicina Veterinária,5
+2026,581,92969856000198,Clínica Médica E Cirúrgica De Animais Silvestres,Medicina Veterinária,1
+2026,581,92969856000198,Clínica Médica E Cirúrgica De Grandes Animais,Medicina Veterinária,2
+2026,581,92969856000198,Diagnóstico Por Imagem Em Medicina Veterinária,Medicina Veterinária,3
+2026,581,92969856000198,Estomatologia,Odontologia,5
+2026,581,92969856000198,Patologia Animal,Medicina Veterinária,2
+2026,581,92969856000198,Patologia Clínica Veterinária,Medicina Veterinária,2
+2026,581,92969856000198,Periodontia,Odontologia,1
+2026,581,92969856000198,Saúde Coletiva,Biologia,1
+2026,581,92969856000198,Saúde Coletiva,Biomedicina,1
+2026,581,92969856000198,Saúde Coletiva,Enfermagem,2
+2026,581,92969856000198,Saúde Coletiva,Medicina Veterinária,2
+2026,581,92969856000198,Saúde Coletiva,Nutrição,2
+2026,581,92969856000198,Saúde Coletiva,Saúde Coletiva,4
+2026,582,95591764000105,Atenção Básica / Saúde da Família,Educação Física,1
+2026,582,95591764000105,Atenção Básica / Saúde da Família,Enfermagem,2
+2026,582,95591764000105,Atenção Básica / Saúde da Família,Fisioterapia,1
+2026,582,95591764000105,Atenção Básica / Saúde da Família,Nutrição,1
+2026,582,95591764000105,Atenção Básica / Saúde da Família,Odontologia,1
+2026,582,95591764000105,Atenção Básica / Saúde da Família,Psicologia,1
+2026,582,95591764000105,Atenção Básica / Saúde da Família,Serviço Social,1
+2026,582,95591764000105,Atenção Básica / Saúde da Família,Terapia Ocupacional,1
+2026,582,95591764000105,Cirurgia E Anestesiologia,Medicina Veterinária,6
+2026,582,95591764000105,Clínica Médica De Pequenos Animais,Medicina Veterinária,3
+2026,582,95591764000105,Clínica Médica E Cirúrgica De Grandes Animais,Medicina Veterinária,1
+2026,582,95591764000105,Diagnóstico Por Imagem Em Medicina Veterinária,Medicina Veterinária,2
+2026,582,95591764000105,Medicina Veterinária Preventiva,Medicina Veterinária,3
+2026,582,95591764000105,Onco-Hematologia,Enfermagem,1
+2026,582,95591764000105,Onco-Hematologia,Farmácia,1
+2026,582,95591764000105,Onco-Hematologia,Nutrição,1
+2026,582,95591764000105,Onco-Hematologia,Odontologia,1
+2026,582,95591764000105,Onco-Hematologia,Psicologia,1
+2026,582,95591764000105,Onco-Hematologia,Serviço Social,1
+2026,582,95591764000105,Onco-Hematologia,Terapia Ocupacional,1
+2026,582,95591764000105,Patologia Clínica Veterinária,Medicina Veterinária,2
+2026,582,95591764000105,Saúde Do Adulto - Ênfase Em Doenças Crônico Degenerativas,Enfermagem,1
+2026,582,95591764000105,Saúde Do Adulto - Ênfase Em Doenças Crônico Degenerativas,Farmácia,1
+2026,582,95591764000105,Saúde Do Adulto - Ênfase Em Doenças Crônico Degenerativas,Fisioterapia,1
+2026,582,95591764000105,Saúde Do Adulto - Ênfase Em Doenças Crônico Degenerativas,Fonoaudiologia,1
+2026,582,95591764000105,Saúde Do Adulto - Ênfase Em Doenças Crônico Degenerativas,Nutrição,1
+2026,582,95591764000105,Saúde Do Adulto - Ênfase Em Doenças Crônico Degenerativas,Odontologia,1
+2026,582,95591764000105,Saúde Do Adulto - Ênfase Em Doenças Crônico Degenerativas,Serviço Social,1
+2026,582,95591764000105,Saúde Materno Infantil,Enfermagem,1
+2026,582,95591764000105,Saúde Materno Infantil,Fisioterapia,1
+2026,582,95591764000105,Saúde Materno Infantil,Fonoaudiologia,1
+2026,582,95591764000105,Saúde Materno Infantil,Nutrição,1
+2026,582,95591764000105,Saúde Materno Infantil,Serviço Social,1
+2026,582,95591764000105,Saúde Materno Infantil,Terapia Ocupacional,1
+2026,582,95591764000105,Saúde Mental,Enfermagem,2
+2026,582,95591764000105,Saúde Mental,Psicologia,3
+2026,582,95591764000105,Saúde Mental,Serviço Social,1
+2026,582,95591764000105,Saúde Mental,Terapia Ocupacional,3
+2026,582,95591764000105,Vigilância Em Saúde,Enfermagem,2
+2026,582,95591764000105,Vigilância Em Saúde,Farmácia,3
+2026,582,95591764000105,Vigilância Em Saúde,Fonoaudiologia,1
+2026,582,95591764000105,Vigilância Em Saúde,Nutrição,1
+2026,582,95591764000105,Vigilância Em Saúde,Odontologia,1
+2026,583,07272636000131,Assistência Em Diabetes,Enfermagem,4
+2026,583,07272636000131,Assistência Em Diabetes,Fisioterapia,2
+2026,583,07272636000131,Assistência Em Diabetes,Nutrição,4
+2026,583,07272636000131,Cirurgia E Traumatologia Bucomaxilofacial,Odontologia,4
+2026,583,07272636000131,Enfermagem Obstétrica,Enfermagem,6
+2026,583,07272636000131,Intensivismo / Medicina Intensiva,Enfermagem,1
+2026,583,07272636000131,Intensivismo / Medicina Intensiva,Farmácia,3
+2026,583,07272636000131,Intensivismo / Medicina Intensiva,Fisioterapia,3
+2026,583,07272636000131,Onco-Hematologia,Enfermagem,2
+2026,583,07272636000131,Onco-Hematologia,Nutrição,1
+2026,583,07272636000131,Onco-Hematologia,Psicologia,1
+2026,583,07272636000131,Saúde Materno Infantil,Enfermagem,3
+2026,583,07272636000131,Saúde Materno Infantil,Farmácia,4
+2026,583,07272636000131,Saúde Materno Infantil,Fisioterapia,1
+2026,583,07272636000131,Saúde Materno Infantil,Nutrição,2
+2026,583,07272636000131,Saúde Materno Infantil,Psicologia,1
+2026,583,07272636000131,Saúde Materno Infantil,Serviço Social,1
+2026,583,07272636000131,Saúde Mental,Enfermagem,1
+2026,583,07272636000131,Saúde Mental,Nutrição,1
+2026,583,07272636000131,Saúde Mental,Psicologia,1
+2026,583,07272636000131,Saúde Mental,Serviço Social,1
+2026,583,07272636000131,Transplante,Enfermagem,2
+2026,583,07272636000131,Transplante,Farmácia,3
+2026,583,07272636000131,Transplante,Fisioterapia,1
+2026,583,07272636000131,Transplante,Nutrição,2
+2026,583,07272636000131,Transplante,Psicologia,2
+2026,583,07272636000131,Transplante,Serviço Social,3
+2026,584,01567601000224,Anestesiologia E Medicina De Emergência Veterinária,Medicina Veterinária,2
+2026,584,01567601000224,Cirurgia E Traumatologia Bucomaxilofacial,Odontologia,4
+2026,584,01567601000224,Clínica E Cirurgia De Pequenos Animais,Medicina Veterinária,4
+2026,584,01567601000224,Clínica Médica E Cirúrgica De Grandes Animais,Medicina Veterinária,2
+2026,584,01567601000224,Diagnóstico Por Imagem,Medicina Veterinária,2
+2026,584,01567601000224,Hematologia,Biomedicina,2
+2026,584,01567601000224,Hematologia,Farmácia,5
+2026,584,01567601000224,Hematologia,Serviço Social,1
+2026,584,01567601000224,Intensivismo / Medicina Intensiva,Enfermagem,3
+2026,584,01567601000224,Intensivismo / Medicina Intensiva,Fisioterapia,2
+2026,584,01567601000224,Intensivismo / Medicina Intensiva,Fonoaudiologia,1
+2026,584,01567601000224,Patologia Animal,Medicina Veterinária,1
+2026,584,01567601000224,Patologia Clínica Veterinária,Medicina Veterinária,1
+2026,584,01567601000224,Saúde Animal Integrada A Saúde Pública,Medicina Veterinária,1
+2026,584,01567601000224,Saúde Materno Infantil,Enfermagem,2
+2026,584,01567601000224,Saúde Materno Infantil,Fonoaudiologia,1
+2026,584,01567601000224,Saúde Materno Infantil,Serviço Social,2
+2026,584,01567601000224,Toxicologia Veterinária,Medicina Veterinária,1
+2026,584,01567601000224,Urgência E Emergência,Biomedicina,1
+2026,584,01567601000224,Urgência E Emergência,Enfermagem,4
+2026,584,01567601000224,Urgência E Emergência,Fisioterapia,2
+2026,585,83899526000182,Atenção Básica / Saúde da Família,Educação Física,2
+2026,585,83899526000182,Atenção Básica / Saúde da Família,Enfermagem,5
+2026,585,83899526000182,Atenção Básica / Saúde da Família,Odontologia,1
+2026,585,83899526000182,Atenção Básica / Saúde da Família,Serviço Social,1
+2026,585,83899526000182,Atenção Em Alta Complexidade,Enfermagem,4
+2026,585,83899526000182,Atenção Em Alta Complexidade,Farmácia,4
+2026,585,83899526000182,Atenção Em Alta Complexidade,Fisioterapia,2
+2026,585,83899526000182,Atenção Em Alta Complexidade,Fonoaudiologia,2
+2026,585,83899526000182,Atenção Em Alta Complexidade,Nutrição,1
+2026,585,83899526000182,Atenção Em Alta Complexidade,Odontologia,1
+2026,585,83899526000182,Atenção Em Alta Complexidade,Psicologia,4
+2026,585,83899526000182,Atenção Em Alta Complexidade,Serviço Social,4
+2026,585,83899526000182,Cirurgia E Traumatologia Bucomaxilofacial,Odontologia,2
+2026,585,83899526000182,Saúde Materno Infantil,Enfermagem,2
+2026,585,83899526000182,Saúde Materno Infantil,Nutrição,1
+2026,585,83899526000182,Saúde Materno Infantil,Psicologia,1
+2026,585,83899526000182,Saúde Materno Infantil,Serviço Social,2
+2026,585,83899526000182,Urgência E Emergência,Farmácia,2
+2026,585,83899526000182,Urgência E Emergência,Nutrição,2
+2026,585,83899526000182,Urgência E Emergência,Psicologia,1
+2026,585,83899526000182,Urgência E Emergência,Serviço Social,1
+2026,586,33663683006742,Atenção Básica / Saúde da Família,Enfermagem,2
+2026,586,33663683006742,Atenção Básica / Saúde da Família,Nutrição,2
+2026,586,33663683006742,Atenção Básica / Saúde da Família,Odontologia,2
+2026,586,33663683006742,Atenção Básica / Saúde da Família,Psicologia,2
+2026,586,33663683006742,Atenção Básica / Saúde da Família,Serviço Social,1
+2026,586,33663683006742,Atenção À Saúde Perinatal,Enfermagem,5
+2026,586,33663683006742,Atenção À Saúde Perinatal,Nutrição,2
+2026,586,33663683006742,Atenção À Saúde Perinatal,Psicologia,2
+2026,586,33663683006742,Cirurgia E Traumatologia Bucomaxilofacial,Odontologia,2
+2026,586,33663683006742,Clínica Médica,Enfermagem,4
+2026,586,33663683006742,Clínica Médica,Farmácia,3
+2026,586,33663683006742,Clínica Médica,Fisioterapia,4
+2026,586,33663683006742,Clínica Médica,Fonoaudiologia,3
+2026,586,33663683006742,Clínica Médica,Nutrição,3
+2026,586,33663683006742,Clínica Médica,Psicologia,3
+2026,586,33663683006742,Clínica Médica,Serviço Social,2
+2026,586,33663683006742,Clínica Médica,Terapia Ocupacional,2
+2026,586,33663683006742,Enfermagem Obstétrica,Enfermagem,12
+2026,586,33663683006742,Saúde Da Criança,Enfermagem,4
+2026,586,33663683006742,Saúde Da Criança,Farmácia,1
+2026,586,33663683006742,Saúde Da Criança,Fisioterapia,2
+2026,586,33663683006742,Saúde Da Criança,Nutrição,2
+2026,586,33663683006742,Saúde Da Criança,Psicologia,2
+2026,586,33663683006742,Saúde Da Criança,Serviço Social,2
+2026,586,33663683006742,Saúde Mental,Enfermagem,5
+2026,586,33663683006742,Saúde Mental,Psicologia,5
+2026,586,33663683006742,Saúde Mental,Serviço Social,5
+2026,586,33663683006742,Saúde Mental,Terapia Ocupacional,4
+2026,587,24416174000106,Clínica Médica De Ruminantes,Medicina Veterinária,4
+2026,587,24416174000106,Saúde Animal Integrada A Saúde Pública,Medicina Veterinária,18
+2026,589,24529265000140,Anestesiologia Veterinária,Medicina Veterinária,2
+2026,589,24529265000140,Clínica Cirúrgica De Animais De Companhia,Medicina Veterinária,1
+2026,589,24529265000140,Clínica Médica De Pequenos Animais,Medicina Veterinária,1
+2026,589,24529265000140,Clínica Médica E Cirúrgica De Animais Silvestres,Medicina Veterinária,1
+2026,589,24529265000140,Clínica Médica E Cirúrgica De Grandes Animais,Medicina Veterinária,2
+2026,589,24529265000140,Diagnóstico Por Imagem De Animais De Companhia,Medicina Veterinária,1
+2026,589,24529265000140,Patologia Clínica,Medicina Veterinária,1
+2026,590,05200001000101,Anestesiologia Veterinária,Medicina Veterinária,2
+2026,590,05200001000101,Clínica Cirúrgica De Animais De Companhia,Medicina Veterinária,5
+2026,590,05200001000101,Clínica Médica De Animais De Companhia,Medicina Veterinária,4
+2026,590,05200001000101,Clínica Médica De Equídeos,Medicina Veterinária,1
+2026,590,05200001000101,Diagnóstico Por Imagem De Animais De Companhia,Medicina Veterinária,3
+2026,590,05200001000101,Inspeção E Tecnologia De Produtos De Origem Animal,Medicina Veterinária,1
+2026,590,05200001000101,Medicina De Animais Silvestres,Medicina Veterinária,1
+2026,590,05200001000101,Medicina Veterinária Preventiva,Medicina Veterinária,3
+2026,590,05200001000101,Patologia Animal,Medicina Veterinária,2
+2026,590,05200001000101,Patologia Clínica Veterinária,Medicina Veterinária,2
+2026,590,05200001000101,Reprodução Animal,Medicina Veterinária,3
+2026,591,60453032000174,Atenção Ao Câncer,Enfermagem,7
+2026,591,60453032000174,Atenção Ao Câncer,Farmácia,4
+2026,591,60453032000174,Atenção Ao Câncer,Fisioterapia,4
+2026,591,60453032000174,Atenção Ao Câncer,Nutrição,3
+2026,591,60453032000174,Atenção Ao Câncer,Odontologia,1
+2026,591,60453032000174,Atenção Ao Câncer,Psicologia,2
+2026,591,60453032000174,Atenção Ao Câncer,Serviço Social,1
+2026,591,60453032000174,Atenção Cardiovascular,Enfermagem,5
+2026,591,60453032000174,Atenção Cardiovascular,Farmácia,2
+2026,591,60453032000174,Atenção Cardiovascular,Fisioterapia,4
+2026,591,60453032000174,Atenção Cardiovascular,Nutrição,4
+2026,591,60453032000174,Atenção Cardiovascular,Odontologia,1
+2026,591,60453032000174,Atenção Cardiovascular,Psicologia,1
+2026,591,60453032000174,Atenção Clínica Especializada: Ortopedia,Enfermagem,2
+2026,591,60453032000174,Atenção Clínica Especializada: Ortopedia,Farmácia,2
+2026,591,60453032000174,Atenção Clínica Especializada: Ortopedia,Fisioterapia,2
+2026,591,60453032000174,Enfermagem Obstétrica,Enfermagem,7
+2026,591,60453032000174,Física Médica,Física Médica,1
+2026,591,60453032000174,Intensivismo / Medicina Intensiva,Enfermagem,4
+2026,591,60453032000174,Intensivismo / Medicina Intensiva,Farmácia,2
+2026,591,60453032000174,Intensivismo / Medicina Intensiva,Fisioterapia,6
+2026,591,60453032000174,Intensivismo / Medicina Intensiva,Nutrição,4
+2026,591,60453032000174,Intensivismo / Medicina Intensiva,Odontologia,1
+2026,591,60453032000174,Intensivismo / Medicina Intensiva,Psicologia,2
+2026,591,60453032000174,Neonatologia,Enfermagem,6
+2026,591,60453032000174,Oncologia Pediátrica,Enfermagem,1
+2026,591,60453032000174,Oncologia Pediátrica,Fisioterapia,5
+2026,591,60453032000174,Oncologia Pediátrica,Nutrição,3
+2026,591,60453032000174,Oncologia Pediátrica,Psicologia,4
+2026,591,60453032000174,Saúde Da Criança E Do Adolescente,Fisioterapia,4
+2026,591,60453032000174,Saúde Da Criança E Do Adolescente,Nutrição,6
+2026,591,60453032000174,Saúde Da Criança E Do Adolescente,Serviço Social,1
+2026,591,60453032000174,Saúde Do Idoso,Enfermagem,2
+2026,591,60453032000174,Saúde Do Idoso,Fisioterapia,2
+2026,591,60453032000174,Saúde Do Idoso,Nutrição,1
+2026,591,60453032000174,Saúde Mental,Enfermagem,3
+2026,591,60453032000174,Saúde Mental,Psicologia,3
+2026,591,60453032000174,Saúde Mental,Terapia Ocupacional,3
+2026,591,60453032000174,Saúde Mental Coletiva,Psicologia,2
+2026,591,60453032000174,Saúde Mental Coletiva,Serviço Social,2
+2026,591,60453032000174,Saúde Mental Coletiva,Terapia Ocupacional,2
+2026,591,60453032000174,Transplante,Enfermagem,3
+2026,591,60453032000174,Transplante,Farmácia,2
+2026,591,60453032000174,Transplante,Fisioterapia,5
+2026,592,22078679000174,Clínica Cirúrgica E Anestesiologia De Animais De Companhia,Medicina Veterinária,5
+2026,592,22078679000174,Clínica De Grandes Animais,Medicina Veterinária,2
+2026,592,22078679000174,Clínica Médica De Animais De Companhia,Medicina Veterinária,5
+2026,592,22078679000174,Clínica Médica E Cirúrgica De Grandes Animais,Medicina Veterinária,2
+2026,592,22078679000174,Diagnóstico Por Imagem Em Medicina Veterinária,Medicina Veterinária,2
+2026,592,22078679000174,Patologia Animal,Medicina Veterinária,1
+2026,592,22078679000174,Patologia Clínica Veterinária,Medicina Veterinária,2
+2026,595,17879859000115,Atenção Básica / Saúde da Família,Enfermagem,3
+2026,595,17879859000115,Atenção Básica / Saúde da Família,Farmácia,1
+2026,595,17879859000115,Atenção Básica / Saúde da Família,Fisioterapia,1
+2026,595,17879859000115,Atenção Básica / Saúde da Família,Odontologia,2
+2026,595,17879859000115,Enfermagem Obstétrica,Enfermagem,4
+2026,596,16888315000157,Saúde Coletiva,Fisioterapia,2
+2026,596,16888315000157,Saúde Do Adulto E Idoso,Enfermagem,2
+2026,596,16888315000157,Saúde Do Adulto E Idoso,Farmácia,3
+2026,596,16888315000157,Saúde Do Adulto E Idoso,Fisioterapia,1
+2026,596,16888315000157,Saúde Do Adulto E Idoso,Nutrição,4
+2026,597,25437484000161,Adulto Crítico,Enfermagem,5
+2026,597,25437484000161,Atenção À Saúde Da Criança,Enfermagem,2
+2026,597,25437484000161,Saúde Do Adulto,Biomedicina,2
+2026,597,25437484000161,Saúde Do Adulto,Enfermagem,3
+2026,597,25437484000161,Saúde Do Adulto,Fisioterapia,1
+2026,597,25437484000161,Saúde Do Adulto,Nutrição,1
+2026,597,25437484000161,Saúde Do Idoso,Enfermagem,3
+2026,597,25437484000161,Saúde Do Idoso,Fisioterapia,2
+2026,597,25437484000161,Saúde Do Idoso,Nutrição,1
+2026,634,92242080000100,Anestesiologia Veterinária,Medicina Veterinária,2
+2026,634,92242080000100,Cirurgia E Traumatologia Bucomaxilofacial,Odontologia,2
+2026,634,92242080000100,Clínica Cirúrgica De Animais De Companhia,Medicina Veterinária,2
+2026,634,92242080000100,Clínica Médica De Animais De Companhia,Medicina Veterinária,2
+2026,634,92242080000100,Clínica Médica De Equídeos,Medicina Veterinária,2
+2026,634,92242080000100,Clínica Médica De Ruminantes,Medicina Veterinária,1
+2026,634,92242080000100,Diagnóstico Por Imagem Em Medicina Veterinária,Medicina Veterinária,1
+2026,634,92242080000100,Inspeção E Tecnologia De Produtos De Origem Animal,Medicina Veterinária,1
+2026,634,92242080000100,Medicina De Animais Silvestres,Medicina Veterinária,2
+2026,634,92242080000100,Medicina Veterinária Preventiva,Medicina Veterinária,2
+2026,634,92242080000100,Patologia Animal,Medicina Veterinária,1
+2026,634,92242080000100,Patologia Clínica Veterinária,Medicina Veterinária,1
+2026,634,92242080000100,Saúde Animal Integrada A Saúde Pública,Medicina Veterinária,1
+2026,634,92242080000100,Saúde Coletiva,Medicina Veterinária,3
+2026,693,34023077000107,Políticas E Práticas Em Situações De Saúde No Espaço Hospitalar,Enfermagem,5
+2026,693,34023077000107,Políticas E Práticas Em Situações De Saúde No Espaço Hospitalar,Fisioterapia,3
+2026,693,34023077000107,Políticas E Práticas Em Situações De Saúde No Espaço Hospitalar,Fonoaudiologia,4
+2026,693,34023077000107,Políticas E Práticas Em Situações De Saúde No Espaço Hospitalar,Nutrição,3
+2026,694,15461510000133,Anestesiologia E Medicina De Emergência Veterinária,Medicina Veterinária,2
+2026,694,15461510000133,Cirurgia De Pequenos Animais,Medicina Veterinária,1
+2026,694,15461510000133,Cirurgia E Traumatologia Bucomaxilofacial,Odontologia,3
+2026,694,15461510000133,Clínica Médica De Pequenos Animais,Medicina Veterinária,2
+2026,694,15461510000133,Clínica Médica E Cirúrgica De Grandes Animais,Medicina Veterinária,1
+2026,694,15461510000133,Diagnóstico Por Imagem Em Medicina Veterinária,Medicina Veterinária,1
+2026,694,15461510000133,Enfermagem Obstétrica,Enfermagem,6
+2026,694,15461510000133,Intensivismo / Medicina Intensiva,Enfermagem,3
+2026,694,15461510000133,Intensivismo / Medicina Intensiva,Farmácia,4
+2026,694,15461510000133,Intensivismo / Medicina Intensiva,Fisioterapia,4
+2026,694,15461510000133,Intensivismo / Medicina Intensiva,Nutrição,4
+2026,694,15461510000133,Intensivismo / Medicina Intensiva,Odontologia,2
+2026,694,15461510000133,Medicina Veterinária Preventiva,Medicina Veterinária,2
+2026,694,15461510000133,Patologia Animal,Medicina Veterinária,1
+2026,694,15461510000133,Patologia Clínica Veterinária,Medicina Veterinária,2
+2026,694,15461510000133,Saúde Animal Integrada A Saúde Pública,Medicina Veterinária,2
+2026,694,15461510000133,Saúde Do Idoso,Enfermagem,1
+2026,694,15461510000133,Saúde Do Idoso,Farmácia,2
+2026,694,15461510000133,Saúde Do Idoso,Fisioterapia,3
+2026,694,15461510000133,Saúde Do Idoso,Nutrição,2
+2026,694,15461510000133,Saúde Do Idoso,Psicologia,2
+2026,694,15461510000133,Saúde Do Idoso,Serviço Social,1
+2026,694,15461510000133,Teriogenologia Em Animais De Companhia,Medicina Veterinária,1
+2026,717,92967595000177,Intensivismo / Medicina Intensiva,Enfermagem,3
+2026,717,92967595000177,Intensivismo / Medicina Intensiva,Farmácia,3
+2026,717,92967595000177,Intensivismo / Medicina Intensiva,Fisioterapia,4
+2026,717,92967595000177,Intensivismo / Medicina Intensiva,Fonoaudiologia,2
+2026,717,92967595000177,Intensivismo / Medicina Intensiva,Nutrição,4
+2026,717,92967595000177,Intensivismo / Medicina Intensiva,Psicologia,3
+2026,717,92967595000177,Onco-Hematologia,Enfermagem,4
+2026,717,92967595000177,Onco-Hematologia,Fisioterapia,4
+2026,717,92967595000177,Onco-Hematologia,Fonoaudiologia,3
+2026,717,92967595000177,Onco-Hematologia,Nutrição,2
+2026,717,92967595000177,Onco-Hematologia,Psicologia,2
+2026,717,92967595000177,Radioterapia,Física Médica,2
+2026,717,92967595000177,Saúde Da Criança,Enfermagem,3
+2026,717,92967595000177,Saúde Da Criança,Fisioterapia,3
+2026,717,92967595000177,Saúde Da Criança,Fonoaudiologia,2
+2026,789,34792077000163,Adulto Crítico,Enfermagem,4
+2026,789,34792077000163,Adulto Crítico,Fisioterapia,4
+2026,789,34792077000163,Adulto Crítico,Nutrição,4
+2026,830,34868257000181,Atenção À Saúde Da Criança E Do Adolescente,Biologia,2
+2026,830,34868257000181,Atenção À Saúde Da Criança E Do Adolescente,Enfermagem,5
+2026,830,34868257000181,Saúde Do Adulto E Idoso,Biologia,2
+2026,830,34868257000181,Saúde Do Adulto E Idoso,Educação Física,1
+2026,830,34868257000181,Saúde Do Adulto E Idoso,Enfermagem,5
+2026,830,34868257000181,Saúde Do Adulto E Idoso,Psicologia,2
+2026,830,34868257000181,Saúde Mental,Educação Física,2
+2026,830,34868257000181,Saúde Mental,Enfermagem,4
+2026,830,34868257000181,Saúde Mental,Psicologia,5
+2026,2564,05055128000176,Anestesiologia Veterinária,Medicina Veterinária,2
+2026,2564,05055128000176,Cirurgia De Pequenos Animais,Medicina Veterinária,1
+2026,2564,05055128000176,Clínica Médica De Pequenos Animais,Medicina Veterinária,3
+2026,2564,05055128000176,Clínica Médica E Cirúrgica De Grandes Animais,Medicina Veterinária,2
+2026,2564,05055128000176,Diagnóstico Por Imagem Animal,Medicina Veterinária,1
+2026,2564,05055128000176,Patologia Animal,Medicina Veterinária,1
+2026,2564,05055128000176,Patologia Clínica Veterinária,Medicina Veterinária,1
+2026,3984,05440725000114,Atenção Básica / Saúde da Família,Enfermagem,2
+2026,3984,05440725000114,Atenção Básica / Saúde da Família,Farmácia,2
+2026,3984,05440725000114,Atenção Básica / Saúde da Família,Medicina Veterinária,1
+2026,3984,05440725000114,Atenção Básica / Saúde da Família,Odontologia,1
+2026,3984,05440725000114,Atenção Básica / Saúde da Família,Psicologia,2
+2026,3984,05440725000114,Intensivismo / Medicina Intensiva,Enfermagem,2
+2026,3984,05440725000114,Intensivismo / Medicina Intensiva,Farmácia,2
+2026,3984,05440725000114,Intensivismo / Medicina Intensiva,Fisioterapia,1
+2026,3984,05440725000114,Saúde Mental,Enfermagem,2
+2026,3984,05440725000114,Saúde Mental,Farmácia,1
+2026,3984,05440725000114,Saúde Mental,Psicologia,3
+2026,3984,05440725000114,Urgência E Emergência,Enfermagem,5
+2026,4503,07777800000162,Nutrição Clínica,Nutrição,7
+2026,4504,07775847000278,Atenção Cardiovascular,Enfermagem,1
+2026,4504,07775847000278,Atenção Cardiovascular,Nutrição,2
+2026,4504,07775847000278,Atenção Cardiovascular,Psicologia,2
+2026,4504,07775847000278,Atenção À Saúde Indígena,Enfermagem,2
+2026,4504,07775847000278,Atenção À Saúde Indígena,Nutrição,1
+2026,4504,07775847000278,Atenção À Saúde Indígena,Psicologia,2
+2026,5322,09341233000122,Medicina De Animais De Companhia,Medicina Veterinária,6
+2026,5322,09341233000122,Saúde Coletiva,Educação Física,1
+2026,5322,09341233000122,Saúde Coletiva,Enfermagem,1
+2026,5322,09341233000122,Saúde Coletiva,Fisioterapia,1
+2026,5322,09341233000122,Saúde Coletiva,Nutrição,1
+2026,5322,09341233000122,Saúde Mental,Educação Física,1
+2026,5322,09341233000122,Saúde Mental,Enfermagem,1
+2026,5322,09341233000122,Saúde Mental,Farmácia,1
+2026,5322,09341233000122,Saúde Mental,Fisioterapia,1
+2026,5322,09341233000122,Saúde Mental,Nutrição,1
+2026,5322,09341233000122,Urgência E Emergência,Enfermagem,2
+2026,5322,09341233000122,Urgência E Emergência,Farmácia,2
+2026,5322,09341233000122,Urgência E Emergência,Fisioterapia,2
+2026,5322,09341233000122,Urgência E Emergência,Nutrição,1
+2026,15001,11806275000133,Atenção Básica / Saúde da Família,Enfermagem,1
+2026,15001,11806275000133,Atenção Básica / Saúde da Família,Fisioterapia,2
+2026,15001,11806275000133,Atenção Básica / Saúde da Família,Nutrição,1
+2026,15001,11806275000133,Atenção Básica / Saúde da Família,Odontologia,2
+2026,15001,11806275000133,Atenção Básica / Saúde da Família,Psicologia,1
+2026,15001,11806275000133,Atenção Básica / Saúde da Família,Saúde Coletiva,3
+2026,15059,11118393000159,Saúde Da Família - População Ribeirinha,Enfermagem,4
+2026,15059,11118393000159,Saúde Da Família - População Ribeirinha,Farmácia,4
+2026,15059,11118393000159,Saúde Da Família - População Ribeirinha,Odontologia,2
+2026,15121,11234780000665,Atenção Básica / Saúde da Família,Enfermagem,1
+2026,15121,11234780000665,Atenção Básica / Saúde da Família,Psicologia,1
+2026,25282,35840659000130,Clínica Cirúrgica E Anestesiologia De Animais De Companhia,Medicina Veterinária,5
+2026,25352,35854176000195,Atenção Básica / Saúde da Família,Enfermagem,1
+2026,25352,35854176000195,Atenção Básica / Saúde da Família,Farmácia,2
+2026,25352,35854176000195,Atenção Básica / Saúde da Família,Psicologia,3
+2026,25352,35854176000195,Saúde Do Adulto E Idoso,Enfermagem,4
+2026,25352,35854176000195,Saúde Do Adulto E Idoso,Farmácia,1
+2026,25352,35854176000195,Saúde Do Adulto E Idoso,Nutrição,1
+2026,25352,35854176000195,Saúde Do Adulto E Idoso,Psicologia,2

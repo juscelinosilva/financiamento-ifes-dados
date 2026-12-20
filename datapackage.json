@@ -9,12 +9,12 @@
  ],
  "resources": [
   {
-   "name": "fato_curso_ano",
-   "path": "bases_elaboradas/fato_curso_ano.csv",
+   "name": "tb_f_curso_ano",
+   "path": "bases_elaboradas/tb_f_curso_ano.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "Uma linha por curso e ano de 2010 a 2025, sem os curso-anos de ABI com 10 anos ou mais (77.183 linhas; 71 IFES). Acrescenta o rótulo-grau CINE (id_cine_grau). O turno não consta desta base: vagas, ingressantes, matrículas e concluintes por turno estão em fato_curso_ano_turno.csv, e as colunas de matrículas por deficiência, faixa etária, reserva de vagas e apoio social não são divididas por turno na fonte.",
+   "description": "Uma linha por curso e ano de 2010 a 2025, sem os curso-anos de ABI com 10 anos ou mais (77.183 linhas; 71 IFES). Acrescenta o rótulo-grau CINE (id_cine_grau). O turno não consta desta base: vagas, ingressantes, matrículas e concluintes por turno estão em tb_f_curso_ano_turno.csv, e as colunas de matrículas por deficiência, faixa etária, reserva de vagas e apoio social não são divididas por turno na fonte.",
    "schema": {
     "fields": [
      {
@@ -97,28 +97,28 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "ifes",
+       "resource": "tb_dim_ifes",
        "fields": "id_ies"
       }
      },
      {
       "fields": "id_curso",
       "reference": {
-       "resource": "curso_ano_inicio",
+       "resource": "tb_dim_curso",
        "fields": "id_curso"
       }
      },
      {
       "fields": "id_municipio",
       "reference": {
-       "resource": "base_municipios",
+       "resource": "tb_dim_municipio",
        "fields": "id_municipio"
       }
      },
      {
       "fields": "id_cine_grau",
       "reference": {
-       "resource": "cine_duracao",
+       "resource": "tb_dim_cine_duracao",
        "fields": "id_cine_grau"
       }
      }
@@ -126,8 +126,8 @@
    }
   },
   {
-   "name": "fato_curso_ano_turno",
-   "path": "bases_elaboradas/fato_curso_ano_turno.csv",
+   "name": "tb_f_curso_ano_turno",
+   "path": "bases_elaboradas/tb_f_curso_ano_turno.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -200,28 +200,28 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "ifes",
+       "resource": "tb_dim_ifes",
        "fields": "id_ies"
       }
      },
      {
       "fields": "id_curso",
       "reference": {
-       "resource": "curso_ano_inicio",
+       "resource": "tb_dim_curso",
        "fields": "id_curso"
       }
      },
      {
       "fields": "id_municipio",
       "reference": {
-       "resource": "base_municipios",
+       "resource": "tb_dim_municipio",
        "fields": "id_municipio"
       }
      },
      {
       "fields": "id_cine_grau",
       "reference": {
-       "resource": "cine_duracao",
+       "resource": "tb_dim_cine_duracao",
        "fields": "id_cine_grau"
       }
      }
@@ -229,8 +229,8 @@
    }
   },
   {
-   "name": "curso_ano_inicio",
-   "path": "bases_elaboradas/curso_ano_inicio.csv",
+   "name": "tb_dim_curso",
+   "path": "bases_elaboradas/tb_dim_curso.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -285,7 +285,7 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "ifes",
+       "resource": "tb_dim_ifes",
        "fields": "id_ies"
       }
      }
@@ -293,8 +293,8 @@
    }
   },
   {
-   "name": "base_municipios",
-   "path": "bases_elaboradas/base_municipios.csv",
+   "name": "tb_dim_municipio",
+   "path": "bases_elaboradas/tb_dim_municipio.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -334,21 +334,12 @@
     ],
     "primaryKey": [
      "id_municipio"
-    ],
-    "foreignKeys": [
-     {
-      "fields": "uf",
-      "reference": {
-       "resource": "uf",
-       "fields": "sigla_uf"
-      }
-     }
     ]
    }
   },
   {
-   "name": "cine_ch_ativos",
-   "path": "bases_elaboradas/cine_ch_ativos.csv",
+   "name": "tb_dim_cine_ch_ativos",
+   "path": "bases_elaboradas/tb_dim_cine_ch_ativos.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -427,8 +418,8 @@
    }
   },
   {
-   "name": "cine_ch_inativos",
-   "path": "bases_elaboradas/cine_ch_inativos.csv",
+   "name": "tb_dim_cine_ch_inativos",
+   "path": "bases_elaboradas/tb_dim_cine_ch_inativos.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -507,8 +498,8 @@
    }
   },
   {
-   "name": "cine_ch_sem_curso",
-   "path": "bases_elaboradas/cine_ch_sem_curso.csv",
+   "name": "tb_dim_cine_ch_sem_curso",
+   "path": "bases_elaboradas/tb_dim_cine_ch_sem_curso.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -574,8 +565,8 @@
    }
   },
   {
-   "name": "cine_duracao",
-   "path": "bases_elaboradas/cine_duracao.csv",
+   "name": "tb_dim_cine_duracao",
+   "path": "bases_elaboradas/tb_dim_cine_duracao.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -639,8 +630,8 @@
    }
   },
   {
-   "name": "cadunico_curso",
-   "path": "bases_elaboradas/cadunico_curso.csv",
+   "name": "tb_f_cadunico_curso",
+   "path": "bases_elaboradas/tb_f_cadunico_curso.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -655,7 +646,7 @@
      {
       "name": "sigla_ies",
       "type": "string",
-      "description": "Sigla da IES, a de ifes.csv (UFCIRJ e UFCIMG com esses nomes)."
+      "description": "Sigla da IES, a de tb_dim_ifes.csv (UFCIRJ e UFCIMG com esses nomes)."
      },
      {
       "name": "categoria_administrativa",
@@ -736,14 +727,14 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "ifes",
+       "resource": "tb_dim_ifes",
        "fields": "id_ies"
       }
      },
      {
       "fields": "id_curso",
       "reference": {
-       "resource": "curso_ano_inicio",
+       "resource": "tb_dim_curso",
        "fields": "id_curso"
       }
      }
@@ -751,8 +742,8 @@
    }
   },
   {
-   "name": "uf",
-   "path": "bases_elaboradas/uf.csv",
+   "name": "tb_dim_uf",
+   "path": "bases_elaboradas/tb_dim_uf.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -787,7 +778,7 @@
      {
       "name": "id_municipio_capital",
       "type": "integer",
-      "description": "Código IBGE (7 dígitos) da capital de referência, chave de base_municipios.csv."
+      "description": "Código IBGE (7 dígitos) da capital de referência, chave de tb_dim_municipio.csv."
      },
      {
       "name": "itens_cesta",
@@ -857,7 +848,7 @@
      {
       "fields": "id_municipio_capital",
       "reference": {
-       "resource": "base_municipios",
+       "resource": "tb_dim_municipio",
        "fields": "id_municipio"
       }
      }
@@ -865,8 +856,8 @@
    }
   },
   {
-   "name": "fato_pof_uf",
-   "path": "bases_elaboradas/fato_pof_uf.csv",
+   "name": "tb_f_pof_uf",
+   "path": "bases_elaboradas/tb_f_pof_uf.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -876,7 +867,7 @@
      {
       "name": "id_uf",
       "type": "integer",
-      "description": "Código IBGE da UF, chave de uf.csv."
+      "description": "Código IBGE da UF, chave de tb_dim_uf.csv."
      },
      {
       "name": "id_pof",
@@ -943,7 +934,7 @@
      {
       "fields": "id_uf",
       "reference": {
-       "resource": "uf",
+       "resource": "tb_dim_uf",
        "fields": "id_uf"
       }
      }
@@ -951,8 +942,8 @@
    }
   },
   {
-   "name": "bonus",
-   "path": "bases_elaboradas/bonus.csv",
+   "name": "tb_dim_bonus",
+   "path": "bases_elaboradas/tb_dim_bonus.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -999,14 +990,14 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "ifes",
+       "resource": "tb_dim_ifes",
        "fields": "id_ies"
       }
      },
      {
       "fields": "id_municipio",
       "reference": {
-       "resource": "base_municipios",
+       "resource": "tb_dim_municipio",
        "fields": "id_municipio"
       }
      }
@@ -1014,8 +1005,8 @@
    }
   },
   {
-   "name": "parametros_vigente",
-   "path": "bases_elaboradas/parametros_vigente.csv",
+   "name": "tb_dim_parametros_vigente",
+   "path": "bases_elaboradas/tb_dim_parametros_vigente.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1049,8 +1040,8 @@
    }
   },
   {
-   "name": "ifes",
-   "path": "bases_elaboradas/ifes.csv",
+   "name": "tb_dim_ifes",
+   "path": "bases_elaboradas/tb_dim_ifes.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1125,7 +1116,7 @@
      {
       "fields": "id_municipio_sede",
       "reference": {
-       "resource": "base_municipios",
+       "resource": "tb_dim_municipio",
        "fields": "id_municipio"
       }
      }
@@ -1133,8 +1124,8 @@
    }
   },
   {
-   "name": "ubc",
-   "path": "bases_elaboradas/ubc.csv",
+   "name": "tb_dim_ubc",
+   "path": "bases_elaboradas/tb_dim_ubc.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1168,8 +1159,8 @@
    }
   },
   {
-   "name": "natureza_despesa",
-   "path": "bases_elaboradas/natureza_despesa.csv",
+   "name": "tb_dim_natureza_despesa",
+   "path": "bases_elaboradas/tb_dim_natureza_despesa.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1189,7 +1180,7 @@
      {
       "name": "id_ubc",
       "type": "string",
-      "description": "UBC da natureza, chave de ubc.csv."
+      "description": "UBC da natureza, chave de tb_dim_ubc.csv."
      },
      {
       "name": "elemento_origem",
@@ -1209,7 +1200,7 @@
      {
       "fields": "id_ubc",
       "reference": {
-       "resource": "ubc",
+       "resource": "tb_dim_ubc",
        "fields": "id_ubc"
       }
      }
@@ -1217,8 +1208,8 @@
    }
   },
   {
-   "name": "fonte",
-   "path": "bases_elaboradas/fonte.csv",
+   "name": "tb_dim_fonte",
+   "path": "bases_elaboradas/tb_dim_fonte.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1247,8 +1238,8 @@
    }
   },
   {
-   "name": "fato_docentes_pos",
-   "path": "bases_elaboradas/fato_docentes_pos.csv",
+   "name": "tb_f_docentes_pos",
+   "path": "bases_elaboradas/tb_f_docentes_pos.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1263,7 +1254,7 @@
      {
       "name": "id_ies",
       "type": "integer",
-      "description": "Código da IFES, chave de ifes.csv."
+      "description": "Código da IFES, chave de tb_dim_ifes.csv."
      },
      {
       "name": "vinculos_docentes_pos",
@@ -1279,7 +1270,7 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "ifes",
+       "resource": "tb_dim_ifes",
        "fields": "id_ies"
       }
      }
@@ -1287,8 +1278,8 @@
    }
   },
   {
-   "name": "docente_e_tecnicos",
-   "path": "bases_elaboradas/docente_e_tecnicos.csv",
+   "name": "tb_f_docente_e_tecnicos",
+   "path": "bases_elaboradas/tb_f_docente_e_tecnicos.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1303,7 +1294,7 @@
      {
       "name": "id_ies",
       "type": "integer",
-      "description": "Código da IFES, chave de ifes.csv."
+      "description": "Código da IFES, chave de tb_dim_ifes.csv."
      },
      {
       "name": "tecnicos",
@@ -1334,7 +1325,7 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "ifes",
+       "resource": "tb_dim_ifes",
        "fields": "id_ies"
       }
      }
@@ -1342,8 +1333,8 @@
    }
   },
   {
-   "name": "fato_aluno_equivalente_graduacao",
-   "path": "resultados_elaborados/fato_aluno_equivalente_graduacao.csv",
+   "name": "tb_f_aluno_equivalente_graduacao",
+   "path": "resultados_elaborados/tb_f_aluno_equivalente_graduacao.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1358,7 +1349,7 @@
      {
       "name": "id_ies",
       "type": "integer",
-      "description": "Código da IFES, chave de ifes.csv."
+      "description": "Código da IFES, chave de tb_dim_ifes.csv."
      },
      {
       "name": "sigla_ies",
@@ -1383,7 +1374,7 @@
      {
       "name": "id_cine_grau",
       "type": "string",
-      "description": "Chave do rótulo-grau CINE, chave de cine_duracao.csv."
+      "description": "Chave do rótulo-grau CINE, chave de tb_dim_cine_duracao.csv."
      },
      {
       "name": "duracao_padrao_anos",
@@ -1521,28 +1512,28 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "ifes",
+       "resource": "tb_dim_ifes",
        "fields": "id_ies"
       }
      },
      {
       "fields": "id_curso",
       "reference": {
-       "resource": "curso_ano_inicio",
+       "resource": "tb_dim_curso",
        "fields": "id_curso"
       }
      },
      {
       "fields": "id_municipio",
       "reference": {
-       "resource": "base_municipios",
+       "resource": "tb_dim_municipio",
        "fields": "id_municipio"
       }
      },
      {
       "fields": "id_cine_grau",
       "reference": {
-       "resource": "cine_duracao",
+       "resource": "tb_dim_cine_duracao",
        "fields": "id_cine_grau"
       }
      }
@@ -1550,8 +1541,8 @@
    }
   },
   {
-   "name": "matriz_financiamento",
-   "path": "resultados_elaborados/matriz_financiamento.csv",
+   "name": "tb_dim_matriz_financiamento",
+   "path": "resultados_elaborados/tb_dim_matriz_financiamento.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1575,8 +1566,8 @@
    }
   },
   {
-   "name": "fato_orcamento_matriz",
-   "path": "resultados_elaborados/fato_orcamento_matriz.csv",
+   "name": "tb_f_orcamento_matriz",
+   "path": "resultados_elaborados/tb_f_orcamento_matriz.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1591,12 +1582,12 @@
      {
       "name": "id_uo",
       "type": "integer",
-      "description": "Unidade orçamentária da IFES, chave de ifes.csv."
+      "description": "Unidade orçamentária da IFES, chave de tb_dim_ifes.csv."
      },
      {
       "name": "id_matriz",
       "type": "integer",
-      "description": "Modelo de financiamento, chave de matriz_financiamento.csv."
+      "description": "Modelo de financiamento, chave de tb_dim_matriz_financiamento.csv."
      },
      {
       "name": "ploa",
@@ -1613,14 +1604,14 @@
      {
       "fields": "id_uo",
       "reference": {
-       "resource": "ifes",
+       "resource": "tb_dim_ifes",
        "fields": "id_uo"
       }
      },
      {
       "fields": "id_matriz",
       "reference": {
-       "resource": "matriz_financiamento",
+       "resource": "tb_dim_matriz_financiamento",
        "fields": "id_matriz"
       }
      }
@@ -1628,8 +1619,495 @@
    }
   },
   {
-   "name": "campus_novo_pac",
-   "path": "bases_elaboradas/campus_novo_pac.csv",
+   "name": "tb_f_discentes_pos",
+   "path": "bases_elaboradas/tb_f_discentes_pos.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Tabela fato dos discentes matriculados e titulados nos programas de pós-graduação stricto sensu das IFES em 2025, por programa, a partir da coleta da CAPES (Sucupira); os campi com código CAPES próprio somam-se à IFES.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ano",
+      "type": "integer",
+      "description": "Ano da coleta (2025)."
+     },
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IFES, chave de tb_dim_ifes.csv."
+     },
+     {
+      "name": "id_programa",
+      "type": "string",
+      "description": "Código do programa na CAPES, chave de tb_dim_programa_pos.csv."
+     },
+     {
+      "name": "mestrado_matriculados",
+      "type": "integer",
+      "description": "Discentes matriculados no mestrado (acadêmico ou profissional) do programa na IFES."
+     },
+     {
+      "name": "mestrado_titulados",
+      "type": "integer",
+      "description": "Discentes titulados no mestrado no ano."
+     },
+     {
+      "name": "doutorado_matriculados",
+      "type": "integer",
+      "description": "Discentes matriculados no doutorado do programa na IFES."
+     },
+     {
+      "name": "doutorado_titulados",
+      "type": "integer",
+      "description": "Discentes titulados no doutorado no ano."
+     }
+    ],
+    "primaryKey": [
+     "ano",
+     "id_ies",
+     "id_programa"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ies",
+      "reference": {
+       "resource": "tb_dim_ifes",
+       "fields": "id_ies"
+      }
+     },
+     {
+      "fields": "id_programa",
+      "reference": {
+       "resource": "tb_dim_programa_pos",
+       "fields": "id_programa"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "tb_f_qualidade_pos",
+   "path": "bases_elaboradas/tb_f_qualidade_pos.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Tabela fato da nota (conceito) CAPES dos programas de pós-graduação das IFES, em 2024 e 2025.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ano",
+      "type": "integer",
+      "description": "Ano da base da CAPES (2024 ou 2025)."
+     },
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IFES, chave de tb_dim_ifes.csv."
+     },
+     {
+      "name": "id_programa",
+      "type": "string",
+      "description": "Código do programa na CAPES, chave de tb_dim_programa_pos.csv."
+     },
+     {
+      "name": "nota_programa",
+      "type": "string",
+      "description": "Nota do programa de 1 a 7 ou A, como informada pela CAPES (A é a categoria não numérica da CAPES, para programas sem nota numérica)."
+     }
+    ],
+    "primaryKey": [
+     "ano",
+     "id_ies",
+     "id_programa"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ies",
+      "reference": {
+       "resource": "tb_dim_ifes",
+       "fields": "id_ies"
+      }
+     },
+     {
+      "fields": "id_programa",
+      "reference": {
+       "resource": "tb_dim_programa_pos",
+       "fields": "id_programa"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "tb_dim_programa_pos",
+   "path": "bases_elaboradas/tb_dim_programa_pos.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Dimensão dos programas de pós-graduação stricto sensu das IFES, com a área de avaliação e a modalidade, a partir das bases da CAPES de 2024 e 2025.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_programa",
+      "type": "string",
+      "description": "Código do programa na CAPES."
+     },
+     {
+      "name": "nome_programa",
+      "type": "string",
+      "description": "Nome do programa."
+     },
+     {
+      "name": "area_avaliacao",
+      "type": "string",
+      "description": "Área de avaliação da CAPES."
+     },
+     {
+      "name": "grande_area",
+      "type": "string",
+      "description": "Grande área do conhecimento."
+     },
+     {
+      "name": "ano_inicio_programa",
+      "type": "integer",
+      "description": "Ano de início do programa."
+     },
+     {
+      "name": "modalidade",
+      "type": "string",
+      "description": "Acadêmico ou profissional; vazio nos programas que não constam da base de 2024."
+     },
+     {
+      "name": "grau_programa",
+      "type": "string",
+      "description": "Níveis oferecidos (mestrado, doutorado, mestrado profissional e combinações); vazio nos programas que não constam da base de 2024."
+     }
+    ],
+    "primaryKey": [
+     "id_programa"
+    ]
+   }
+  },
+  {
+   "name": "tb_f_qualidade_graduacao",
+   "path": "bases_elaboradas/tb_f_qualidade_graduacao.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Tabela fato da qualidade dos cursos de graduação presenciais das IFES: Conceito Enade, IDD e Conceito Preliminar de Curso (CPC) de 2021, 2022 e 2023, e Conceito Enade das licenciaturas e de Medicina em 2025.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ano",
+      "type": "integer",
+      "description": "Ano do ciclo avaliativo do Enade."
+     },
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IFES, chave de tb_dim_ifes.csv."
+     },
+     {
+      "name": "id_curso",
+      "type": "integer",
+      "description": "Código do curso, chave de tb_dim_curso.csv."
+     },
+     {
+      "name": "id_area_avaliacao",
+      "type": "integer",
+      "description": "Código da área de avaliação do Enade."
+     },
+     {
+      "name": "nome_area_avaliacao",
+      "type": "string",
+      "description": "Nome da área de avaliação."
+     },
+     {
+      "name": "grau_academico",
+      "type": "string",
+      "description": "Grau acadêmico informado pelo Inep; só consta em 2021 e 2025."
+     },
+     {
+      "name": "concluintes_inscritos",
+      "type": "integer",
+      "description": "Concluintes inscritos no Enade."
+     },
+     {
+      "name": "concluintes_participantes",
+      "type": "integer",
+      "description": "Concluintes participantes do Enade."
+     },
+     {
+      "name": "enade_continuo",
+      "type": "number",
+      "description": "Conceito Enade contínuo (2021 a 2023)."
+     },
+     {
+      "name": "enade_faixa",
+      "type": "integer",
+      "description": "Conceito Enade em faixa, de 1 a 5 (2025); vazio quando o curso está sem conceito."
+     },
+     {
+      "name": "idd_padronizado",
+      "type": "number",
+      "description": "Nota padronizada do Indicador de Diferença entre os Desempenhos Observado e Esperado (IDD), 2021 a 2023."
+     },
+     {
+      "name": "org_didatico_padronizada",
+      "type": "number",
+      "description": "Nota padronizada da organização didático-pedagógica (questionário do estudante), 2021 a 2023."
+     },
+     {
+      "name": "infraestrutura_padronizada",
+      "type": "number",
+      "description": "Nota padronizada da infraestrutura e instalações físicas (questionário do estudante), 2021 a 2023."
+     },
+     {
+      "name": "ampliacao_formacao_padronizada",
+      "type": "number",
+      "description": "Nota padronizada da oportunidade de ampliação da formação, 2021 a 2023."
+     },
+     {
+      "name": "mestres_padronizado",
+      "type": "number",
+      "description": "Nota padronizada da proporção de docentes mestres, 2021 a 2023."
+     },
+     {
+      "name": "doutores_padronizado",
+      "type": "number",
+      "description": "Nota padronizada da proporção de docentes doutores, 2021 a 2023."
+     },
+     {
+      "name": "regime_trabalho_padronizado",
+      "type": "number",
+      "description": "Nota padronizada do regime de trabalho dos docentes, 2021 a 2023."
+     },
+     {
+      "name": "cpc_continuo",
+      "type": "number",
+      "description": "CPC contínuo (2021 a 2023)."
+     },
+     {
+      "name": "cpc_faixa",
+      "type": "integer",
+      "description": "CPC em faixa, de 1 a 5 (2021 a 2023); vazio quando o curso está sem conceito."
+     },
+     {
+      "name": "pct_acima_padrao",
+      "type": "number",
+      "description": "Proporção de concluintes participantes no padrão de proficiência ou acima (2025)."
+     }
+    ],
+    "primaryKey": [
+     "ano",
+     "id_curso"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ies",
+      "reference": {
+       "resource": "tb_dim_ifes",
+       "fields": "id_ies"
+      }
+     },
+     {
+      "fields": "id_curso",
+      "reference": {
+       "resource": "tb_dim_curso",
+       "fields": "id_curso"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "tb_dim_hospital_residencia",
+   "path": "bases_elaboradas/tb_dim_hospital_residencia.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Dimensão dos hospitais e instituições que ofertam residência em saúde ligada às IFES, com o CNPJ e a IFES a que pertencem.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_hospital",
+      "type": "integer",
+      "description": "CNPJ da instituição."
+     },
+     {
+      "name": "razao_social",
+      "type": "string",
+      "description": "Razão social."
+     },
+     {
+      "name": "nome_fantasia",
+      "type": "string",
+      "description": "Nome fantasia."
+     },
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IFES a que a instituição se vincula, chave de tb_dim_ifes.csv."
+     }
+    ],
+    "primaryKey": [
+     "id_hospital"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ies",
+      "reference": {
+       "resource": "tb_dim_ifes",
+       "fields": "id_ies"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "tb_f_residencia_saude",
+   "path": "bases_elaboradas/tb_f_residencia_saude.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Tabela fato das bolsas de residência médica e multiprofissional em saúde por programa e instituição, 2026.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ano",
+      "type": "integer",
+      "description": "Ano da base (2026)."
+     },
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IFES, chave de tb_dim_ifes.csv."
+     },
+     {
+      "name": "id_hospital",
+      "type": "integer",
+      "description": "CNPJ da instituição, chave de tb_dim_hospital_residencia.csv."
+     },
+     {
+      "name": "tipo_residencia",
+      "type": "string",
+      "description": "Médica ou Multiprofissional."
+     },
+     {
+      "name": "programa",
+      "type": "string",
+      "description": "Nome do programa (especialidade ou área)."
+     },
+     {
+      "name": "duracao_anos",
+      "type": "integer",
+      "description": "Duração do programa, em anos."
+     },
+     {
+      "name": "bolsas_r1_concedidas",
+      "type": "integer",
+      "description": "Bolsas do primeiro ano concedidas; só consta na residência médica."
+     },
+     {
+      "name": "bolsas_financiadas",
+      "type": "integer",
+      "description": "Bolsas financiadas."
+     }
+    ],
+    "primaryKey": [
+     "ano",
+     "id_ies",
+     "id_hospital",
+     "tipo_residencia",
+     "programa"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ies",
+      "reference": {
+       "resource": "tb_dim_ifes",
+       "fields": "id_ies"
+      }
+     },
+     {
+      "fields": "id_hospital",
+      "reference": {
+       "resource": "tb_dim_hospital_residencia",
+       "fields": "id_hospital"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "tb_f_residencia_multi_profissao",
+   "path": "bases_elaboradas/tb_f_residencia_multi_profissao.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Tabela fato das bolsas financiadas da residência multiprofissional por categoria profissional, 2026.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ano",
+      "type": "integer",
+      "description": "Ano da base (2026)."
+     },
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IFES, chave de tb_dim_ifes.csv."
+     },
+     {
+      "name": "id_hospital",
+      "type": "integer",
+      "description": "CNPJ da instituição, chave de tb_dim_hospital_residencia.csv."
+     },
+     {
+      "name": "programa",
+      "type": "string",
+      "description": "Nome do programa."
+     },
+     {
+      "name": "profissao",
+      "type": "string",
+      "description": "Categoria profissional."
+     },
+     {
+      "name": "bolsas_financiadas",
+      "type": "integer",
+      "description": "Bolsas financiadas à categoria no programa; as categorias sem bolsa não têm linha."
+     }
+    ],
+    "primaryKey": [
+     "ano",
+     "id_ies",
+     "id_hospital",
+     "programa",
+     "profissao"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ies",
+      "reference": {
+       "resource": "tb_dim_ifes",
+       "fields": "id_ies"
+      }
+     },
+     {
+      "fields": "id_hospital",
+      "reference": {
+       "resource": "tb_dim_hospital_residencia",
+       "fields": "id_hospital"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "tb_dim_campus_novo_pac",
+   "path": "bases_elaboradas/tb_dim_campus_novo_pac.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1639,12 +2117,12 @@
      {
       "name": "id_ies",
       "type": "integer",
-      "description": "Código da IFES, chave de ifes.csv."
+      "description": "Código da IFES, chave de tb_dim_ifes.csv."
      },
      {
       "name": "id_municipio",
       "type": "integer",
-      "description": "Código IBGE do município do campus, chave de base_municipios.csv."
+      "description": "Código IBGE do município do campus, chave de tb_dim_municipio.csv."
      },
      {
       "name": "credenciado_2025",
@@ -1660,14 +2138,14 @@
      {
       "fields": "id_ies",
       "reference": {
-       "resource": "ifes",
+       "resource": "tb_dim_ifes",
        "fields": "id_ies"
       }
      },
      {
       "fields": "id_municipio",
       "reference": {
-       "resource": "base_municipios",
+       "resource": "tb_dim_municipio",
        "fields": "id_municipio"
       }
      }

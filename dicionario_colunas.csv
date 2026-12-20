@@ -1,217 +1,273 @@
 arquivo,coluna,tipo,n_linhas,n_nulos,n_distintos,chave_primaria,chave_estrangeira,descricao
-fato_curso_ano.csv,ano,inteiro,77183,0,16,PK,,Ano do Censo.
-fato_curso_ano.csv,id_ies,inteiro,77183,0,71,PK,ifes.id_ies,Código da IES.
-fato_curso_ano.csv,id_curso,inteiro,77183,0,6448,PK,curso_ano_inicio.id_curso,Código do curso.
-fato_curso_ano.csv,id_municipio,inteiro,77183,0,358,,base_municipios.id_municipio,Código IBGE do município (da fonte).
-fato_curso_ano.csv,nome_curso,texto,77183,0,1134,,,Nome do curso.
-fato_curso_ano.csv,id_cine,texto,77183,0,300,,,"Código do rótulo CINE Brasil, sem aspas."
-fato_curso_ano.csv,nome_curso_cine,texto,77183,0,293,,,Nome do rótulo CINE Brasil.
-fato_curso_ano.csv,tipo_grau_academico,inteiro,77183,0,4,,,"Código do grau: 1 bacharelado, 2 licenciatura, 3 tecnológico; 0 em todos os cursos ABI. Quando o Censo vinha vazio (43 curso-anos), foi preenchido com o grau do rótulo e, em Biotecnologia da UFAM (2010–2014), com bacharelado, definido pela DMF. Sem nulos."
-fato_curso_ano.csv,id_cine_grau,texto,77183,0,317,,cine_duracao.id_cine_grau,"Chave do rótulo-grau, código misto: id_cine seguido da letra do grau (B bacharelado, L licenciatura, T tecnológico, N neutro, nos ABIs); 312 valores distintos."
-fato_curso_ano.csv,origem_id_cine_grau,texto,77183,0,3,,,"Como o grau foi atribuído: censo_ano, mesmo_curso_outro_ano, mapa_codigo_antigo."
-fato_curso_ano.csv,matriculas_deficiencia,inteiro,77183,0,115,,,Matrículas de estudantes com deficiência (da fonte).
-fato_curso_ano.csv,matriculas_18_24,inteiro,77183,0,1061,,,Matrículas de estudantes de 18 a 24 anos (da fonte).
-fato_curso_ano.csv,matriculas_reserva_vaga,inteiro,77183,0,711,,,Matrículas por reserva de vagas (da fonte).
-fato_curso_ano.csv,matriculas_apoio_social,inteiro,77183,0,894,,,Matrículas com apoio social (da fonte).
-fato_curso_ano_turno.csv,ano,inteiro,87603,0,16,PK,,Ano do Censo.
-fato_curso_ano_turno.csv,id_ies,inteiro,87603,0,71,PK,ifes.id_ies,Código da IES.
-fato_curso_ano_turno.csv,id_curso,inteiro,87603,0,6419,PK,curso_ano_inicio.id_curso,Código do curso.
-fato_curso_ano_turno.csv,id_municipio,inteiro,87603,0,358,,base_municipios.id_municipio,Código IBGE do município.
-fato_curso_ano_turno.csv,id_cine_grau,texto,87603,0,317,,cine_duracao.id_cine_grau,"Chave do rótulo-grau, código misto: id_cine seguido da letra do grau (B bacharelado, L licenciatura, T tecnológico, N neutro, nos ABIs)."
-fato_curso_ano_turno.csv,turno,texto,87603,0,4,PK,,"Turno da linha: N noturno; I, M e V para o diurno (I também nos cursos com mais de um turno diurno)."
-fato_curso_ano_turno.csv,turno_estimado,inteiro,87603,0,2,,,1 se o rótulo do turno é estimado.
-fato_curso_ano_turno.csv,vagas,inteiro,87603,0,554,,,Vagas ofertadas no turno da linha.
-fato_curso_ano_turno.csv,ingressantes,inteiro,87603,0,459,,,Ingressantes no turno da linha.
-fato_curso_ano_turno.csv,matriculas,inteiro,87603,0,1275,,,Matrículas no turno da linha.
-fato_curso_ano_turno.csv,concluintes,inteiro,87603,0,295,,,Concluintes no turno da linha.
-curso_ano_inicio.csv,id_ies,inteiro,6448,0,71,,ifes.id_ies,Código da IES mais recente do curso.
-curso_ano_inicio.csv,id_curso,inteiro,6448,0,6448,PK,,Código do curso.
-curso_ano_inicio.csv,nome_curso,texto,6448,0,898,,,Nome do curso.
-curso_ano_inicio.csv,ano_inicio,inteiro,6448,0,120,,,Ano de início do curso.
-curso_ano_inicio.csv,ano_referencia,inteiro,6448,0,1,,,Ano de referência da idade do curso (2025; parâmetro alterável).
-curso_ano_inicio.csv,curso_novo,inteiro,6448,0,2,,,1 se ano_referencia - ano_inicio < 10; 0 caso contrário.
-curso_ano_inicio.csv,fonte_ano_inicio,texto,6448,0,4,,,"Origem do ano de início: emec, emec_sucessor, censo_primeiro_ano ou censo_2025_dt_inicio (data de início de funcionamento do Censo 2025, para cursos novos)."
-curso_ano_inicio.csv,ano_inicio_impreciso,inteiro,6448,0,2,,,1 se o ano de início é o primeiro ano do Censo disponível e pode ser anterior; 0 caso contrário.
-base_municipios.csv,id_municipio,inteiro,5571,0,5571,PK,,Código IBGE (7 dígitos).
-base_municipios.csv,nome_municipio,texto,5571,0,5298,,,Nome do município.
-base_municipios.csv,uf,texto,5571,0,27,,uf.sigla_uf,Sigla da unidade da federação.
-base_municipios.csv,amazonia_legal,inteiro,5571,0,2,,,"1 se o município pertence à Amazônia Legal, conforme o art. 2º da Lei Complementar nº 124/2007 ; 0 caso contrário."
-base_municipios.csv,regic,texto,5571,0,11,,,"Nível hierárquico REGIC 2018 (1A, 1B, 1C, 2A, 2B, 2C, 3A, 3B, 4A, 4B, 5); integrantes de arranjo populacional recebem o nível da Cidade."
-base_municipios.csv,idhm_2010,decimal,5571,6,349,,,"Índice de Desenvolvimento Humano Municipal de 2010 (PNUD, Ipea e Fundação João Pinheiro). Nulo em 6 municípios criados depois de 2010."
-cine_ch_ativos.csv,id_cine,texto,293,0,268,,,Código do rótulo CINE Brasil.
-cine_ch_ativos.csv,rotulo_cine_brasil,texto,293,0,268,,,Nome do rótulo.
-cine_ch_ativos.csv,grau,texto,293,0,4,,,"Grau do rótulo: B, L, T ou N (neutro, ABI)."
-cine_ch_ativos.csv,id_cine_grau,texto,293,0,293,PK,,"Chave do rótulo-grau, código misto: id_cine seguido da letra do grau (B bacharelado, L licenciatura, T tecnológico, N neutro, nos ABIs)."
-cine_ch_ativos.csv,situacao,texto,293,0,1,,,"Situação do rótulo: ativo_ifes, historico_inativo ou sem_curso_ifes."
-cine_ch_ativos.csv,carga_horaria_minima_normativa_h,inteiro,293,59,10,,,"Carga horária mínima normativa (horas), quando há norma."
-cine_ch_ativos.csv,norma,texto,293,59,37,,,Norma que fixa a carga horária (texto livre).
-cine_ch_ativos.csv,id_origem_grau,inteiro,293,0,8,,,Código da origem do grau (1 norma; 2 rótulo de formação de professor; 3 equivalência; 4 PPC; 5 Censo 2024; 6 Censo histórico; 7 neutro ABI; 8 INEP; 9 Censo 2025).
-cine_ch_ativos.csv,origem_grau,texto,293,0,8,,,"Nome da origem do grau, conforme id_origem_grau."
-cine_ch_ativos.csv,n_cursos_censo_2024,inteiro,293,0,69,,,Número de cursos do rótulo no Censo 2024.
-cine_ch_ativos.csv,n_ies_censo_2024,inteiro,293,0,53,,,Número de IES com o rótulo no Censo 2024.
-cine_ch_ativos.csv,primeiro_ano_censo,inteiro,293,0,12,,,Primeiro ano do rótulo-grau no Censo.
-cine_ch_ativos.csv,ultimo_ano_censo,inteiro,293,0,2,,,Último ano do rótulo-grau no Censo.
-cine_ch_inativos.csv,id_cine,texto,23,0,23,,,Código do rótulo CINE Brasil.
-cine_ch_inativos.csv,rotulo_cine_brasil,texto,23,0,23,,,Nome do rótulo.
-cine_ch_inativos.csv,grau,texto,23,0,4,,,"Grau do rótulo: B, L, T ou N (neutro, ABI)."
-cine_ch_inativos.csv,id_cine_grau,texto,23,0,23,PK,,"Chave do rótulo-grau, código misto: id_cine seguido da letra do grau (B bacharelado, L licenciatura, T tecnológico, N neutro, nos ABIs)."
-cine_ch_inativos.csv,situacao,texto,23,0,1,,,"Situação do rótulo: ativo_ifes, historico_inativo ou sem_curso_ifes."
-cine_ch_inativos.csv,carga_horaria_minima_normativa_h,inteiro,23,5,5,,,"Carga horária mínima normativa (horas), quando há norma."
-cine_ch_inativos.csv,norma,texto,23,3,7,,,Norma que fixa a carga horária (texto livre).
-cine_ch_inativos.csv,id_origem_grau,inteiro,23,0,6,,,Código da origem do grau (1 norma; 2 rótulo de formação de professor; 3 equivalência; 4 PPC; 5 Censo 2024; 6 Censo histórico; 7 neutro ABI; 8 INEP; 9 Censo 2025).
-cine_ch_inativos.csv,origem_grau,texto,23,0,6,,,"Nome da origem do grau, conforme id_origem_grau."
-cine_ch_inativos.csv,n_cursos_censo_2024,inteiro,23,0,1,,,Número de cursos do rótulo no Censo 2024.
-cine_ch_inativos.csv,n_ies_censo_2024,inteiro,23,0,1,,,Número de IES com o rótulo no Censo 2024.
-cine_ch_inativos.csv,primeiro_ano_censo,inteiro,23,0,4,,,Primeiro ano do rótulo-grau no Censo.
-cine_ch_inativos.csv,ultimo_ano_censo,inteiro,23,0,10,,,Último ano do rótulo-grau no Censo.
-cine_ch_sem_curso.csv,id_cine,texto,99,0,96,,,Código do rótulo CINE Brasil.
-cine_ch_sem_curso.csv,rotulo_cine_brasil,texto,99,0,96,,,Nome do rótulo.
-cine_ch_sem_curso.csv,grau,texto,99,13,4,,,"Grau do rótulo: B, L, T ou N (neutro, ABI)."
-cine_ch_sem_curso.csv,id_cine_grau,texto,99,13,86,,,"Chave do rótulo-grau, código misto: id_cine seguido da letra do grau (B bacharelado, L licenciatura, T tecnológico, N neutro, nos ABIs)."
-cine_ch_sem_curso.csv,situacao,texto,99,0,1,,,"Situação do rótulo: ativo_ifes, historico_inativo ou sem_curso_ifes."
-cine_ch_sem_curso.csv,carga_horaria_minima_normativa_h,inteiro,99,31,6,,,"Carga horária mínima normativa (horas), quando há norma."
-cine_ch_sem_curso.csv,norma,texto,99,31,9,,,Norma que fixa a carga horária (texto livre).
-cine_ch_sem_curso.csv,id_origem_grau,inteiro,99,13,5,,,Código da origem do grau (1 norma; 2 rótulo de formação de professor; 3 equivalência; 4 PPC; 5 Censo 2024; 6 Censo histórico; 7 neutro ABI; 8 INEP; 9 Censo 2025).
-cine_ch_sem_curso.csv,origem_grau,texto,99,13,5,,,"Nome da origem do grau, conforme id_origem_grau."
-cine_ch_sem_curso.csv,n_cursos_censo_2024,inteiro,99,0,1,,,Número de cursos do rótulo no Censo 2024.
-cine_ch_sem_curso.csv,n_ies_censo_2024,inteiro,99,0,1,,,Número de IES com o rótulo no Censo 2024.
-cine_duracao.csv,id_cine_grau,texto,402,0,402,PK,,"Chave do rótulo-grau, código misto: id_cine seguido da letra do grau (B bacharelado, L licenciatura, T tecnológico, N neutro, nos ABIs)."
-cine_duracao.csv,id_cine,texto,402,0,367,,,Código do rótulo CINE Brasil.
-cine_duracao.csv,rotulo_cine_brasil,texto,402,0,367,,,Nome do rótulo.
-cine_duracao.csv,grau,texto,402,0,4,,,"Grau (B, L, T, N)."
-cine_duracao.csv,id_area_geral,inteiro,402,0,11,,,Código da área geral CINE.
-cine_duracao.csv,area_geral,texto,402,0,11,,,Nome da área geral CINE.
-cine_duracao.csv,ch_normativa_h,inteiro,402,81,12,,,"Carga horária mínima normativa (horas); nula nos ABIs, nos rótulos sem norma e quando a duração vem da mediana."
-cine_duracao.csv,norma_ch,texto,402,79,47,,,"Norma que fixa a carga horária mínima normativa (resolução, catálogo, equivalência ou projeto pedagógico), conforme os arquivos de estrutura CINE. Nula nos ABIs, nos rótulos sem norma e nos que têm carga horária pela mediana."
-cine_duracao.csv,duracao_padrao_anos,decimal,402,10,6,,,Duração padrão adotada (anos). Nula nos 10 ABIs.
-cine_duracao.csv,origem_duracao,texto,402,0,3,,,"Regra que definiu a duração: anexo_dcn, ch_800_teto, mediana_area_geral, igual_pedagogia ou sem_referencia."
-cadunico_curso.csv,id_ies,inteiro,4963,0,71,PK,ifes.id_ies,Código da IES no Censo.
-cadunico_curso.csv,sigla_ies,texto,4963,0,71,,,"Sigla da IES, a de ifes.csv (UFCIRJ e UFCIMG com esses nomes)."
-cadunico_curso.csv,categoria_administrativa,texto,4963,0,1,,,"Pública Federal, Pública Estadual ou Pública Municipal."
-cadunico_curso.csv,organizacao_academica,texto,4963,0,2,,,"Organização acadêmica: Universidade, Centro Universitário, Faculdade, Instituto Federal de Educação, Ciência e Tecnologia, ou Centro Federal de Educação Tecnológica."
-cadunico_curso.csv,id_curso,inteiro,4963,0,4963,PK,curso_ano_inicio.id_curso,Código do curso no Censo.
-cadunico_curso.csv,nome_curso,texto,4963,0,696,,,Nome do curso conforme a base de origem.
-cadunico_curso.csv,id_cine,texto,4963,0,263,,,Rótulo-grau CINE do curso.
-cadunico_curso.csv,ano_referencia,inteiro,4963,0,1,,,Ano do Censo (2024).
-cadunico_curso.csv,competencia_cadunico,inteiro,4963,0,1,,,Competência do Cadastro Único usada no cruzamento (AAAAMM).
-cadunico_curso.csv,matriculas_total,inteiro,4963,0,717,,,Matrículas do curso no Censo (vínculo cursando ou formado).
-cadunico_curso.csv,matriculas_cadunico,inteiro,4963,0,309,,,Matrículas encontradas no Cadastro Único.
-cadunico_curso.csv,matriculas_faixa_ate_025sm,inteiro,4963,0,212,,,Matrículas com renda familiar per capita de até 1/4 de salário mínimo.
-cadunico_curso.csv,matriculas_faixa_025_050sm,inteiro,4963,0,97,,,Matrículas na faixa de mais de 1/4 até 1/2 salário mínimo.
-cadunico_curso.csv,matriculas_faixa_050_100sm,inteiro,4963,0,90,,,Matrículas na faixa de mais de 1/2 até 1 salário mínimo.
-cadunico_curso.csv,matriculas_faixa_100_150sm,inteiro,4963,0,42,,,"Matrículas na faixa de mais de 1 até 1,5 salário mínimo. Não entra no indicador."
-cadunico_curso.csv,ind_cadunico,decimal,4963,0,883,,,"Indicador de vulnerabilidade: 0,6 vezes a faixa até 1/4, mais 0,3 vezes a faixa de 1/4 a 1/2, mais 0,1 vezes a faixa de 1/2 a 1."
-uf.csv,id_uf,inteiro,27,0,27,PK,,Código IBGE da UF (2 dígitos).
-uf.csv,sigla_uf,texto,27,0,27,,,Sigla da unidade da federação.
-uf.csv,nome_uf,texto,27,0,27,,,Nome da unidade da federação.
-uf.csv,regiao,texto,27,0,5,,,"Região geográfica da UF: Norte, Nordeste, Centro-Oeste, Sudeste ou Sul."
-uf.csv,capital_referencia,texto,27,0,27,,,Capital cujos preços representam a UF na cesta de alimentos.
-uf.csv,id_municipio_capital,inteiro,27,0,27,,base_municipios.id_municipio,"Código IBGE (7 dígitos) da capital de referência, chave de base_municipios.csv."
-uf.csv,itens_cesta,inteiro,27,0,2,,,Número de itens da cesta: 12 nas capitais do Norte e do Nordeste e 13 nas demais.
-uf.csv,competencia_cesta,inteiro,27,0,1,,,Mês do valor da cesta (AAAAMM).
-uf.csv,cesta_rs,decimal,27,0,27,,,Custo mensal da cesta de alimentos na capital de referência (R\$).
-uf.csv,aluguel_rs,decimal,27,0,27,,,"POF 2024–2025: despesa média mensal familiar com aluguel, inclusive o aluguel estimado do imóvel próprio ou cedido (R\$)."
-uf.csv,consumo_rs,decimal,27,0,27,,,POF 2024–2025: despesa média mensal familiar de consumo (R\$).
-uf.csv,alimentacao_rs,decimal,27,0,27,,,POF 2024–2025: despesa média mensal familiar com alimentação (R\$).
-uf.csv,indice_alimentacao,decimal,27,0,27,,,Índice de alimentação: cesta da UF dividida pela média simples das 27 UFs.
-uf.csv,indice_moradia,decimal,27,0,27,,,Índice de moradia: aluguel da UF dividido pela média simples das 27 UFs.
-uf.csv,part_alimentacao,decimal,27,0,27,,,Participação da alimentação no consumo da UF.
-uf.csv,part_moradia,decimal,27,0,27,,,Participação do aluguel no consumo da UF.
-uf.csv,f_estimado,decimal,27,0,27,,,Fator estimado: 1 mais as participações vezes os desvios dos índices em relação a 1.
-uf.csv,f_ajustado,decimal,27,0,27,,,Fator de ajuste: fator estimado dividido pelo menor valor entre as UFs (mínimo 1).
-fato_pof_uf.csv,id_uf,inteiro,81,0,27,PK,uf.id_uf,"Código IBGE da UF, chave de uf.csv."
-fato_pof_uf.csv,id_pof,inteiro,81,0,2,PK,,Edição da POF: 1 (2017–2018) ou 2 (2024–2025).
-fato_pof_uf.csv,periodo,texto,81,0,2,,,Período de coleta da edição (2017-2018 ou 2024-2025).
-fato_pof_uf.csv,classe_renda,texto,81,0,2,PK,,Classe de rendimento das famílias: ate_2_sm (até dois salários mínimos da época) ou total (todas as classes).
-fato_pof_uf.csv,num_familias,inteiro,81,27,54,,,Número de famílias da classe na UF (POF 2024–2025).
-fato_pof_uf.csv,tamanho_medio_familia,decimal,81,27,44,,,"Tamanho médio da família, em pessoas (POF 2024–2025)."
-fato_pof_uf.csv,despesa_consumo_rs,decimal,81,0,81,,,"Despesa média mensal familiar de consumo, monetária e não monetária (R\$)."
-fato_pof_uf.csv,alimentacao_rs,decimal,81,0,81,,,Despesa média mensal familiar com alimentação (R\$).
-fato_pof_uf.csv,aluguel_rs,decimal,81,0,81,,,"Despesa média mensal familiar com aluguel, inclusive o aluguel estimado do imóvel próprio ou cedido (R\$)."
-fato_pof_uf.csv,aluguel_monetario_rs,decimal,81,27,54,,,"Parte monetária do aluguel (R\$), POF 2024–2025."
-fato_pof_uf.csv,aluguel_nao_monetario_rs,decimal,81,27,54,,,"Parte não monetária do aluguel, isto é, o aluguel estimado (R\$), POF 2024–2025."
-fato_pof_uf.csv,limite_renda_rs,inteiro,81,27,2,,,"Limite superior, em R\$ mensais, da classe até dois salários mínimos da época da edição (1.908 na POF 2017–2018; 3.036 na POF 2024–2025); vazio na classe total."
-bonus.csv,id_ies,inteiro,931,0,71,PK,ifes.id_ies,Código da IES.
-bonus.csv,id_municipio,inteiro,931,0,358,PK,base_municipios.id_municipio,Código IBGE do município de oferta.
-bonus.csv,turno,texto,931,0,4,PK,,Rótulo do turno.
-bonus.csv,bonus_turno,decimal,931,0,3,,,"Bônus de turno: I 0; M e V 0,10; N 0,20."
-bonus.csv,bonus_interior,decimal,931,0,9,,,"Bônus de interiorização do nível REGIC do município (0 a 0,20)."
-bonus.csv,bonus_fora_sede,decimal,931,0,2,,,"0,10 se o município de oferta não é o da sede da IFES; 0 na sede."
-parametros_vigente.csv,id_cine,texto,270,0,270,PK,,Código do rótulo CINE Brasil (7 caracteres).
-parametros_vigente.csv,rotulo_cine_brasil,texto,270,0,268,,,Nome do rótulo CINE Brasil.
-parametros_vigente.csv,duracao_padrao_vigente,decimal,270,0,6,,,"Duração padrão, em anos, da tabela vigente."
-parametros_vigente.csv,retencao_padrao_vigente,decimal,270,0,9,,,"Retenção padrão do grupo de área do rótulo, usada na estimativa vigente (de 0,05 a 0,133). Parâmetro tabelado herdado da matriz OCC, calculado de forma agregada por conjuntos de cursos no início do uso do modelo."
-ifes.csv,id_ies,inteiro,71,0,71,PK,,Código da IES (INEP).
-ifes.csv,sigla_ies,texto,71,0,71,,,Sigla da IES.
-ifes.csv,nome_ies,texto,71,0,71,,,Nome da IES.
-ifes.csv,id_uo,inteiro,71,0,71,,,Código da unidade orçamentária.
-ifes.csv,id_municipio_sede,inteiro,71,0,64,,base_municipios.id_municipio,Código IBGE do município sede.
-ifes.csv,nome_municipio_sede,texto,71,0,64,,,Nome do município sede.
-ifes.csv,sede_capital,inteiro,71,0,2,,,1 se a sede é capital de UF.
-ifes.csv,uf_sede,texto,71,0,27,,,UF da sede.
-ifes.csv,regiao_sede,texto,71,0,5,,,Região da sede.
-ifes.csv,ato_criacao,texto,71,0,68,,,"Ato que criou a universidade (lei, decreto-lei ou decreto, federal ou estadual), ou a lei que a criou por transformação ou desmembramento."
-ifes.csv,data_criacao,texto,71,0,56,,,Data de criação da universidade (AAAA-MM-DD); data de referência.
-ifes.csv,observacao,texto,71,60,10,,,"Federalização (ato e data), quando a universidade foi criada como estadual ou particular."
-ubc.csv,id_ubc,texto,21,0,21,PK,,Código da UBC (UBC01 a UBC21).
-ubc.csv,nome_ubc,texto,21,0,21,,,Nome da UBC.
-ubc.csv,categoria,texto,21,0,5,,,"Categoria da UBC pelo motor de custo: Estudantes; Infraestrutura; Pessoal e serviços; Operação; Obrigações, transferências e benefícios."
-ubc.csv,descricao,texto,21,0,21,,,Naturezas de despesa (elementos e subitens) que compõem a UBC.
-natureza_despesa.csv,id_natureza_despesa,inteiro,596,0,596,PK,,"Natureza de despesa, oito dígitos: categoria, grupo, modalidade, elemento e subitem."
-natureza_despesa.csv,nome_natureza_despesa,texto,596,0,438,,,"Nome da natureza (grafia do cadastro de origem, com os erros de codificação corrigidos)."
-natureza_despesa.csv,id_ubc,texto,596,0,21,,ubc.id_ubc,"UBC da natureza, chave de ubc.csv."
-natureza_despesa.csv,elemento_origem,inteiro,596,547,37,,,"Nas despesas de exercícios anteriores (UBC19, elemento 92), elemento de origem da despesa (dois últimos dígitos da natureza); vazio nas demais."
-natureza_despesa.csv,terceirizado,inteiro,596,0,2,,,"1 se é contratação de serviço ou de mão de obra de terceiros (elementos 34, 35, 36, 37, 39 e 40 em aplicação direta, e DEA pelo elemento de origem), exceto juros, multas, encargos, custas judiciais, GECC, estagiários, benefícios e taxas."
-fonte.csv,id_fonte,inteiro,104,0,104,PK,,Código da fonte de recursos.
-fonte.csv,nome_fonte,texto,104,0,61,,,Nome da fonte.
-fonte.csv,id_propria,inteiro,104,0,2,,,"1 se são recursos próprios da UO: especificações 50, 63, 70, 80, 81, 82, 95 e 96 nos códigos de três dígitos; 049, 050, 051, 081, 095 e 096 nos de quatro."
-fato_docentes_pos.csv,ano,inteiro,866,0,13,PK,,Ano de referência da CAPES.
-fato_docentes_pos.csv,id_ies,inteiro,866,0,71,PK,ifes.id_ies,"Código da IFES, chave de ifes.csv."
-fato_docentes_pos.csv,vinculos_docentes_pos,inteiro,866,0,689,,,"Soma, sobre os programas da IFES, dos docentes da IFES informados pela CAPES; o docente que atua em mais de um programa é contado em cada um."
-docente_e_tecnicos.csv,ano,inteiro,1059,0,16,PK,,Ano do Censo.
-docente_e_tecnicos.csv,id_ies,inteiro,1059,0,71,PK,ifes.id_ies,"Código da IFES, chave de ifes.csv."
-docente_e_tecnicos.csv,tecnicos,inteiro,1059,0,861,,,Técnico-administrativos em educação da IFES.
-docente_e_tecnicos.csv,docentes_integral_de,inteiro,1059,0,834,,,Docentes em exercício em tempo integral com dedicação exclusiva.
-docente_e_tecnicos.csv,docentes_integral_sem_de,inteiro,1059,0,390,,,Docentes em exercício em tempo integral sem dedicação exclusiva.
-docente_e_tecnicos.csv,docentes_parcial,inteiro,1059,0,316,,,Docentes em exercício em tempo parcial.
-fato_aluno_equivalente_graduacao.csv,ano,inteiro,5804,0,1,PK,,Ano do Censo (2025).
-fato_aluno_equivalente_graduacao.csv,id_ies,inteiro,5804,0,71,PK,ifes.id_ies,"Código da IFES, chave de ifes.csv."
-fato_aluno_equivalente_graduacao.csv,sigla_ies,texto,5804,0,71,,,Sigla da IFES.
-fato_aluno_equivalente_graduacao.csv,id_curso,inteiro,5804,0,4888,PK,curso_ano_inicio.id_curso,Código do curso no Censo.
-fato_aluno_equivalente_graduacao.csv,turno,texto,5804,0,4,PK,,"Turno consolidado: M matutino, V vespertino, N noturno, I integral."
-fato_aluno_equivalente_graduacao.csv,id_municipio,inteiro,5804,0,295,,base_municipios.id_municipio,Código IBGE do município de oferta do curso.
-fato_aluno_equivalente_graduacao.csv,id_cine_grau,texto,5804,0,290,,cine_duracao.id_cine_grau,"Chave do rótulo-grau CINE, chave de cine_duracao.csv."
-fato_aluno_equivalente_graduacao.csv,duracao_padrao_anos,decimal,5804,30,6,,,"Duração padrão $d$ do rótulo-grau, em anos (nota ); vazio quando o rótulo não tem duração definida."
-fato_aluno_equivalente_graduacao.csv,duracao_inteira,inteiro,5804,30,5,,,"Duração padrão arredondada para cima, em anos inteiros ($\lceil d\rceil$); é a usada no cálculo da Matrícula de Referência."
-fato_aluno_equivalente_graduacao.csv,ano_inicio,inteiro,5804,0,119,,,Ano de início do curso.
-fato_aluno_equivalente_graduacao.csv,consolidado,inteiro,5804,0,2,,,1 se o curso tem 10 anos ou mais (Matrícula de Referência pelo MEF); 0 se é curso novo (matrícula observada).
-fato_aluno_equivalente_graduacao.csv,ingressantes,inteiro,5804,0,201,,,Ingressantes do curso-turno em 2025.
-fato_aluno_equivalente_graduacao.csv,concluintes,inteiro,5804,0,155,,,Concluintes do curso-turno em 2025.
-fato_aluno_equivalente_graduacao.csv,matriculas,inteiro,5804,0,666,,,Matrículas observadas do curso-turno em 2025.
-fato_aluno_equivalente_graduacao.csv,excedente,inteiro,5804,0,134,,,"Excedente de ingressantes sobre concluintes, $x=\max(n-c,0)$ (nota )."
-fato_aluno_equivalente_graduacao.csv,num_permanencia,inteiro,5804,0,1272,,,Numerador do Coeficiente de Permanência na janela de três Censos.
-fato_aluno_equivalente_graduacao.csv,den_permanencia,inteiro,5804,0,1358,,,Denominador do Coeficiente de Permanência.
-fato_aluno_equivalente_graduacao.csv,coef_permanencia,decimal,5804,146,4863,,,"Coeficiente de Permanência, razão entre numerador e denominador; vazio sem janela completa."
-fato_aluno_equivalente_graduacao.csv,num_formacao,inteiro,5804,0,340,,,Numerador do Coeficiente de Formação Regular.
-fato_aluno_equivalente_graduacao.csv,den_formacao,inteiro,5804,30,474,,,Denominador do Coeficiente de Formação Regular.
-fato_aluno_equivalente_graduacao.csv,coef_formacao,decimal,5804,616,3653,,,"Coeficiente de Formação Regular, razão entre numerador e denominador; vazio sem janela completa."
-fato_aluno_equivalente_graduacao.csv,coef_permanencia_trunc,decimal,5804,146,4336,,,"Coeficiente de Permanência truncado em $[0,1]$."
-fato_aluno_equivalente_graduacao.csv,coef_formacao_trunc,decimal,5804,616,3215,,,"Coeficiente de Formação Regular truncado em $[0,1]$."
-fato_aluno_equivalente_graduacao.csv,lambda,decimal,5804,0,1,,,"Parâmetro $\lambda$ do MEF (0,6 em 2025)."
-fato_aluno_equivalente_graduacao.csv,coef_continuidade,decimal,5804,618,4813,,,"Coeficiente de Continuidade, $\lambda\mathrm{FCR}+(1-\lambda)\mathrm{FP}$, com os coeficientes truncados."
-fato_aluno_equivalente_graduacao.csv,matricula_referencia,decimal,5804,0,3960,,,"Matrícula de Referência: nos cursos consolidados, $\lceil d\rceil(c+xF_{cont})$, isto é, o estoque regular mais o excedente ponderado pelo Coeficiente de Continuidade; nos novos, a matrícula observada."
-fato_aluno_equivalente_graduacao.csv,origem_referencia,texto,5804,0,2,,,MEF (curso consolidado) ou observada (curso novo).
-fato_aluno_equivalente_graduacao.csv,bonus_turno,decimal,5804,0,3,,,"Bônus do turno do curso (0 a 0,2)."
-fato_aluno_equivalente_graduacao.csv,bonus_interior,decimal,5804,0,9,,,"Bônus de interiorização do município do curso (0 a 0,2)."
-fato_aluno_equivalente_graduacao.csv,bonus_amazonia,decimal,5804,0,2,,,"Bônus da Amazônia Legal (0 ou 0,1)."
-fato_aluno_equivalente_graduacao.csv,fator_bonus,decimal,5804,0,39,,,"Produto dos três fatores, $(1+\text{bônus de turno})(1+\text{interiorização})(1+\text{Amazônia})$."
-fato_aluno_equivalente_graduacao.csv,aluno_equivalente,decimal,5804,0,5037,,,Aluno Equivalente de graduação do curso-turno: Matrícula de Referência vezes o fator de bônus.
-matriz_financiamento.csv,id_matriz,inteiro,18,0,18,PK,,Código do modelo de financiamento no SIMEC.
-matriz_financiamento.csv,nome_matriz,texto,18,0,18,,,Nome do modelo de financiamento.
-fato_orcamento_matriz.csv,ano,inteiro,3736,0,6,PK,,Ano do PLOA.
-fato_orcamento_matriz.csv,id_uo,inteiro,3736,0,69,PK,ifes.id_uo,"Unidade orçamentária da IFES, chave de ifes.csv."
-fato_orcamento_matriz.csv,id_matriz,inteiro,3736,0,18,PK,matriz_financiamento.id_matriz,"Modelo de financiamento, chave de matriz_financiamento.csv."
-fato_orcamento_matriz.csv,ploa,inteiro,3736,0,2929,,,"Valor do PLOA, em reais."
-campus_novo_pac.csv,id_ies,inteiro,10,0,10,PK,ifes.id_ies,"Código da IFES, chave de ifes.csv."
-campus_novo_pac.csv,id_municipio,inteiro,10,0,10,PK,base_municipios.id_municipio,"Código IBGE do município do campus, chave de base_municipios.csv."
-campus_novo_pac.csv,credenciado_2025,inteiro,10,0,2,,,1 se o campus foi credenciado na CERES/MEC em 2025; 0 caso contrário.
+tb_f_curso_ano.csv,ano,inteiro,77183,0,16,PK,,Ano do Censo.
+tb_f_curso_ano.csv,id_ies,inteiro,77183,0,71,PK,tb_dim_ifes.id_ies,Código da IES.
+tb_f_curso_ano.csv,id_curso,inteiro,77183,0,6448,PK,tb_dim_curso.id_curso,Código do curso.
+tb_f_curso_ano.csv,id_municipio,inteiro,77183,0,358,,tb_dim_municipio.id_municipio,Código IBGE do município (da fonte).
+tb_f_curso_ano.csv,nome_curso,texto,77183,0,1134,,,Nome do curso.
+tb_f_curso_ano.csv,id_cine,texto,77183,0,300,,,"Código do rótulo CINE Brasil, sem aspas."
+tb_f_curso_ano.csv,nome_curso_cine,texto,77183,0,293,,,Nome do rótulo CINE Brasil.
+tb_f_curso_ano.csv,tipo_grau_academico,inteiro,77183,0,4,,,"Código do grau: 1 bacharelado, 2 licenciatura, 3 tecnológico; 0 em todos os cursos ABI. Quando o Censo vinha vazio (43 curso-anos), foi preenchido com o grau do rótulo e, em Biotecnologia da UFAM (2010–2014), com bacharelado, definido pela DMF. Sem nulos."
+tb_f_curso_ano.csv,id_cine_grau,texto,77183,0,317,,tb_dim_cine_duracao.id_cine_grau,"Chave do rótulo-grau, código misto: id_cine seguido da letra do grau (B bacharelado, L licenciatura, T tecnológico, N neutro, nos ABIs); 312 valores distintos."
+tb_f_curso_ano.csv,origem_id_cine_grau,texto,77183,0,3,,,"Como o grau foi atribuído: censo_ano, mesmo_curso_outro_ano, mapa_codigo_antigo."
+tb_f_curso_ano.csv,matriculas_deficiencia,inteiro,77183,0,115,,,Matrículas de estudantes com deficiência (da fonte).
+tb_f_curso_ano.csv,matriculas_18_24,inteiro,77183,0,1061,,,Matrículas de estudantes de 18 a 24 anos (da fonte).
+tb_f_curso_ano.csv,matriculas_reserva_vaga,inteiro,77183,0,711,,,Matrículas por reserva de vagas (da fonte).
+tb_f_curso_ano.csv,matriculas_apoio_social,inteiro,77183,0,894,,,Matrículas com apoio social (da fonte).
+tb_f_curso_ano_turno.csv,ano,inteiro,87603,0,16,PK,,Ano do Censo.
+tb_f_curso_ano_turno.csv,id_ies,inteiro,87603,0,71,PK,tb_dim_ifes.id_ies,Código da IES.
+tb_f_curso_ano_turno.csv,id_curso,inteiro,87603,0,6419,PK,tb_dim_curso.id_curso,Código do curso.
+tb_f_curso_ano_turno.csv,id_municipio,inteiro,87603,0,358,,tb_dim_municipio.id_municipio,Código IBGE do município.
+tb_f_curso_ano_turno.csv,id_cine_grau,texto,87603,0,317,,tb_dim_cine_duracao.id_cine_grau,"Chave do rótulo-grau, código misto: id_cine seguido da letra do grau (B bacharelado, L licenciatura, T tecnológico, N neutro, nos ABIs)."
+tb_f_curso_ano_turno.csv,turno,texto,87603,0,4,PK,,"Turno da linha: N noturno; I, M e V para o diurno (I também nos cursos com mais de um turno diurno)."
+tb_f_curso_ano_turno.csv,turno_estimado,inteiro,87603,0,2,,,1 se o rótulo do turno é estimado.
+tb_f_curso_ano_turno.csv,vagas,inteiro,87603,0,554,,,Vagas ofertadas no turno da linha.
+tb_f_curso_ano_turno.csv,ingressantes,inteiro,87603,0,459,,,Ingressantes no turno da linha.
+tb_f_curso_ano_turno.csv,matriculas,inteiro,87603,0,1275,,,Matrículas no turno da linha.
+tb_f_curso_ano_turno.csv,concluintes,inteiro,87603,0,295,,,Concluintes no turno da linha.
+tb_dim_curso.csv,id_ies,inteiro,6448,0,71,,tb_dim_ifes.id_ies,Código da IES mais recente do curso.
+tb_dim_curso.csv,id_curso,inteiro,6448,0,6448,PK,,Código do curso.
+tb_dim_curso.csv,nome_curso,texto,6448,0,898,,,Nome do curso.
+tb_dim_curso.csv,ano_inicio,inteiro,6448,0,120,,,Ano de início do curso.
+tb_dim_curso.csv,ano_referencia,inteiro,6448,0,1,,,Ano de referência da idade do curso (2025; parâmetro alterável).
+tb_dim_curso.csv,curso_novo,inteiro,6448,0,2,,,1 se ano_referencia - ano_inicio < 10; 0 caso contrário.
+tb_dim_curso.csv,fonte_ano_inicio,texto,6448,0,4,,,"Origem do ano de início: emec, emec_sucessor, censo_primeiro_ano ou censo_2025_dt_inicio (data de início de funcionamento do Censo 2025, para cursos novos)."
+tb_dim_curso.csv,ano_inicio_impreciso,inteiro,6448,0,2,,,1 se o ano de início é o primeiro ano do Censo disponível e pode ser anterior; 0 caso contrário.
+tb_dim_municipio.csv,id_municipio,inteiro,5571,0,5571,PK,,Código IBGE (7 dígitos).
+tb_dim_municipio.csv,nome_municipio,texto,5571,0,5298,,,Nome do município.
+tb_dim_municipio.csv,uf,texto,5571,0,27,,,Sigla da unidade da federação.
+tb_dim_municipio.csv,amazonia_legal,inteiro,5571,0,2,,,"1 se o município pertence à Amazônia Legal, conforme o art. 2º da Lei Complementar nº 124/2007 ; 0 caso contrário."
+tb_dim_municipio.csv,regic,texto,5571,0,11,,,"Nível hierárquico REGIC 2018 (1A, 1B, 1C, 2A, 2B, 2C, 3A, 3B, 4A, 4B, 5); integrantes de arranjo populacional recebem o nível da Cidade."
+tb_dim_municipio.csv,idhm_2010,decimal,5571,6,349,,,"Índice de Desenvolvimento Humano Municipal de 2010 (PNUD, Ipea e Fundação João Pinheiro). Nulo em 6 municípios criados depois de 2010."
+tb_dim_cine_ch_ativos.csv,id_cine,texto,293,0,268,,,Código do rótulo CINE Brasil.
+tb_dim_cine_ch_ativos.csv,rotulo_cine_brasil,texto,293,0,268,,,Nome do rótulo.
+tb_dim_cine_ch_ativos.csv,grau,texto,293,0,4,,,"Grau do rótulo: B, L, T ou N (neutro, ABI)."
+tb_dim_cine_ch_ativos.csv,id_cine_grau,texto,293,0,293,PK,,"Chave do rótulo-grau, código misto: id_cine seguido da letra do grau (B bacharelado, L licenciatura, T tecnológico, N neutro, nos ABIs)."
+tb_dim_cine_ch_ativos.csv,situacao,texto,293,0,1,,,"Situação do rótulo: ativo_ifes, historico_inativo ou sem_curso_ifes."
+tb_dim_cine_ch_ativos.csv,carga_horaria_minima_normativa_h,inteiro,293,59,10,,,"Carga horária mínima normativa (horas), quando há norma."
+tb_dim_cine_ch_ativos.csv,norma,texto,293,59,37,,,Norma que fixa a carga horária (texto livre).
+tb_dim_cine_ch_ativos.csv,id_origem_grau,inteiro,293,0,8,,,Código da origem do grau (1 norma; 2 rótulo de formação de professor; 3 equivalência; 4 PPC; 5 Censo 2024; 6 Censo histórico; 7 neutro ABI; 8 INEP; 9 Censo 2025).
+tb_dim_cine_ch_ativos.csv,origem_grau,texto,293,0,8,,,"Nome da origem do grau, conforme id_origem_grau."
+tb_dim_cine_ch_ativos.csv,n_cursos_censo_2024,inteiro,293,0,69,,,Número de cursos do rótulo no Censo 2024.
+tb_dim_cine_ch_ativos.csv,n_ies_censo_2024,inteiro,293,0,53,,,Número de IES com o rótulo no Censo 2024.
+tb_dim_cine_ch_ativos.csv,primeiro_ano_censo,inteiro,293,0,12,,,Primeiro ano do rótulo-grau no Censo.
+tb_dim_cine_ch_ativos.csv,ultimo_ano_censo,inteiro,293,0,2,,,Último ano do rótulo-grau no Censo.
+tb_dim_cine_ch_inativos.csv,id_cine,texto,23,0,23,,,Código do rótulo CINE Brasil.
+tb_dim_cine_ch_inativos.csv,rotulo_cine_brasil,texto,23,0,23,,,Nome do rótulo.
+tb_dim_cine_ch_inativos.csv,grau,texto,23,0,4,,,"Grau do rótulo: B, L, T ou N (neutro, ABI)."
+tb_dim_cine_ch_inativos.csv,id_cine_grau,texto,23,0,23,PK,,"Chave do rótulo-grau, código misto: id_cine seguido da letra do grau (B bacharelado, L licenciatura, T tecnológico, N neutro, nos ABIs)."
+tb_dim_cine_ch_inativos.csv,situacao,texto,23,0,1,,,"Situação do rótulo: ativo_ifes, historico_inativo ou sem_curso_ifes."
+tb_dim_cine_ch_inativos.csv,carga_horaria_minima_normativa_h,inteiro,23,5,5,,,"Carga horária mínima normativa (horas), quando há norma."
+tb_dim_cine_ch_inativos.csv,norma,texto,23,3,7,,,Norma que fixa a carga horária (texto livre).
+tb_dim_cine_ch_inativos.csv,id_origem_grau,inteiro,23,0,6,,,Código da origem do grau (1 norma; 2 rótulo de formação de professor; 3 equivalência; 4 PPC; 5 Censo 2024; 6 Censo histórico; 7 neutro ABI; 8 INEP; 9 Censo 2025).
+tb_dim_cine_ch_inativos.csv,origem_grau,texto,23,0,6,,,"Nome da origem do grau, conforme id_origem_grau."
+tb_dim_cine_ch_inativos.csv,n_cursos_censo_2024,inteiro,23,0,1,,,Número de cursos do rótulo no Censo 2024.
+tb_dim_cine_ch_inativos.csv,n_ies_censo_2024,inteiro,23,0,1,,,Número de IES com o rótulo no Censo 2024.
+tb_dim_cine_ch_inativos.csv,primeiro_ano_censo,inteiro,23,0,4,,,Primeiro ano do rótulo-grau no Censo.
+tb_dim_cine_ch_inativos.csv,ultimo_ano_censo,inteiro,23,0,10,,,Último ano do rótulo-grau no Censo.
+tb_dim_cine_ch_sem_curso.csv,id_cine,texto,99,0,96,,,Código do rótulo CINE Brasil.
+tb_dim_cine_ch_sem_curso.csv,rotulo_cine_brasil,texto,99,0,96,,,Nome do rótulo.
+tb_dim_cine_ch_sem_curso.csv,grau,texto,99,13,4,,,"Grau do rótulo: B, L, T ou N (neutro, ABI)."
+tb_dim_cine_ch_sem_curso.csv,id_cine_grau,texto,99,13,86,,,"Chave do rótulo-grau, código misto: id_cine seguido da letra do grau (B bacharelado, L licenciatura, T tecnológico, N neutro, nos ABIs)."
+tb_dim_cine_ch_sem_curso.csv,situacao,texto,99,0,1,,,"Situação do rótulo: ativo_ifes, historico_inativo ou sem_curso_ifes."
+tb_dim_cine_ch_sem_curso.csv,carga_horaria_minima_normativa_h,inteiro,99,31,6,,,"Carga horária mínima normativa (horas), quando há norma."
+tb_dim_cine_ch_sem_curso.csv,norma,texto,99,31,9,,,Norma que fixa a carga horária (texto livre).
+tb_dim_cine_ch_sem_curso.csv,id_origem_grau,inteiro,99,13,5,,,Código da origem do grau (1 norma; 2 rótulo de formação de professor; 3 equivalência; 4 PPC; 5 Censo 2024; 6 Censo histórico; 7 neutro ABI; 8 INEP; 9 Censo 2025).
+tb_dim_cine_ch_sem_curso.csv,origem_grau,texto,99,13,5,,,"Nome da origem do grau, conforme id_origem_grau."
+tb_dim_cine_ch_sem_curso.csv,n_cursos_censo_2024,inteiro,99,0,1,,,Número de cursos do rótulo no Censo 2024.
+tb_dim_cine_ch_sem_curso.csv,n_ies_censo_2024,inteiro,99,0,1,,,Número de IES com o rótulo no Censo 2024.
+tb_dim_cine_duracao.csv,id_cine_grau,texto,402,0,402,PK,,"Chave do rótulo-grau, código misto: id_cine seguido da letra do grau (B bacharelado, L licenciatura, T tecnológico, N neutro, nos ABIs)."
+tb_dim_cine_duracao.csv,id_cine,texto,402,0,367,,,Código do rótulo CINE Brasil.
+tb_dim_cine_duracao.csv,rotulo_cine_brasil,texto,402,0,367,,,Nome do rótulo.
+tb_dim_cine_duracao.csv,grau,texto,402,0,4,,,"Grau (B, L, T, N)."
+tb_dim_cine_duracao.csv,id_area_geral,inteiro,402,0,11,,,Código da área geral CINE.
+tb_dim_cine_duracao.csv,area_geral,texto,402,0,11,,,Nome da área geral CINE.
+tb_dim_cine_duracao.csv,ch_normativa_h,inteiro,402,81,12,,,"Carga horária mínima normativa (horas); nula nos ABIs, nos rótulos sem norma e quando a duração vem da mediana."
+tb_dim_cine_duracao.csv,norma_ch,texto,402,79,47,,,"Norma que fixa a carga horária mínima normativa (resolução, catálogo, equivalência ou projeto pedagógico), conforme os arquivos de estrutura CINE. Nula nos ABIs, nos rótulos sem norma e nos que têm carga horária pela mediana."
+tb_dim_cine_duracao.csv,duracao_padrao_anos,decimal,402,10,6,,,Duração padrão adotada (anos). Nula nos 10 ABIs.
+tb_dim_cine_duracao.csv,origem_duracao,texto,402,0,3,,,"Regra que definiu a duração: anexo_dcn, ch_800_teto, mediana_area_geral, igual_pedagogia ou sem_referencia."
+tb_f_cadunico_curso.csv,id_ies,inteiro,4963,0,71,PK,tb_dim_ifes.id_ies,Código da IES no Censo.
+tb_f_cadunico_curso.csv,sigla_ies,texto,4963,0,71,,,"Sigla da IES, a de tb_dim_ifes.csv (UFCIRJ e UFCIMG com esses nomes)."
+tb_f_cadunico_curso.csv,categoria_administrativa,texto,4963,0,1,,,"Pública Federal, Pública Estadual ou Pública Municipal."
+tb_f_cadunico_curso.csv,organizacao_academica,texto,4963,0,2,,,"Organização acadêmica: Universidade, Centro Universitário, Faculdade, Instituto Federal de Educação, Ciência e Tecnologia, ou Centro Federal de Educação Tecnológica."
+tb_f_cadunico_curso.csv,id_curso,inteiro,4963,0,4963,PK,tb_dim_curso.id_curso,Código do curso no Censo.
+tb_f_cadunico_curso.csv,nome_curso,texto,4963,0,696,,,Nome do curso conforme a base de origem.
+tb_f_cadunico_curso.csv,id_cine,texto,4963,0,263,,,Rótulo-grau CINE do curso.
+tb_f_cadunico_curso.csv,ano_referencia,inteiro,4963,0,1,,,Ano do Censo (2024).
+tb_f_cadunico_curso.csv,competencia_cadunico,inteiro,4963,0,1,,,Competência do Cadastro Único usada no cruzamento (AAAAMM).
+tb_f_cadunico_curso.csv,matriculas_total,inteiro,4963,0,717,,,Matrículas do curso no Censo (vínculo cursando ou formado).
+tb_f_cadunico_curso.csv,matriculas_cadunico,inteiro,4963,0,309,,,Matrículas encontradas no Cadastro Único.
+tb_f_cadunico_curso.csv,matriculas_faixa_ate_025sm,inteiro,4963,0,212,,,Matrículas com renda familiar per capita de até 1/4 de salário mínimo.
+tb_f_cadunico_curso.csv,matriculas_faixa_025_050sm,inteiro,4963,0,97,,,Matrículas na faixa de mais de 1/4 até 1/2 salário mínimo.
+tb_f_cadunico_curso.csv,matriculas_faixa_050_100sm,inteiro,4963,0,90,,,Matrículas na faixa de mais de 1/2 até 1 salário mínimo.
+tb_f_cadunico_curso.csv,matriculas_faixa_100_150sm,inteiro,4963,0,42,,,"Matrículas na faixa de mais de 1 até 1,5 salário mínimo. Não entra no indicador."
+tb_f_cadunico_curso.csv,ind_cadunico,decimal,4963,0,883,,,"Indicador de vulnerabilidade: 0,6 vezes a faixa até 1/4, mais 0,3 vezes a faixa de 1/4 a 1/2, mais 0,1 vezes a faixa de 1/2 a 1."
+tb_dim_uf.csv,id_uf,inteiro,27,0,27,PK,,Código IBGE da UF (2 dígitos).
+tb_dim_uf.csv,sigla_uf,texto,27,0,27,,,Sigla da unidade da federação.
+tb_dim_uf.csv,nome_uf,texto,27,0,27,,,Nome da unidade da federação.
+tb_dim_uf.csv,regiao,texto,27,0,5,,,"Região geográfica da UF: Norte, Nordeste, Centro-Oeste, Sudeste ou Sul."
+tb_dim_uf.csv,capital_referencia,texto,27,0,27,,,Capital cujos preços representam a UF na cesta de alimentos.
+tb_dim_uf.csv,id_municipio_capital,inteiro,27,0,27,,tb_dim_municipio.id_municipio,"Código IBGE (7 dígitos) da capital de referência, chave de tb_dim_municipio.csv."
+tb_dim_uf.csv,itens_cesta,inteiro,27,0,2,,,Número de itens da cesta: 12 nas capitais do Norte e do Nordeste e 13 nas demais.
+tb_dim_uf.csv,competencia_cesta,inteiro,27,0,1,,,Mês do valor da cesta (AAAAMM).
+tb_dim_uf.csv,cesta_rs,decimal,27,0,27,,,Custo mensal da cesta de alimentos na capital de referência (R\$).
+tb_dim_uf.csv,aluguel_rs,decimal,27,0,27,,,"POF 2024–2025: despesa média mensal familiar com aluguel, inclusive o aluguel estimado do imóvel próprio ou cedido (R\$)."
+tb_dim_uf.csv,consumo_rs,decimal,27,0,27,,,POF 2024–2025: despesa média mensal familiar de consumo (R\$).
+tb_dim_uf.csv,alimentacao_rs,decimal,27,0,27,,,POF 2024–2025: despesa média mensal familiar com alimentação (R\$).
+tb_dim_uf.csv,indice_alimentacao,decimal,27,0,27,,,Índice de alimentação: cesta da UF dividida pela média simples das 27 UFs.
+tb_dim_uf.csv,indice_moradia,decimal,27,0,27,,,Índice de moradia: aluguel da UF dividido pela média simples das 27 UFs.
+tb_dim_uf.csv,part_alimentacao,decimal,27,0,27,,,Participação da alimentação no consumo da UF.
+tb_dim_uf.csv,part_moradia,decimal,27,0,27,,,Participação do aluguel no consumo da UF.
+tb_dim_uf.csv,f_estimado,decimal,27,0,27,,,Fator estimado: 1 mais as participações vezes os desvios dos índices em relação a 1.
+tb_dim_uf.csv,f_ajustado,decimal,27,0,27,,,Fator de ajuste: fator estimado dividido pelo menor valor entre as UFs (mínimo 1).
+tb_f_pof_uf.csv,id_uf,inteiro,81,0,27,PK,tb_dim_uf.id_uf,"Código IBGE da UF, chave de tb_dim_uf.csv."
+tb_f_pof_uf.csv,id_pof,inteiro,81,0,2,PK,,Edição da POF: 1 (2017–2018) ou 2 (2024–2025).
+tb_f_pof_uf.csv,periodo,texto,81,0,2,,,Período de coleta da edição (2017-2018 ou 2024-2025).
+tb_f_pof_uf.csv,classe_renda,texto,81,0,2,PK,,Classe de rendimento das famílias: ate_2_sm (até dois salários mínimos da época) ou total (todas as classes).
+tb_f_pof_uf.csv,num_familias,inteiro,81,27,54,,,Número de famílias da classe na UF (POF 2024–2025).
+tb_f_pof_uf.csv,tamanho_medio_familia,decimal,81,27,44,,,"Tamanho médio da família, em pessoas (POF 2024–2025)."
+tb_f_pof_uf.csv,despesa_consumo_rs,decimal,81,0,81,,,"Despesa média mensal familiar de consumo, monetária e não monetária (R\$)."
+tb_f_pof_uf.csv,alimentacao_rs,decimal,81,0,81,,,Despesa média mensal familiar com alimentação (R\$).
+tb_f_pof_uf.csv,aluguel_rs,decimal,81,0,81,,,"Despesa média mensal familiar com aluguel, inclusive o aluguel estimado do imóvel próprio ou cedido (R\$)."
+tb_f_pof_uf.csv,aluguel_monetario_rs,decimal,81,27,54,,,"Parte monetária do aluguel (R\$), POF 2024–2025."
+tb_f_pof_uf.csv,aluguel_nao_monetario_rs,decimal,81,27,54,,,"Parte não monetária do aluguel, isto é, o aluguel estimado (R\$), POF 2024–2025."
+tb_f_pof_uf.csv,limite_renda_rs,inteiro,81,27,2,,,"Limite superior, em R\$ mensais, da classe até dois salários mínimos da época da edição (1.908 na POF 2017–2018; 3.036 na POF 2024–2025); vazio na classe total."
+tb_dim_bonus.csv,id_ies,inteiro,931,0,71,PK,tb_dim_ifes.id_ies,Código da IES.
+tb_dim_bonus.csv,id_municipio,inteiro,931,0,358,PK,tb_dim_municipio.id_municipio,Código IBGE do município de oferta.
+tb_dim_bonus.csv,turno,texto,931,0,4,PK,,Rótulo do turno.
+tb_dim_bonus.csv,bonus_turno,decimal,931,0,3,,,"Bônus de turno: I 0; M e V 0,10; N 0,20."
+tb_dim_bonus.csv,bonus_interior,decimal,931,0,9,,,"Bônus de interiorização do nível REGIC do município (0 a 0,20)."
+tb_dim_bonus.csv,bonus_fora_sede,decimal,931,0,2,,,"0,10 se o município de oferta não é o da sede da IFES; 0 na sede."
+tb_dim_parametros_vigente.csv,id_cine,texto,270,0,270,PK,,Código do rótulo CINE Brasil (7 caracteres).
+tb_dim_parametros_vigente.csv,rotulo_cine_brasil,texto,270,0,268,,,Nome do rótulo CINE Brasil.
+tb_dim_parametros_vigente.csv,duracao_padrao_vigente,decimal,270,0,6,,,"Duração padrão, em anos, da tabela vigente."
+tb_dim_parametros_vigente.csv,retencao_padrao_vigente,decimal,270,0,9,,,"Retenção padrão do grupo de área do rótulo, usada na estimativa vigente (de 0,05 a 0,133). Parâmetro tabelado herdado da matriz OCC, calculado de forma agregada por conjuntos de cursos no início do uso do modelo."
+tb_dim_ifes.csv,id_ies,inteiro,71,0,71,PK,,Código da IES (INEP).
+tb_dim_ifes.csv,sigla_ies,texto,71,0,71,,,Sigla da IES.
+tb_dim_ifes.csv,nome_ies,texto,71,0,71,,,Nome da IES.
+tb_dim_ifes.csv,id_uo,inteiro,71,0,71,,,Código da unidade orçamentária.
+tb_dim_ifes.csv,id_municipio_sede,inteiro,71,0,64,,tb_dim_municipio.id_municipio,Código IBGE do município sede.
+tb_dim_ifes.csv,nome_municipio_sede,texto,71,0,64,,,Nome do município sede.
+tb_dim_ifes.csv,sede_capital,inteiro,71,0,2,,,1 se a sede é capital de UF.
+tb_dim_ifes.csv,uf_sede,texto,71,0,27,,,UF da sede.
+tb_dim_ifes.csv,regiao_sede,texto,71,0,5,,,Região da sede.
+tb_dim_ifes.csv,ato_criacao,texto,71,0,68,,,"Ato que criou a universidade (lei, decreto-lei ou decreto, federal ou estadual), ou a lei que a criou por transformação ou desmembramento."
+tb_dim_ifes.csv,data_criacao,texto,71,0,56,,,Data de criação da universidade (AAAA-MM-DD); data de referência.
+tb_dim_ifes.csv,observacao,texto,71,60,10,,,"Federalização (ato e data), quando a universidade foi criada como estadual ou particular."
+tb_dim_ubc.csv,id_ubc,texto,21,0,21,PK,,Código da UBC (UBC01 a UBC21).
+tb_dim_ubc.csv,nome_ubc,texto,21,0,21,,,Nome da UBC.
+tb_dim_ubc.csv,categoria,texto,21,0,5,,,"Categoria da UBC pelo motor de custo: Estudantes; Infraestrutura; Pessoal e serviços; Operação; Obrigações, transferências e benefícios."
+tb_dim_ubc.csv,descricao,texto,21,0,21,,,Naturezas de despesa (elementos e subitens) que compõem a UBC.
+tb_dim_natureza_despesa.csv,id_natureza_despesa,inteiro,596,0,596,PK,,"Natureza de despesa, oito dígitos: categoria, grupo, modalidade, elemento e subitem."
+tb_dim_natureza_despesa.csv,nome_natureza_despesa,texto,596,0,438,,,"Nome da natureza (grafia do cadastro de origem, com os erros de codificação corrigidos)."
+tb_dim_natureza_despesa.csv,id_ubc,texto,596,0,21,,tb_dim_ubc.id_ubc,"UBC da natureza, chave de tb_dim_ubc.csv."
+tb_dim_natureza_despesa.csv,elemento_origem,inteiro,596,547,37,,,"Nas despesas de exercícios anteriores (UBC19, elemento 92), elemento de origem da despesa (dois últimos dígitos da natureza); vazio nas demais."
+tb_dim_natureza_despesa.csv,terceirizado,inteiro,596,0,2,,,"1 se é contratação de serviço ou de mão de obra de terceiros (elementos 34, 35, 36, 37, 39 e 40 em aplicação direta, e DEA pelo elemento de origem), exceto juros, multas, encargos, custas judiciais, GECC, estagiários, benefícios e taxas."
+tb_dim_fonte.csv,id_fonte,inteiro,104,0,104,PK,,Código da fonte de recursos.
+tb_dim_fonte.csv,nome_fonte,texto,104,0,61,,,Nome da fonte.
+tb_dim_fonte.csv,id_propria,inteiro,104,0,2,,,"1 se são recursos próprios da UO: especificações 50, 63, 70, 80, 81, 82, 95 e 96 nos códigos de três dígitos; 049, 050, 051, 081, 095 e 096 nos de quatro."
+tb_f_docentes_pos.csv,ano,inteiro,866,0,13,PK,,Ano de referência da CAPES.
+tb_f_docentes_pos.csv,id_ies,inteiro,866,0,71,PK,tb_dim_ifes.id_ies,"Código da IFES, chave de tb_dim_ifes.csv."
+tb_f_docentes_pos.csv,vinculos_docentes_pos,inteiro,866,0,689,,,"Soma, sobre os programas da IFES, dos docentes da IFES informados pela CAPES; o docente que atua em mais de um programa é contado em cada um."
+tb_f_docente_e_tecnicos.csv,ano,inteiro,1059,0,16,PK,,Ano do Censo.
+tb_f_docente_e_tecnicos.csv,id_ies,inteiro,1059,0,71,PK,tb_dim_ifes.id_ies,"Código da IFES, chave de tb_dim_ifes.csv."
+tb_f_docente_e_tecnicos.csv,tecnicos,inteiro,1059,0,861,,,Técnico-administrativos em educação da IFES.
+tb_f_docente_e_tecnicos.csv,docentes_integral_de,inteiro,1059,0,834,,,Docentes em exercício em tempo integral com dedicação exclusiva.
+tb_f_docente_e_tecnicos.csv,docentes_integral_sem_de,inteiro,1059,0,390,,,Docentes em exercício em tempo integral sem dedicação exclusiva.
+tb_f_docente_e_tecnicos.csv,docentes_parcial,inteiro,1059,0,316,,,Docentes em exercício em tempo parcial.
+tb_f_aluno_equivalente_graduacao.csv,ano,inteiro,5804,0,1,PK,,Ano do Censo (2025).
+tb_f_aluno_equivalente_graduacao.csv,id_ies,inteiro,5804,0,71,PK,tb_dim_ifes.id_ies,"Código da IFES, chave de tb_dim_ifes.csv."
+tb_f_aluno_equivalente_graduacao.csv,sigla_ies,texto,5804,0,71,,,Sigla da IFES.
+tb_f_aluno_equivalente_graduacao.csv,id_curso,inteiro,5804,0,4888,PK,tb_dim_curso.id_curso,Código do curso no Censo.
+tb_f_aluno_equivalente_graduacao.csv,turno,texto,5804,0,4,PK,,"Turno consolidado: M matutino, V vespertino, N noturno, I integral."
+tb_f_aluno_equivalente_graduacao.csv,id_municipio,inteiro,5804,0,295,,tb_dim_municipio.id_municipio,Código IBGE do município de oferta do curso.
+tb_f_aluno_equivalente_graduacao.csv,id_cine_grau,texto,5804,0,290,,tb_dim_cine_duracao.id_cine_grau,"Chave do rótulo-grau CINE, chave de tb_dim_cine_duracao.csv."
+tb_f_aluno_equivalente_graduacao.csv,duracao_padrao_anos,decimal,5804,30,6,,,"Duração padrão $d$ do rótulo-grau, em anos (nota ); vazio quando o rótulo não tem duração definida."
+tb_f_aluno_equivalente_graduacao.csv,duracao_inteira,inteiro,5804,30,5,,,"Duração padrão arredondada para cima, em anos inteiros ($\lceil d\rceil$); é a usada no cálculo da Matrícula de Referência."
+tb_f_aluno_equivalente_graduacao.csv,ano_inicio,inteiro,5804,0,119,,,Ano de início do curso.
+tb_f_aluno_equivalente_graduacao.csv,consolidado,inteiro,5804,0,2,,,1 se o curso tem 10 anos ou mais (Matrícula de Referência pelo MEF); 0 se é curso novo (matrícula observada).
+tb_f_aluno_equivalente_graduacao.csv,ingressantes,inteiro,5804,0,201,,,Ingressantes do curso-turno em 2025.
+tb_f_aluno_equivalente_graduacao.csv,concluintes,inteiro,5804,0,155,,,Concluintes do curso-turno em 2025.
+tb_f_aluno_equivalente_graduacao.csv,matriculas,inteiro,5804,0,666,,,Matrículas observadas do curso-turno em 2025.
+tb_f_aluno_equivalente_graduacao.csv,excedente,inteiro,5804,0,134,,,"Excedente de ingressantes sobre concluintes, $x=\max(n-c,0)$ (nota )."
+tb_f_aluno_equivalente_graduacao.csv,num_permanencia,inteiro,5804,0,1272,,,Numerador do Coeficiente de Permanência na janela de três Censos.
+tb_f_aluno_equivalente_graduacao.csv,den_permanencia,inteiro,5804,0,1358,,,Denominador do Coeficiente de Permanência.
+tb_f_aluno_equivalente_graduacao.csv,coef_permanencia,decimal,5804,146,4863,,,"Coeficiente de Permanência, razão entre numerador e denominador; vazio sem janela completa."
+tb_f_aluno_equivalente_graduacao.csv,num_formacao,inteiro,5804,0,340,,,Numerador do Coeficiente de Formação Regular.
+tb_f_aluno_equivalente_graduacao.csv,den_formacao,inteiro,5804,30,474,,,Denominador do Coeficiente de Formação Regular.
+tb_f_aluno_equivalente_graduacao.csv,coef_formacao,decimal,5804,616,3653,,,"Coeficiente de Formação Regular, razão entre numerador e denominador; vazio sem janela completa."
+tb_f_aluno_equivalente_graduacao.csv,coef_permanencia_trunc,decimal,5804,146,4336,,,"Coeficiente de Permanência truncado em $[0,1]$."
+tb_f_aluno_equivalente_graduacao.csv,coef_formacao_trunc,decimal,5804,616,3215,,,"Coeficiente de Formação Regular truncado em $[0,1]$."
+tb_f_aluno_equivalente_graduacao.csv,lambda,decimal,5804,0,1,,,"Parâmetro $\lambda$ do MEF (0,6 em 2025)."
+tb_f_aluno_equivalente_graduacao.csv,coef_continuidade,decimal,5804,618,4813,,,"Coeficiente de Continuidade, $\lambda\mathrm{FCR}+(1-\lambda)\mathrm{FP}$, com os coeficientes truncados."
+tb_f_aluno_equivalente_graduacao.csv,matricula_referencia,decimal,5804,0,3960,,,"Matrícula de Referência: nos cursos consolidados, $\lceil d\rceil(c+xF_{cont})$, isto é, o estoque regular mais o excedente ponderado pelo Coeficiente de Continuidade; nos novos, a matrícula observada."
+tb_f_aluno_equivalente_graduacao.csv,origem_referencia,texto,5804,0,2,,,MEF (curso consolidado) ou observada (curso novo).
+tb_f_aluno_equivalente_graduacao.csv,bonus_turno,decimal,5804,0,3,,,"Bônus do turno do curso (0 a 0,2)."
+tb_f_aluno_equivalente_graduacao.csv,bonus_interior,decimal,5804,0,9,,,"Bônus de interiorização do município do curso (0 a 0,2)."
+tb_f_aluno_equivalente_graduacao.csv,bonus_amazonia,decimal,5804,0,2,,,"Bônus da Amazônia Legal (0 ou 0,1)."
+tb_f_aluno_equivalente_graduacao.csv,fator_bonus,decimal,5804,0,39,,,"Produto dos três fatores, $(1+\text{bônus de turno})(1+\text{interiorização})(1+\text{Amazônia})$."
+tb_f_aluno_equivalente_graduacao.csv,aluno_equivalente,decimal,5804,0,5037,,,Aluno Equivalente de graduação do curso-turno: Matrícula de Referência vezes o fator de bônus.
+tb_dim_matriz_financiamento.csv,id_matriz,inteiro,18,0,18,PK,,Código do modelo de financiamento no SIMEC.
+tb_dim_matriz_financiamento.csv,nome_matriz,texto,18,0,18,,,Nome do modelo de financiamento.
+tb_f_orcamento_matriz.csv,ano,inteiro,3736,0,6,PK,,Ano do PLOA.
+tb_f_orcamento_matriz.csv,id_uo,inteiro,3736,0,69,PK,tb_dim_ifes.id_uo,"Unidade orçamentária da IFES, chave de tb_dim_ifes.csv."
+tb_f_orcamento_matriz.csv,id_matriz,inteiro,3736,0,18,PK,tb_dim_matriz_financiamento.id_matriz,"Modelo de financiamento, chave de tb_dim_matriz_financiamento.csv."
+tb_f_orcamento_matriz.csv,ploa,inteiro,3736,0,2929,,,"Valor do PLOA, em reais."
+tb_f_discentes_pos.csv,ano,inteiro,3117,0,1,PK,,Ano da coleta (2025).
+tb_f_discentes_pos.csv,id_ies,inteiro,3117,0,71,PK,tb_dim_ifes.id_ies,"Código da IFES, chave de tb_dim_ifes.csv."
+tb_f_discentes_pos.csv,id_programa,texto,3117,0,2660,PK,tb_dim_programa_pos.id_programa,"Código do programa na CAPES, chave de tb_dim_programa_pos.csv."
+tb_f_discentes_pos.csv,mestrado_matriculados,inteiro,3117,0,129,,,Discentes matriculados no mestrado (acadêmico ou profissional) do programa na IFES.
+tb_f_discentes_pos.csv,mestrado_titulados,inteiro,3117,0,58,,,Discentes titulados no mestrado no ano.
+tb_f_discentes_pos.csv,doutorado_matriculados,inteiro,3117,0,154,,,Discentes matriculados no doutorado do programa na IFES.
+tb_f_discentes_pos.csv,doutorado_titulados,inteiro,3117,0,51,,,Discentes titulados no doutorado no ano.
+tb_f_qualidade_pos.csv,ano,inteiro,5640,0,2,PK,,Ano da base da CAPES (2024 ou 2025).
+tb_f_qualidade_pos.csv,id_ies,inteiro,5640,0,71,PK,tb_dim_ifes.id_ies,"Código da IFES, chave de tb_dim_ifes.csv."
+tb_f_qualidade_pos.csv,id_programa,texto,5640,0,2675,PK,tb_dim_programa_pos.id_programa,"Código do programa na CAPES, chave de tb_dim_programa_pos.csv."
+tb_f_qualidade_pos.csv,nota_programa,texto,5640,0,8,,,"Nota do programa de 1 a 7 ou A, como informada pela CAPES (A é a categoria não numérica da CAPES, para programas sem nota numérica)."
+tb_dim_programa_pos.csv,id_programa,texto,2675,0,2675,PK,,Código do programa na CAPES.
+tb_dim_programa_pos.csv,nome_programa,texto,2675,0,1203,,,Nome do programa.
+tb_dim_programa_pos.csv,area_avaliacao,texto,2675,0,50,,,Área de avaliação da CAPES.
+tb_dim_programa_pos.csv,grande_area,texto,2675,0,9,,,Grande área do conhecimento.
+tb_dim_programa_pos.csv,ano_inicio_programa,inteiro,2675,0,67,,,Ano de início do programa.
+tb_dim_programa_pos.csv,modalidade,texto,2675,152,2,,,Acadêmico ou profissional; vazio nos programas que não constam da base de 2024.
+tb_dim_programa_pos.csv,grau_programa,texto,2675,152,6,,,"Níveis oferecidos (mestrado, doutorado, mestrado profissional e combinações); vazio nos programas que não constam da base de 2024."
+tb_f_qualidade_graduacao.csv,ano,inteiro,4255,0,4,PK,,Ano do ciclo avaliativo do Enade.
+tb_f_qualidade_graduacao.csv,id_ies,inteiro,4255,0,71,,tb_dim_ifes.id_ies,"Código da IFES, chave de tb_dim_ifes.csv."
+tb_f_qualidade_graduacao.csv,id_curso,inteiro,4255,0,3186,PK,tb_dim_curso.id_curso,"Código do curso, chave de tb_dim_curso.csv."
+tb_f_qualidade_graduacao.csv,id_area_avaliacao,inteiro,4255,0,75,,,Código da área de avaliação do Enade.
+tb_f_qualidade_graduacao.csv,nome_area_avaliacao,texto,4255,0,91,,,Nome da área de avaliação.
+tb_f_qualidade_graduacao.csv,grau_academico,texto,4255,1649,4,,,Grau acadêmico informado pelo Inep; só consta em 2021 e 2025.
+tb_f_qualidade_graduacao.csv,concluintes_inscritos,inteiro,4255,0,251,,,Concluintes inscritos no Enade.
+tb_f_qualidade_graduacao.csv,concluintes_participantes,inteiro,4255,4,207,,,Concluintes participantes do Enade.
+tb_f_qualidade_graduacao.csv,enade_continuo,decimal,4255,1211,2005,,,Conceito Enade contínuo (2021 a 2023).
+tb_f_qualidade_graduacao.csv,enade_faixa,inteiro,4255,3145,5,,,"Conceito Enade em faixa, de 1 a 5 (2025); vazio quando o curso está sem conceito."
+tb_f_qualidade_graduacao.csv,idd_padronizado,decimal,4255,1238,2147,,,"Nota padronizada do Indicador de Diferença entre os Desempenhos Observado e Esperado (IDD), 2021 a 2023."
+tb_f_qualidade_graduacao.csv,org_didatico_padronizada,decimal,4255,1209,2231,,,"Nota padronizada da organização didático-pedagógica (questionário do estudante), 2021 a 2023."
+tb_f_qualidade_graduacao.csv,infraestrutura_padronizada,decimal,4255,1137,2260,,,"Nota padronizada da infraestrutura e instalações físicas (questionário do estudante), 2021 a 2023."
+tb_f_qualidade_graduacao.csv,ampliacao_formacao_padronizada,decimal,4255,1137,2133,,,"Nota padronizada da oportunidade de ampliação da formação, 2021 a 2023."
+tb_f_qualidade_graduacao.csv,mestres_padronizado,decimal,4255,1121,1024,,,"Nota padronizada da proporção de docentes mestres, 2021 a 2023."
+tb_f_qualidade_graduacao.csv,doutores_padronizado,decimal,4255,1121,1283,,,"Nota padronizada da proporção de docentes doutores, 2021 a 2023."
+tb_f_qualidade_graduacao.csv,regime_trabalho_padronizado,decimal,4255,1121,64,,,"Nota padronizada do regime de trabalho dos docentes, 2021 a 2023."
+tb_f_qualidade_graduacao.csv,cpc_continuo,decimal,4255,1216,1944,,,CPC contínuo (2021 a 2023).
+tb_f_qualidade_graduacao.csv,cpc_faixa,inteiro,4255,1216,4,,,"CPC em faixa, de 1 a 5 (2021 a 2023); vazio quando o curso está sem conceito."
+tb_f_qualidade_graduacao.csv,pct_acima_padrao,decimal,4255,3154,334,,,Proporção de concluintes participantes no padrão de proficiência ou acima (2025).
+tb_dim_hospital_residencia.csv,id_hospital,inteiro,88,0,88,PK,,CNPJ da instituição.
+tb_dim_hospital_residencia.csv,razao_social,texto,88,0,64,,,Razão social.
+tb_dim_hospital_residencia.csv,nome_fantasia,texto,88,0,88,,,Nome fantasia.
+tb_dim_hospital_residencia.csv,id_ies,inteiro,88,0,61,,tb_dim_ifes.id_ies,"Código da IFES a que a instituição se vincula, chave de tb_dim_ifes.csv."
+tb_f_residencia_saude.csv,ano,inteiro,1847,0,1,PK,,Ano da base (2026).
+tb_f_residencia_saude.csv,id_ies,inteiro,1847,0,61,PK,tb_dim_ifes.id_ies,"Código da IFES, chave de tb_dim_ifes.csv."
+tb_f_residencia_saude.csv,id_hospital,inteiro,1847,0,88,PK,tb_dim_hospital_residencia.id_hospital,"CNPJ da instituição, chave de tb_dim_hospital_residencia.csv."
+tb_f_residencia_saude.csv,tipo_residencia,texto,1847,0,2,PK,,Médica ou Multiprofissional.
+tb_f_residencia_saude.csv,programa,texto,1847,0,248,PK,,Nome do programa (especialidade ou área).
+tb_f_residencia_saude.csv,duracao_anos,inteiro,1847,0,5,,,"Duração do programa, em anos."
+tb_f_residencia_saude.csv,bolsas_r1_concedidas,inteiro,1847,382,24,,,Bolsas do primeiro ano concedidas; só consta na residência médica.
+tb_f_residencia_saude.csv,bolsas_financiadas,inteiro,1847,0,36,,,Bolsas financiadas.
+tb_f_residencia_multi_profissao.csv,ano,inteiro,949,0,1,PK,,Ano da base (2026).
+tb_f_residencia_multi_profissao.csv,id_ies,inteiro,949,0,53,PK,tb_dim_ifes.id_ies,"Código da IFES, chave de tb_dim_ifes.csv."
+tb_f_residencia_multi_profissao.csv,id_hospital,inteiro,949,0,54,PK,tb_dim_hospital_residencia.id_hospital,"CNPJ da instituição, chave de tb_dim_hospital_residencia.csv."
+tb_f_residencia_multi_profissao.csv,programa,texto,949,0,107,PK,,Nome do programa.
+tb_f_residencia_multi_profissao.csv,profissao,texto,949,0,15,PK,,Categoria profissional.
+tb_f_residencia_multi_profissao.csv,bolsas_financiadas,inteiro,949,0,18,,,Bolsas financiadas à categoria no programa; as categorias sem bolsa não têm linha.
+tb_dim_campus_novo_pac.csv,id_ies,inteiro,10,0,10,PK,tb_dim_ifes.id_ies,"Código da IFES, chave de tb_dim_ifes.csv."
+tb_dim_campus_novo_pac.csv,id_municipio,inteiro,10,0,10,PK,tb_dim_municipio.id_municipio,"Código IBGE do município do campus, chave de tb_dim_municipio.csv."
+tb_dim_campus_novo_pac.csv,credenciado_2025,inteiro,10,0,2,,,1 se o campus foi credenciado na CERES/MEC em 2025; 0 caso contrário.
