@@ -8,6 +8,17 @@ As IFES podem reproduzir os cálculos, conferir os valores da sua instituição 
 
 Para começar, leia a nota `nt_bases_dados`, que descreve as fontes e as regras de construção de cada base. As bases se relacionam pelos identificadores `id_ies`, `id_curso`, `id_cine_grau`, `id_municipio` e `id_uf`; as de custeio, por `id_natureza_despesa`, `id_ubc` e `id_fonte`, e às IFES pela unidade orçamentária (`id_uo`).
 
+## Resumo
+
+| Conteúdo | Quantidade |
+|---|---|
+| Tabelas em `bases_elaboradas/` | 27 (11 fato e 16 dimensão) |
+| Tabelas em `resultados_elaborados/` | 3 (2 fato e 1 dimensão), mais a planilha `pesos_curso_2025.xlsx` |
+| Total de tabelas (CSV) | 30 (13 fato e 17 dimensão) |
+| Notas técnicas em `notas/` | 15 (PDF) |
+
+Convenção dos nomes: `tb_f_` é uma tabela **fato**, que guarda medidas (contagens, valores, notas) por chave, como `tb_f_curso_ano` (matrículas por curso e ano); `tb_d_` é uma tabela **dimensão**, que guarda os atributos descritivos de uma entidade, como `tb_d_ifes` (sigla, município e UF de cada IFES). O nome termina, quando útil, com a granularidade (`_ies`, `_curso`, `_programa`, `_uf`) e com o nível de ensino (`_grad`, `_pos`).
+
 ## Estrutura
 
 ```
