@@ -27,7 +27,7 @@ Convenções: nomes de colunas em `snake_case`; identificadores com prefixo `id_
 | `curso_ano_inicio.csv` | Ano de início de cada curso e indicador de curso novo |
 | `cine_duracao.csv` | Duração padrão por rótulo-grau CINE, com a carga horária normativa |
 | `cine_ch_ativos.csv`, `cine_ch_inativos.csv`, `cine_ch_sem_curso.csv` | Carga horária mínima normativa por rótulo CINE, segundo a situação do rótulo |
-| `matricula_referencia.csv` | Matrícula de Referência e Aluno Equivalente de 2025 por curso e turno, com os coeficientes do MEF, a origem da referência (MEF ou matrícula observada) e os bônus |
+| `aluno_equivalente.csv` | Matrícula de Referência e Aluno Equivalente de 2025 por curso e turno, com os coeficientes do MEF, a origem da referência (MEF ou matrícula observada) e os bônus |
 | `fato_docentes_pos.csv` | Vínculos de docentes com programas de pós-graduação *stricto sensu*, por IFES e ano, 2013 a 2025 |
 | `matriz_financiamento.csv` | Modelos de financiamento do orçamento das IFES no SIMEC (OCC, PNAES, CONDETUF, REUNI e outros), 18 linhas |
 | `fato_simec.csv` | PLOA de cada IFES por modelo de financiamento do SIMEC, 2022 a 2027 (2027: PLOA enviado ao Congresso) |
