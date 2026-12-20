@@ -49,7 +49,7 @@ Resultados dos modelos de financiamento, calculados a partir das bases acima. Di
 
 | Arquivo | Conteúdo |
 |---|---|
-| `fato_aluno_equivalente.csv` | Matrícula de Referência e Aluno Equivalente de 2025 por curso e turno, com os coeficientes do MEF, a origem da referência (MEF ou matrícula observada) e os bônus |
+| `fato_aluno_equivalente_graduacao.csv` | Matrícula de Referência e Aluno Equivalente de 2025 por curso e turno, com os coeficientes do MEF, a origem da referência (MEF ou matrícula observada) e os bônus |
 | `fato_orcamento_matriz.csv` | Resultado da distribuição do orçamento: PLOA de cada IFES por modelo de financiamento, 2022 a 2027 (2027: PLOA enviado ao Congresso) |
 | `matriz_financiamento.csv` | Modelos de financiamento (matrizes) pelos quais o SIMEC distribui o orçamento das IFES: OCC, PNAES, CONDETUF, REUNI e outros, 18 linhas |
 | `pesos_curso_2025.xlsx` | Planilha dos pesos de custo por curso de graduação: itens de infraestrutura usados, score, peso e Matrícula de Referência de 2025, mais as ABI com menos de 10 anos e os parâmetros |

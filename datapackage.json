@@ -1342,12 +1342,12 @@
    }
   },
   {
-   "name": "fato_aluno_equivalente",
-   "path": "resultados_elaborados/fato_aluno_equivalente.csv",
+   "name": "fato_aluno_equivalente_graduacao",
+   "path": "resultados_elaborados/fato_aluno_equivalente_graduacao.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "Matrícula de Referência de 2025 por curso e turno nas IFES, base do rateio dos modelos de financiamento da graduação (notas e ). Nos cursos consolidados, com 10 anos ou mais, é estimada pelo Modelo de Estoque-Fluxo de Matrículas (MEF); nos cursos novos, com menos de 10 anos, é a matrícula observada.",
+   "description": "Matrícula de Referência e Aluno Equivalente de graduação de 2025 por curso e turno nas IFES, base do rateio dos modelos de financiamento da graduação (notas e ). Nos cursos consolidados, com 10 anos ou mais, é estimada pelo Modelo de Estoque-Fluxo de Matrículas (MEF); nos cursos novos, com menos de 10 anos, é a matrícula observada.",
    "schema": {
     "fields": [
      {

@@ -174,38 +174,38 @@ docente_e_tecnicos.csv,tecnicos,inteiro,1059,0,861,,,Técnico-administrativos em
 docente_e_tecnicos.csv,docentes_integral_de,inteiro,1059,0,834,,,Docentes em exercício em tempo integral com dedicação exclusiva.
 docente_e_tecnicos.csv,docentes_integral_sem_de,inteiro,1059,0,390,,,Docentes em exercício em tempo integral sem dedicação exclusiva.
 docente_e_tecnicos.csv,docentes_parcial,inteiro,1059,0,316,,,Docentes em exercício em tempo parcial.
-fato_aluno_equivalente.csv,ano,inteiro,5804,0,1,PK,,Ano do Censo (2025).
-fato_aluno_equivalente.csv,id_ies,inteiro,5804,0,71,PK,ifes.id_ies,"Código da IFES, chave de ifes.csv."
-fato_aluno_equivalente.csv,sigla_ies,texto,5804,0,71,,,Sigla da IFES.
-fato_aluno_equivalente.csv,id_curso,inteiro,5804,0,4888,PK,curso_ano_inicio.id_curso,Código do curso no Censo.
-fato_aluno_equivalente.csv,turno,texto,5804,0,4,PK,,"Turno consolidado: M matutino, V vespertino, N noturno, I integral."
-fato_aluno_equivalente.csv,id_municipio,inteiro,5804,0,295,,base_municipios.id_municipio,Código IBGE do município de oferta do curso.
-fato_aluno_equivalente.csv,id_cine_grau,texto,5804,0,290,,cine_duracao.id_cine_grau,"Chave do rótulo-grau CINE, chave de cine_duracao.csv."
-fato_aluno_equivalente.csv,duracao_padrao_anos,decimal,5804,30,6,,,"Duração padrão $d$ do rótulo-grau, em anos (nota ); vazio quando o rótulo não tem duração definida."
-fato_aluno_equivalente.csv,duracao_inteira,inteiro,5804,30,5,,,"Duração padrão arredondada para cima, em anos inteiros ($\lceil d\rceil$); é a usada no cálculo da Matrícula de Referência."
-fato_aluno_equivalente.csv,ano_inicio,inteiro,5804,0,119,,,Ano de início do curso.
-fato_aluno_equivalente.csv,consolidado,inteiro,5804,0,2,,,1 se o curso tem 10 anos ou mais (Matrícula de Referência pelo MEF); 0 se é curso novo (matrícula observada).
-fato_aluno_equivalente.csv,ingressantes,inteiro,5804,0,201,,,Ingressantes do curso-turno em 2025.
-fato_aluno_equivalente.csv,concluintes,inteiro,5804,0,155,,,Concluintes do curso-turno em 2025.
-fato_aluno_equivalente.csv,matriculas,inteiro,5804,0,666,,,Matrículas observadas do curso-turno em 2025.
-fato_aluno_equivalente.csv,excedente,inteiro,5804,0,134,,,"Excedente de ingressantes sobre concluintes, $x=\max(n-c,0)$ (nota )."
-fato_aluno_equivalente.csv,num_permanencia,inteiro,5804,0,1272,,,Numerador do Coeficiente de Permanência na janela de três Censos.
-fato_aluno_equivalente.csv,den_permanencia,inteiro,5804,0,1358,,,Denominador do Coeficiente de Permanência.
-fato_aluno_equivalente.csv,coef_permanencia,decimal,5804,146,4863,,,"Coeficiente de Permanência, razão entre numerador e denominador; vazio sem janela completa."
-fato_aluno_equivalente.csv,num_formacao,inteiro,5804,0,340,,,Numerador do Coeficiente de Formação Regular.
-fato_aluno_equivalente.csv,den_formacao,inteiro,5804,30,474,,,Denominador do Coeficiente de Formação Regular.
-fato_aluno_equivalente.csv,coef_formacao,decimal,5804,616,3653,,,"Coeficiente de Formação Regular, razão entre numerador e denominador; vazio sem janela completa."
-fato_aluno_equivalente.csv,coef_permanencia_trunc,decimal,5804,146,4336,,,"Coeficiente de Permanência truncado em $[0,1]$."
-fato_aluno_equivalente.csv,coef_formacao_trunc,decimal,5804,616,3215,,,"Coeficiente de Formação Regular truncado em $[0,1]$."
-fato_aluno_equivalente.csv,lambda,decimal,5804,0,1,,,"Parâmetro $\lambda$ do MEF (0,6 em 2025)."
-fato_aluno_equivalente.csv,coef_continuidade,decimal,5804,618,4813,,,"Coeficiente de Continuidade, $\lambda\mathrm{FCR}+(1-\lambda)\mathrm{FP}$, com os coeficientes truncados."
-fato_aluno_equivalente.csv,matricula_referencia,decimal,5804,0,3960,,,"Matrícula de Referência: nos cursos consolidados, $\lceil d\rceil(c+xF_{cont})$, isto é, o estoque regular mais o excedente ponderado pelo Coeficiente de Continuidade; nos novos, a matrícula observada."
-fato_aluno_equivalente.csv,origem_referencia,texto,5804,0,2,,,MEF (curso consolidado) ou observada (curso novo).
-fato_aluno_equivalente.csv,bonus_turno,decimal,5804,0,3,,,"Bônus do turno do curso (0 a 0,2)."
-fato_aluno_equivalente.csv,bonus_interior,decimal,5804,0,9,,,"Bônus de interiorização do município do curso (0 a 0,2)."
-fato_aluno_equivalente.csv,bonus_amazonia,decimal,5804,0,2,,,"Bônus da Amazônia Legal (0 ou 0,1)."
-fato_aluno_equivalente.csv,fator_bonus,decimal,5804,0,39,,,"Produto dos três fatores, $(1+\text{bônus de turno})(1+\text{interiorização})(1+\text{Amazônia})$."
-fato_aluno_equivalente.csv,aluno_equivalente,decimal,5804,0,5037,,,Aluno Equivalente de graduação do curso-turno: Matrícula de Referência vezes o fator de bônus.
+fato_aluno_equivalente_graduacao.csv,ano,inteiro,5804,0,1,PK,,Ano do Censo (2025).
+fato_aluno_equivalente_graduacao.csv,id_ies,inteiro,5804,0,71,PK,ifes.id_ies,"Código da IFES, chave de ifes.csv."
+fato_aluno_equivalente_graduacao.csv,sigla_ies,texto,5804,0,71,,,Sigla da IFES.
+fato_aluno_equivalente_graduacao.csv,id_curso,inteiro,5804,0,4888,PK,curso_ano_inicio.id_curso,Código do curso no Censo.
+fato_aluno_equivalente_graduacao.csv,turno,texto,5804,0,4,PK,,"Turno consolidado: M matutino, V vespertino, N noturno, I integral."
+fato_aluno_equivalente_graduacao.csv,id_municipio,inteiro,5804,0,295,,base_municipios.id_municipio,Código IBGE do município de oferta do curso.
+fato_aluno_equivalente_graduacao.csv,id_cine_grau,texto,5804,0,290,,cine_duracao.id_cine_grau,"Chave do rótulo-grau CINE, chave de cine_duracao.csv."
+fato_aluno_equivalente_graduacao.csv,duracao_padrao_anos,decimal,5804,30,6,,,"Duração padrão $d$ do rótulo-grau, em anos (nota ); vazio quando o rótulo não tem duração definida."
+fato_aluno_equivalente_graduacao.csv,duracao_inteira,inteiro,5804,30,5,,,"Duração padrão arredondada para cima, em anos inteiros ($\lceil d\rceil$); é a usada no cálculo da Matrícula de Referência."
+fato_aluno_equivalente_graduacao.csv,ano_inicio,inteiro,5804,0,119,,,Ano de início do curso.
+fato_aluno_equivalente_graduacao.csv,consolidado,inteiro,5804,0,2,,,1 se o curso tem 10 anos ou mais (Matrícula de Referência pelo MEF); 0 se é curso novo (matrícula observada).
+fato_aluno_equivalente_graduacao.csv,ingressantes,inteiro,5804,0,201,,,Ingressantes do curso-turno em 2025.
+fato_aluno_equivalente_graduacao.csv,concluintes,inteiro,5804,0,155,,,Concluintes do curso-turno em 2025.
+fato_aluno_equivalente_graduacao.csv,matriculas,inteiro,5804,0,666,,,Matrículas observadas do curso-turno em 2025.
+fato_aluno_equivalente_graduacao.csv,excedente,inteiro,5804,0,134,,,"Excedente de ingressantes sobre concluintes, $x=\max(n-c,0)$ (nota )."
+fato_aluno_equivalente_graduacao.csv,num_permanencia,inteiro,5804,0,1272,,,Numerador do Coeficiente de Permanência na janela de três Censos.
+fato_aluno_equivalente_graduacao.csv,den_permanencia,inteiro,5804,0,1358,,,Denominador do Coeficiente de Permanência.
+fato_aluno_equivalente_graduacao.csv,coef_permanencia,decimal,5804,146,4863,,,"Coeficiente de Permanência, razão entre numerador e denominador; vazio sem janela completa."
+fato_aluno_equivalente_graduacao.csv,num_formacao,inteiro,5804,0,340,,,Numerador do Coeficiente de Formação Regular.
+fato_aluno_equivalente_graduacao.csv,den_formacao,inteiro,5804,30,474,,,Denominador do Coeficiente de Formação Regular.
+fato_aluno_equivalente_graduacao.csv,coef_formacao,decimal,5804,616,3653,,,"Coeficiente de Formação Regular, razão entre numerador e denominador; vazio sem janela completa."
+fato_aluno_equivalente_graduacao.csv,coef_permanencia_trunc,decimal,5804,146,4336,,,"Coeficiente de Permanência truncado em $[0,1]$."
+fato_aluno_equivalente_graduacao.csv,coef_formacao_trunc,decimal,5804,616,3215,,,"Coeficiente de Formação Regular truncado em $[0,1]$."
+fato_aluno_equivalente_graduacao.csv,lambda,decimal,5804,0,1,,,"Parâmetro $\lambda$ do MEF (0,6 em 2025)."
+fato_aluno_equivalente_graduacao.csv,coef_continuidade,decimal,5804,618,4813,,,"Coeficiente de Continuidade, $\lambda\mathrm{FCR}+(1-\lambda)\mathrm{FP}$, com os coeficientes truncados."
+fato_aluno_equivalente_graduacao.csv,matricula_referencia,decimal,5804,0,3960,,,"Matrícula de Referência: nos cursos consolidados, $\lceil d\rceil(c+xF_{cont})$, isto é, o estoque regular mais o excedente ponderado pelo Coeficiente de Continuidade; nos novos, a matrícula observada."
+fato_aluno_equivalente_graduacao.csv,origem_referencia,texto,5804,0,2,,,MEF (curso consolidado) ou observada (curso novo).
+fato_aluno_equivalente_graduacao.csv,bonus_turno,decimal,5804,0,3,,,"Bônus do turno do curso (0 a 0,2)."
+fato_aluno_equivalente_graduacao.csv,bonus_interior,decimal,5804,0,9,,,"Bônus de interiorização do município do curso (0 a 0,2)."
+fato_aluno_equivalente_graduacao.csv,bonus_amazonia,decimal,5804,0,2,,,"Bônus da Amazônia Legal (0 ou 0,1)."
+fato_aluno_equivalente_graduacao.csv,fator_bonus,decimal,5804,0,39,,,"Produto dos três fatores, $(1+\text{bônus de turno})(1+\text{interiorização})(1+\text{Amazônia})$."
+fato_aluno_equivalente_graduacao.csv,aluno_equivalente,decimal,5804,0,5037,,,Aluno Equivalente de graduação do curso-turno: Matrícula de Referência vezes o fator de bônus.
 matriz_financiamento.csv,id_matriz,inteiro,18,0,18,PK,,Código do modelo de financiamento no SIMEC.
 matriz_financiamento.csv,nome_matriz,texto,18,0,18,,,Nome do modelo de financiamento.
 fato_orcamento_matriz.csv,ano,inteiro,3736,0,6,PK,,Ano do PLOA.
