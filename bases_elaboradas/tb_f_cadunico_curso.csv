@@ -3566,44 +3566,44 @@ id_ies,sigla_ies,categoria_administrativa,organizacao_academica,id_curso,nome_cu
 594,UFCIMG,Pública Federal,Centro Federal de Educação Tecnológica,1652973,Sistemas De Informação,0613S01,2024,202502,110,18,6,7,3,0,6.0
 594,UFCIMG,Pública Federal,Centro Federal de Educação Tecnológica,1665483,Engenharia Civil,0732E01,2024,202502,273,37,7,13,8,4,8.9
 594,UFCIMG,Pública Federal,Centro Federal de Educação Tecnológica,5000562,Engenharia De Minas,0724E01,2024,202502,96,23,9,6,4,4,7.6
-595,UNIFAL-MG,Pública Federal,Universidade,14606,Farmácia,0916F01,2024,202502,558,132,43,45,26,7,41.9
-595,UNIFAL-MG,Pública Federal,Universidade,14607,Odontologia,0911O01,2024,202502,512,137,31,49,40,8,37.3
-595,UNIFAL-MG,Pública Federal,Universidade,14608,Enfermagem,0913E01,2024,202502,204,71,26,25,12,3,24.3
-595,UNIFAL-MG,Pública Federal,Universidade,20121,Nutrição,0915N01,2024,202502,229,62,19,21,14,6,19.1
-595,UNIFAL-MG,Pública Federal,Universidade,20122,Ciências Biológicas,0114B01,2024,202502,154,61,12,19,19,7,14.8
-595,UNIFAL-MG,Pública Federal,Universidade,64794,Química,0531Q01,2024,202502,125,42,10,16,13,2,12.1
-595,UNIFAL-MG,Pública Federal,Universidade,96949,Física,0114F02,2024,202502,49,18,4,6,6,2,4.8
-595,UNIFAL-MG,Pública Federal,Universidade,96951,Ciência Da Computação,0613C01,2024,202502,216,36,9,15,7,3,10.6
-595,UNIFAL-MG,Pública Federal,Universidade,96953,Pedagogia,0113P01,2024,202502,169,61,28,14,17,2,22.7
-595,UNIFAL-MG,Pública Federal,Universidade,96955,Matemática,0114M01,2024,202502,44,14,1,4,6,2,2.4
-595,UNIFAL-MG,Pública Federal,Universidade,105674,Química,0114Q01,2024,202502,52,16,3,2,5,3,2.9
-595,UNIFAL-MG,Pública Federal,Universidade,119914,História,0114H01,2024,202502,154,47,15,11,17,3,14.0
-595,UNIFAL-MG,Pública Federal,Universidade,119916,Fisioterapia,0915F01,2024,202502,265,76,17,28,19,9,20.5
-595,UNIFAL-MG,Pública Federal,Universidade,120513,Interdisciplinar Em Ciência E Economia - Bi/Li,0388P01,2024,202502,517,91,13,31,33,11,20.4
-595,UNIFAL-MG,Pública Federal,Universidade,120515,Interdisciplinar Em Ciência E Tecnologia,0588P01,2024,202502,467,85,16,19,35,11,18.8
-595,UNIFAL-MG,Pública Federal,Universidade,1108032,Ciências Sociais,0312C02,2024,202502,72,23,5,5,6,5,5.1
-595,UNIFAL-MG,Pública Federal,Universidade,1108033,Geografia,0312G01,2024,202502,104,26,10,4,9,2,8.1
-595,UNIFAL-MG,Pública Federal,Universidade,1108035,Geografia,0114G01,2024,202502,103,27,7,8,9,2,7.5
-595,UNIFAL-MG,Pública Federal,Universidade,1108041,Ciências Sociais,0114C03,2024,202502,61,19,7,6,4,0,6.4
-595,UNIFAL-MG,Pública Federal,Universidade,1108076,Biomedicina,0914B01,2024,202502,210,50,11,16,17,3,13.1
-595,UNIFAL-MG,Pública Federal,Universidade,1109661,Biotecnologia,0512B02,2024,202502,160,28,6,12,9,1,8.1
-595,UNIFAL-MG,Pública Federal,Universidade,1112281,Ciências Biológicas,0511B01,2024,202502,180,50,18,15,16,1,16.9
-595,UNIFAL-MG,Pública Federal,Universidade,1160421,Administração Pública,0413A02,2024,202502,59,17,6,4,7,0,5.5
-595,UNIFAL-MG,Pública Federal,Universidade,1161116,Ciências Atuariais,0542C01,2024,202502,49,8,3,0,4,1,2.2
-595,UNIFAL-MG,Pública Federal,Universidade,1161117,Engenharia De Minas,0724E01,2024,202502,48,19,2,7,3,6,3.6
-595,UNIFAL-MG,Pública Federal,Universidade,1161118,Engenharia Química,0711E05,2024,202502,231,37,2,8,10,9,4.6
-595,UNIFAL-MG,Pública Federal,Universidade,1161235,Ciências Econômicas,0311E01,2024,202502,110,17,7,2,5,2,5.3
-595,UNIFAL-MG,Pública Federal,Universidade,1161400,Engenharia Ambiental,0712E01,2024,202502,64,11,1,3,3,4,1.8
-595,UNIFAL-MG,Pública Federal,Universidade,1168401,Letras,0115L13,2024,202502,16,4,0,1,2,0,0.5
-595,UNIFAL-MG,Pública Federal,Universidade,1202573,Medicina,0912M01,2024,202502,369,86,20,25,30,8,22.5
-595,UNIFAL-MG,Pública Federal,Universidade,1441206,Ciências Contábeis,0411C01,2024,202502,112,18,1,6,6,3,3.0
-595,UNIFAL-MG,Pública Federal,Universidade,1487329,Letras - Língua Estrangeira,0231L11,2024,202502,69,18,5,6,4,1,5.2
-595,UNIFAL-MG,Pública Federal,Universidade,1515561,Letras - Português E Literaturas Da Língua Portuguesa,0115L13,2024,202502,52,17,7,9,1,0,7.0
-595,UNIFAL-MG,Pública Federal,Universidade,1515563,Letras - Espanhol E Literaturas De Língua Espanhola,0115L02,2024,202502,12,2,0,0,2,0,0.2
-595,UNIFAL-MG,Pública Federal,Universidade,1515564,Letras  - Inglês E Literaturas Da Língua Inglesa,0115L04,2024,202502,12,3,2,0,1,0,1.3
-595,UNIFAL-MG,Pública Federal,Universidade,1591432,Engenharia De Produção,0725E02,2024,202502,29,4,1,1,1,1,1.0
-595,UNIFAL-MG,Pública Federal,Universidade,1591443,Engenharia Civil,0732E01,2024,202502,31,2,0,0,1,1,0.1
-595,UNIFAL-MG,Pública Federal,Universidade,1615758,Letras - Língua Portuguesa,0231L12,2024,202502,39,9,2,1,6,0,2.1
+595,UNIFAL,Pública Federal,Universidade,14606,Farmácia,0916F01,2024,202502,558,132,43,45,26,7,41.9
+595,UNIFAL,Pública Federal,Universidade,14607,Odontologia,0911O01,2024,202502,512,137,31,49,40,8,37.3
+595,UNIFAL,Pública Federal,Universidade,14608,Enfermagem,0913E01,2024,202502,204,71,26,25,12,3,24.3
+595,UNIFAL,Pública Federal,Universidade,20121,Nutrição,0915N01,2024,202502,229,62,19,21,14,6,19.1
+595,UNIFAL,Pública Federal,Universidade,20122,Ciências Biológicas,0114B01,2024,202502,154,61,12,19,19,7,14.8
+595,UNIFAL,Pública Federal,Universidade,64794,Química,0531Q01,2024,202502,125,42,10,16,13,2,12.1
+595,UNIFAL,Pública Federal,Universidade,96949,Física,0114F02,2024,202502,49,18,4,6,6,2,4.8
+595,UNIFAL,Pública Federal,Universidade,96951,Ciência Da Computação,0613C01,2024,202502,216,36,9,15,7,3,10.6
+595,UNIFAL,Pública Federal,Universidade,96953,Pedagogia,0113P01,2024,202502,169,61,28,14,17,2,22.7
+595,UNIFAL,Pública Federal,Universidade,96955,Matemática,0114M01,2024,202502,44,14,1,4,6,2,2.4
+595,UNIFAL,Pública Federal,Universidade,105674,Química,0114Q01,2024,202502,52,16,3,2,5,3,2.9
+595,UNIFAL,Pública Federal,Universidade,119914,História,0114H01,2024,202502,154,47,15,11,17,3,14.0
+595,UNIFAL,Pública Federal,Universidade,119916,Fisioterapia,0915F01,2024,202502,265,76,17,28,19,9,20.5
+595,UNIFAL,Pública Federal,Universidade,120513,Interdisciplinar Em Ciência E Economia - Bi/Li,0388P01,2024,202502,517,91,13,31,33,11,20.4
+595,UNIFAL,Pública Federal,Universidade,120515,Interdisciplinar Em Ciência E Tecnologia,0588P01,2024,202502,467,85,16,19,35,11,18.8
+595,UNIFAL,Pública Federal,Universidade,1108032,Ciências Sociais,0312C02,2024,202502,72,23,5,5,6,5,5.1
+595,UNIFAL,Pública Federal,Universidade,1108033,Geografia,0312G01,2024,202502,104,26,10,4,9,2,8.1
+595,UNIFAL,Pública Federal,Universidade,1108035,Geografia,0114G01,2024,202502,103,27,7,8,9,2,7.5
+595,UNIFAL,Pública Federal,Universidade,1108041,Ciências Sociais,0114C03,2024,202502,61,19,7,6,4,0,6.4
+595,UNIFAL,Pública Federal,Universidade,1108076,Biomedicina,0914B01,2024,202502,210,50,11,16,17,3,13.1
+595,UNIFAL,Pública Federal,Universidade,1109661,Biotecnologia,0512B02,2024,202502,160,28,6,12,9,1,8.1
+595,UNIFAL,Pública Federal,Universidade,1112281,Ciências Biológicas,0511B01,2024,202502,180,50,18,15,16,1,16.9
+595,UNIFAL,Pública Federal,Universidade,1160421,Administração Pública,0413A02,2024,202502,59,17,6,4,7,0,5.5
+595,UNIFAL,Pública Federal,Universidade,1161116,Ciências Atuariais,0542C01,2024,202502,49,8,3,0,4,1,2.2
+595,UNIFAL,Pública Federal,Universidade,1161117,Engenharia De Minas,0724E01,2024,202502,48,19,2,7,3,6,3.6
+595,UNIFAL,Pública Federal,Universidade,1161118,Engenharia Química,0711E05,2024,202502,231,37,2,8,10,9,4.6
+595,UNIFAL,Pública Federal,Universidade,1161235,Ciências Econômicas,0311E01,2024,202502,110,17,7,2,5,2,5.3
+595,UNIFAL,Pública Federal,Universidade,1161400,Engenharia Ambiental,0712E01,2024,202502,64,11,1,3,3,4,1.8
+595,UNIFAL,Pública Federal,Universidade,1168401,Letras,0115L13,2024,202502,16,4,0,1,2,0,0.5
+595,UNIFAL,Pública Federal,Universidade,1202573,Medicina,0912M01,2024,202502,369,86,20,25,30,8,22.5
+595,UNIFAL,Pública Federal,Universidade,1441206,Ciências Contábeis,0411C01,2024,202502,112,18,1,6,6,3,3.0
+595,UNIFAL,Pública Federal,Universidade,1487329,Letras - Língua Estrangeira,0231L11,2024,202502,69,18,5,6,4,1,5.2
+595,UNIFAL,Pública Federal,Universidade,1515561,Letras - Português E Literaturas Da Língua Portuguesa,0115L13,2024,202502,52,17,7,9,1,0,7.0
+595,UNIFAL,Pública Federal,Universidade,1515563,Letras - Espanhol E Literaturas De Língua Espanhola,0115L02,2024,202502,12,2,0,0,2,0,0.2
+595,UNIFAL,Pública Federal,Universidade,1515564,Letras  - Inglês E Literaturas Da Língua Inglesa,0115L04,2024,202502,12,3,2,0,1,0,1.3
+595,UNIFAL,Pública Federal,Universidade,1591432,Engenharia De Produção,0725E02,2024,202502,29,4,1,1,1,1,1.0
+595,UNIFAL,Pública Federal,Universidade,1591443,Engenharia Civil,0732E01,2024,202502,31,2,0,0,1,1,0.1
+595,UNIFAL,Pública Federal,Universidade,1615758,Letras - Língua Portuguesa,0231L12,2024,202502,39,9,2,1,6,0,2.1
 596,UFVJM,Pública Federal,Universidade,14613,Odontologia,0911O01,2024,202502,349,108,30,27,36,9,29.7
 596,UFVJM,Pública Federal,Universidade,18235,Enfermagem,0913E01,2024,202502,162,100,32,35,24,7,32.1
 596,UFVJM,Pública Federal,Universidade,48915,Engenharia Florestal,0821E01,2024,202502,150,96,39,23,27,6,33.0

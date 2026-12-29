@@ -1,15 +1,4 @@
 ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedidas,bolsas_financiadas
-2026,1,33004540000100,Multiprofissional,Anestesiologia E Medicina De Emergência Veterinária,2,,2
-2026,1,33004540000100,Multiprofissional,Clínica Cirúrgica De Animais De Companhia,2,,4
-2026,1,33004540000100,Multiprofissional,Clínica Médica De Animais De Companhia,2,,5
-2026,1,33004540000100,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,2
-2026,1,33004540000100,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,2
-2026,1,33004540000100,Multiprofissional,Gestão Hospitalar - Gestão Hospitalar Para O Sus,2,,6
-2026,1,33004540000100,Multiprofissional,Medicina De Animais Silvestres,2,,2
-2026,1,33004540000100,Multiprofissional,Medicina Veterinária Preventiva,2,,3
-2026,1,33004540000100,Multiprofissional,Patologia Animal,2,,2
-2026,1,33004540000100,Multiprofissional,Patologia Clínica Veterinária,2,,2
-2026,1,33004540000100,Multiprofissional,Saúde Do Adulto E Do Idoso Com Ênfase Em Atenção Cardiovascular,2,,1
 2026,1,33004540000100,Médica,Oftalmologia,3,2,0
 2026,1,33004540000283,Médica,Anestesiologia,3,5,10
 2026,1,33004540000283,Médica,Cardiologia,2,4,0
@@ -31,62 +20,43 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,1,33004540000283,Médica,Psiquiatria,3,2,0
 2026,1,33004540000283,Médica,Ultrassonografia em Ginecologia e Obstetrícia,1,2,0
 2026,1,33004540000283,Médica,Urologia,3,1,3
-2026,2,00038174000658,Multiprofissional,Anestesiologia Veterinária,2,,3
-2026,2,00038174000658,Multiprofissional,Atenção Ao Câncer,2,,16
-2026,2,00038174000658,Multiprofissional,Atenção Básica / Saúde da Família,2,,19
-2026,2,00038174000658,Multiprofissional,Atenção Em Pneumologia,2,,6
-2026,2,00038174000658,Multiprofissional,Clínica Cirúrgica De Pequenos Animais,2,,1
-2026,2,00038174000658,Multiprofissional,Clínica Médica De Pequenos Animais,2,,3
-2026,2,00038174000658,Multiprofissional,Clínica Médica E Cirúrgica De Animais Silvestres,2,,3
-2026,2,00038174000658,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,2
-2026,2,00038174000658,Multiprofissional,Doenças Infecto-Contagiosas E Parasitárias,2,,1
-2026,2,00038174000658,Multiprofissional,Patologia Animal,2,,3
-2026,2,00038174000658,Multiprofissional,Patologia Clínica Veterinária,2,,3
-2026,2,00038174000658,Médica,Anestesiologia,3,4,12
-2026,2,00038174000658,Médica,Angiorradiologia e Cirurgia Endovascular,1,2,0
-2026,2,00038174000658,Médica,Cardiologia,2,8,7
-2026,2,00038174000658,Médica,Cirurgia Geral,3,3,9
-2026,2,00038174000658,Médica,Cirurgia Torácica,2,1,2
-2026,2,00038174000658,Médica,Cirurgia Vascular,2,2,0
-2026,2,00038174000658,Médica,Cirurgia do Aparelho Digestivo,2,1,2
-2026,2,00038174000658,Médica,Clínica Médica,2,15,25
-2026,2,00038174000658,Médica,Clínica médica - 1 ano,1,3,0
-2026,2,00038174000658,Médica,Coloproctologia,2,1,2
-2026,2,00038174000658,Médica,Dermatologia,3,4,12
-2026,2,00038174000658,Médica,Endocrinologia Pediátrica,2,3,6
-2026,2,00038174000658,Médica,Endocrinologia e Metabologia,2,3,4
-2026,2,00038174000658,Médica,Endoscopia Respiratória,1,1,0
-2026,2,00038174000658,Médica,Gastroenterologia,2,2,4
-2026,2,00038174000658,Médica,Geriatria,2,3,5
-2026,2,00038174000658,Médica,Ginecologia e Obstetrícia,3,5,10
-2026,2,00038174000658,Médica,Hematologia e Hemoterapia,2,3,5
-2026,2,00038174000658,Médica,Infectologia,3,3,6
-2026,2,00038174000658,Médica,Mastologia,2,1,2
-2026,2,00038174000658,Médica,Medicina de Família e Comunidade,2,12,10
-2026,2,00038174000658,Médica,Nefrologia,2,5,5
-2026,2,00038174000658,Médica,Neurofisiologia Clínica,2,2,3
-2026,2,00038174000658,Médica,Neurologia,3,4,5
-2026,2,00038174000658,Médica,Neurologia Pediátrica,2,3,5
-2026,2,00038174000658,Médica,Oftalmologia,3,2,6
-2026,2,00038174000658,Médica,Oncologia Clínica,3,2,4
-2026,2,00038174000658,Médica,Otorrinolaringologia,3,2,6
-2026,2,00038174000658,Médica,Patologia,3,2,6
-2026,2,00038174000658,Médica,Pediatria,3,10,19
-2026,2,00038174000658,Médica,Pneumologia,2,2,4
-2026,2,00038174000658,Médica,Psiquiatria,3,4,12
-2026,2,00038174000658,Médica,Radiologia e Diagnóstico por Imagem,3,5,11
-2026,2,00038174000658,Médica,Reumatologia,2,4,4
-2026,2,00038174000658,Médica,Transplante De Rim / Nefrologia,1,1,1
-2026,2,00038174000658,Médica,Transplante De Rim / Urologia,1,1,0
-2026,2,00038174000658,Médica,Urologia,3,1,2
-2026,3,13031547000104,Multiprofissional,Atenção Básica / Saúde da Família,2,,6
-2026,3,13031547000104,Multiprofissional,Atenção Hospitalar,2,,12
-2026,3,13031547000104,Multiprofissional,Atenção À Saúde Do Adulto E Idoso,2,,32
-2026,3,13031547000104,Multiprofissional,Enfermagem Obstétrica,2,,6
-2026,3,13031547000104,Multiprofissional,Física Médica,2,,2
-2026,3,13031547000104,Multiprofissional,Saúde Da Família,2,,5
-2026,3,13031547000104,Multiprofissional,Saúde Mental,2,,11
-2026,3,13031547000104,Multiprofissional,Vigilância Em Saúde,2,,5
+2026,2,38174000658,Médica,Anestesiologia,3,4,12
+2026,2,38174000658,Médica,Angiorradiologia e Cirurgia Endovascular,1,2,0
+2026,2,38174000658,Médica,Cardiologia,2,8,7
+2026,2,38174000658,Médica,Cirurgia Geral,3,3,9
+2026,2,38174000658,Médica,Cirurgia Torácica,2,1,2
+2026,2,38174000658,Médica,Cirurgia Vascular,2,2,0
+2026,2,38174000658,Médica,Cirurgia do Aparelho Digestivo,2,1,2
+2026,2,38174000658,Médica,Clínica Médica,2,15,25
+2026,2,38174000658,Médica,Clínica médica - 1 ano,1,3,0
+2026,2,38174000658,Médica,Coloproctologia,2,1,2
+2026,2,38174000658,Médica,Dermatologia,3,4,12
+2026,2,38174000658,Médica,Endocrinologia Pediátrica,2,3,6
+2026,2,38174000658,Médica,Endocrinologia e Metabologia,2,3,4
+2026,2,38174000658,Médica,Endoscopia Respiratória,1,1,0
+2026,2,38174000658,Médica,Gastroenterologia,2,2,4
+2026,2,38174000658,Médica,Geriatria,2,3,5
+2026,2,38174000658,Médica,Ginecologia e Obstetrícia,3,5,10
+2026,2,38174000658,Médica,Hematologia e Hemoterapia,2,3,5
+2026,2,38174000658,Médica,Infectologia,3,3,6
+2026,2,38174000658,Médica,Mastologia,2,1,2
+2026,2,38174000658,Médica,Medicina de Família e Comunidade,2,12,10
+2026,2,38174000658,Médica,Nefrologia,2,5,5
+2026,2,38174000658,Médica,Neurofisiologia Clínica,2,2,3
+2026,2,38174000658,Médica,Neurologia,3,4,5
+2026,2,38174000658,Médica,Neurologia Pediátrica,2,3,5
+2026,2,38174000658,Médica,Oftalmologia,3,2,6
+2026,2,38174000658,Médica,Oncologia Clínica,3,2,4
+2026,2,38174000658,Médica,Otorrinolaringologia,3,2,6
+2026,2,38174000658,Médica,Patologia,3,2,6
+2026,2,38174000658,Médica,Pediatria,3,10,19
+2026,2,38174000658,Médica,Pneumologia,2,2,4
+2026,2,38174000658,Médica,Psiquiatria,3,4,12
+2026,2,38174000658,Médica,Radiologia e Diagnóstico por Imagem,3,5,11
+2026,2,38174000658,Médica,Reumatologia,2,4,4
+2026,2,38174000658,Médica,Transplante De Rim / Nefrologia,1,1,1
+2026,2,38174000658,Médica,Transplante De Rim / Urologia,1,1,0
+2026,2,38174000658,Médica,Urologia,3,1,2
 2026,3,13031547000104,Médica,Anestesiologia,3,6,6
 2026,3,13031547000104,Médica,Cirurgia Geral,3,9,14
 2026,3,13031547000104,Médica,Cirurgia Plástica,3,2,4
@@ -116,44 +86,33 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,3,15126437003169,Médica,Clínica Médica,2,10,0
 2026,3,15126437003169,Médica,Ortopedia e Traumatologia,3,3,4
 2026,3,15126437003169,Médica,Pediatria,3,5,0
-2026,4,04378626000197,Multiprofissional,Atenção Em Terapia Intensiva,2,,5
-2026,4,04378626000197,Multiprofissional,Enfermagem Obstétrica,2,,6
-2026,4,04378626000197,Multiprofissional,Intensivismo / Medicina Intensiva,2,,5
-2026,4,04378626000197,Multiprofissional,Patologia Bucal,2,,2
-2026,4,04378626000197,Multiprofissional,Reabilitação Física,2,,5
-2026,4,04378626000197,Médica,Anestesiologia,3,6,10
-2026,4,04378626000197,Médica,Angiorradiologia e Cirurgia Endovascular,1,1,0
-2026,4,04378626000197,Médica,Cardiologia,2,4,3
-2026,4,04378626000197,Médica,Cirurgia Geral,3,5,11
-2026,4,04378626000197,Médica,Cirurgia Torácica,2,1,0
-2026,4,04378626000197,Médica,Cirurgia Vascular,2,1,1
-2026,4,04378626000197,Médica,Cirurgia do Aparelho Digestivo,2,3,0
-2026,4,04378626000197,Médica,Clínica Médica,2,10,10
-2026,4,04378626000197,Médica,Dermatologia,3,2,5
-2026,4,04378626000197,Médica,Ecocardiografia,2,1,1
-2026,4,04378626000197,Médica,Endocrinologia e Metabologia,2,2,0
-2026,4,04378626000197,Médica,Gastroenterologia,2,2,2
-2026,4,04378626000197,Médica,Geriatria,2,3,0
-2026,4,04378626000197,Médica,Ginecologia e Obstetrícia,3,7,9
-2026,4,04378626000197,Médica,Medicina Intensiva,3,6,7
-2026,4,04378626000197,Médica,Nefrologia,2,3,2
-2026,4,04378626000197,Médica,Neurocirurgia,5,2,5
-2026,4,04378626000197,Médica,Neurologia,3,2,4
-2026,4,04378626000197,Médica,Oftalmologia,3,4,4
-2026,4,04378626000197,Médica,Ortopedia e Traumatologia,3,5,10
-2026,4,04378626000197,Médica,Otorrinolaringologia,3,3,3
-2026,4,04378626000197,Médica,Patologia,3,2,1
-2026,4,04378626000197,Médica,Pediatria,3,5,10
-2026,4,04378626000197,Médica,Pneumologia,2,2,0
-2026,4,04378626000197,Médica,Psiquiatria,3,3,0
-2026,4,04378626000197,Médica,Reumatologia,2,2,0
-2026,4,04378626000197,Médica,Urologia,3,3,2
-2026,5,06517387000134,Multiprofissional,Anestesiologia Veterinária,2,,2
-2026,5,06517387000134,Multiprofissional,Atenção Em Alta Complexidade,2,,15
-2026,5,06517387000134,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,3
-2026,5,06517387000134,Multiprofissional,Enfermagem Obstétrica,2,,7
-2026,5,06517387000134,Multiprofissional,Medicina De Animais De Companhia,2,,19
-2026,5,06517387000134,Multiprofissional,Reprodução Animal,2,,2
+2026,4,4378626000197,Médica,Anestesiologia,3,6,10
+2026,4,4378626000197,Médica,Angiorradiologia e Cirurgia Endovascular,1,1,0
+2026,4,4378626000197,Médica,Cardiologia,2,4,3
+2026,4,4378626000197,Médica,Cirurgia Geral,3,5,11
+2026,4,4378626000197,Médica,Cirurgia Torácica,2,1,0
+2026,4,4378626000197,Médica,Cirurgia Vascular,2,1,1
+2026,4,4378626000197,Médica,Cirurgia do Aparelho Digestivo,2,3,0
+2026,4,4378626000197,Médica,Clínica Médica,2,10,10
+2026,4,4378626000197,Médica,Dermatologia,3,2,5
+2026,4,4378626000197,Médica,Ecocardiografia,2,1,1
+2026,4,4378626000197,Médica,Endocrinologia e Metabologia,2,2,0
+2026,4,4378626000197,Médica,Gastroenterologia,2,2,2
+2026,4,4378626000197,Médica,Geriatria,2,3,0
+2026,4,4378626000197,Médica,Ginecologia e Obstetrícia,3,7,9
+2026,4,4378626000197,Médica,Medicina Intensiva,3,6,7
+2026,4,4378626000197,Médica,Nefrologia,2,3,2
+2026,4,4378626000197,Médica,Neurocirurgia,5,2,5
+2026,4,4378626000197,Médica,Neurologia,3,2,4
+2026,4,4378626000197,Médica,Oftalmologia,3,4,4
+2026,4,4378626000197,Médica,Ortopedia e Traumatologia,3,5,10
+2026,4,4378626000197,Médica,Otorrinolaringologia,3,3,3
+2026,4,4378626000197,Médica,Patologia,3,2,1
+2026,4,4378626000197,Médica,Pediatria,3,5,10
+2026,4,4378626000197,Médica,Pneumologia,2,2,0
+2026,4,4378626000197,Médica,Psiquiatria,3,3,0
+2026,4,4378626000197,Médica,Reumatologia,2,2,0
+2026,4,4378626000197,Médica,Urologia,3,3,2
 2026,5,15126437000224,Médica,Anestesiologia,3,2,4
 2026,5,15126437000224,Médica,Cardiologia,2,4,4
 2026,5,15126437000224,Médica,Cirurgia Cardiovascular,5,4,0
@@ -191,14 +150,11 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,7,45358058000140,Médica,Medicina de Família e Comunidade,2,2,2
 2026,7,45358058000140,Médica,Pediatria,3,4,8
 2026,7,45358058000140,Médica,Psiquiatria,3,4,4
-2026,8,25944455000196,Multiprofissional,Clínica Médica E Cirúrgica,2,,16
 2026,8,25944455000196,Médica,Anestesiologia,3,2,0
 2026,8,25944455000196,Médica,Clínica Médica,2,6,6
 2026,8,25944455000196,Médica,Ginecologia e Obstetrícia,3,2,4
 2026,8,25944455000196,Médica,Medicina de Família e Comunidade,2,4,2
 2026,8,25944455000196,Médica,Pediatria,3,4,8
-2026,12,94877586000110,Multiprofissional,Atenção Básica / Saúde da Família,2,,4
-2026,12,94877586000110,Multiprofissional,Saúde Do Adulto E Do Idoso Com Ênfase Em Atenção Cardiovascular,2,,6
 2026,12,94877586000110,Médica,Anestesiologia,3,3,6
 2026,12,94877586000110,Médica,Cirurgia Geral,3,3,7
 2026,12,94877586000110,Médica,Clínica Médica,2,10,8
@@ -208,22 +164,6 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,12,94877586000110,Médica,Neonatologia,2,2,1
 2026,12,94877586000110,Médica,Ortopedia e Traumatologia,3,4,5
 2026,12,94877586000110,Médica,Pediatria,3,5,10
-2026,17,25648387000118,Multiprofissional,Atenção Ao Câncer,2,,8
-2026,17,25648387000118,Multiprofissional,Atenção Integral No Sistema Público De Saúde - Necessidades Especiais,2,,4
-2026,17,25648387000118,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,6
-2026,17,25648387000118,Multiprofissional,Clínica Cirúrgica De Animais De Companhia,2,,3
-2026,17,25648387000118,Multiprofissional,Clínica Médica De Animais De Companhia,2,,5
-2026,17,25648387000118,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,2
-2026,17,25648387000118,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,3
-2026,17,25648387000118,Multiprofissional,Intensivismo / Medicina Intensiva,2,,11
-2026,17,25648387000118,Multiprofissional,Medicina De Animais Silvestres,2,,2
-2026,17,25648387000118,Multiprofissional,Medicina Veterinária Preventiva,2,,2
-2026,17,25648387000118,Multiprofissional,Nutrição Clínica,2,,5
-2026,17,25648387000118,Multiprofissional,Patologia Animal,2,,2
-2026,17,25648387000118,Multiprofissional,Patologia Clínica Veterinária,2,,2
-2026,17,25648387000118,Multiprofissional,Saúde Coletiva,2,,6
-2026,17,25648387000118,Multiprofissional,Saúde Da Criança,2,,6
-2026,17,25648387000118,Multiprofissional,Saúde Mental,2,,3
 2026,17,25648387000118,Médica,Alergia e Imunologia Pediátrica,2,2,2
 2026,17,25648387000118,Médica,Anestesiologia,3,5,10
 2026,17,25648387000118,Médica,Cardiologia,2,6,5
@@ -273,65 +213,52 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,17,25648387000118,Médica,Reumatologia,2,2,3
 2026,17,25648387000118,Médica,Reumatologia Pediátrica,2,1,0
 2026,17,25648387000118,Médica,Urologia,3,2,4
-2026,107,21186804000105,Multiprofissional,Atenção Básica / Saúde da Família,2,,7
-2026,107,21186804000105,Multiprofissional,Saúde Da Criança E Do Adolescente,2,,5
 2026,107,21186804000105,Médica,Clínica Médica,2,4,4
 2026,107,21186804000105,Médica,Medicina de Família e Comunidade,2,7,6
 2026,107,21186804000105,Médica,Pediatria,3,2,0
-2026,548,06279103000119,Multiprofissional,Atenção Cardiovascular,2,,5
-2026,548,06279103000119,Multiprofissional,Atenção À Saúde Renal,2,,11
-2026,548,06279103000119,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,4
-2026,548,06279103000119,Multiprofissional,Clínica Médica E Cirúrgica,2,,18
-2026,548,06279103000119,Multiprofissional,Intensivismo / Medicina Intensiva,2,,7
-2026,548,06279103000119,Multiprofissional,Neonatologia,2,,8
-2026,548,06279103000119,Multiprofissional,Saúde Da Criança,2,,13
-2026,548,06279103000119,Multiprofissional,Saúde Da Mulher,2,,8
-2026,548,06279103000119,Médica,Anestesiologia,3,2,0
-2026,548,06279103000119,Médica,Coloproctologia,2,1,0
-2026,548,06279103000119,Médica,Ginecologia e Obstetrícia,3,5,0
-2026,548,06279103000119,Médica,Ortopedia e Traumatologia,3,2,0
-2026,548,06279103000208,Médica,Anestesiologia,3,6,10
-2026,548,06279103000208,Médica,Angiorradiologia e Cirurgia Endovascular,1,1,0
-2026,548,06279103000208,Médica,Cardiologia,2,4,5
-2026,548,06279103000208,Médica,Cirurgia Bariátrica,2,2,0
-2026,548,06279103000208,Médica,Cirurgia Cardiovascular,5,2,0
-2026,548,06279103000208,Médica,Cirurgia Geral,3,9,19
-2026,548,06279103000208,Médica,Cirurgia Pediátrica,3,1,0
-2026,548,06279103000208,Médica,Cirurgia Vascular,2,1,1
-2026,548,06279103000208,Médica,Cirurgia do Aparelho Digestivo,2,2,2
-2026,548,06279103000208,Médica,Clínica Médica,2,15,13
-2026,548,06279103000208,Médica,Coloproctologia,2,1,1
-2026,548,06279103000208,Médica,Ecocardiografia,2,2,2
-2026,548,06279103000208,Médica,Endocrinologia Pediátrica,2,1,0
-2026,548,06279103000208,Médica,Endocrinologia e Metabologia,2,4,5
-2026,548,06279103000208,Médica,Endocrinologia e metabologia - 1 ano,1,1,0
-2026,548,06279103000208,Médica,Endoscopia Digestiva,1,1,0
-2026,548,06279103000208,Médica,Endoscopia Ginecológica,1,1,0
-2026,548,06279103000208,Médica,Gastroenterologia,2,3,3
-2026,548,06279103000208,Médica,Geriatria,2,3,3
-2026,548,06279103000208,Médica,Ginecologia e Obstetrícia,3,10,22
-2026,548,06279103000208,Médica,Hemodinâmica e Cardiologia Intervencionista,2,1,0
-2026,548,06279103000208,Médica,Infectologia Pediátrica,2,1,0
-2026,548,06279103000208,Médica,Mastologia,2,1,0
-2026,548,06279103000208,Médica,Medicina Intensiva,3,5,8
-2026,548,06279103000208,Médica,Medicina Intensiva Pediátrica,2,3,1
-2026,548,06279103000208,Médica,Nefrologia,2,3,2
-2026,548,06279103000208,Médica,Nefrologia Pediátrica,2,1,0
-2026,548,06279103000208,Médica,Neonatologia,2,5,2
-2026,548,06279103000208,Médica,Neurocirurgia,5,1,0
-2026,548,06279103000208,Médica,Neurologia,3,1,0
-2026,548,06279103000208,Médica,Neurologia Pediátrica,2,1,0
-2026,548,06279103000208,Médica,Oftalmologia,3,5,6
-2026,548,06279103000208,Médica,Ortopedia e Traumatologia,3,4,8
-2026,548,06279103000208,Médica,Patologia,3,4,2
-2026,548,06279103000208,Médica,Pediatria,3,15,29
-2026,548,06279103000208,Médica,Pneumologia,2,2,0
-2026,548,06279103000208,Médica,Radiologia e Diagnóstico por Imagem,3,8,6
-2026,548,06279103000208,Médica,Ultrassonografia em Ginecologia e Obstetrícia,1,2,0
-2026,548,06279103000208,Médica,Urologia,3,2,3
-2026,549,04071106000137,Multiprofissional,Atenção Básica / Saúde da Família,2,,8
-2026,549,04071106000137,Multiprofissional,Enfermagem Obstétrica,2,,6
-2026,549,04071106000137,Multiprofissional,Intensivismo / Medicina Intensiva,2,,7
+2026,548,6279103000119,Médica,Anestesiologia,3,2,0
+2026,548,6279103000119,Médica,Coloproctologia,2,1,0
+2026,548,6279103000119,Médica,Ginecologia e Obstetrícia,3,5,0
+2026,548,6279103000119,Médica,Ortopedia e Traumatologia,3,2,0
+2026,548,6279103000208,Médica,Anestesiologia,3,6,10
+2026,548,6279103000208,Médica,Angiorradiologia e Cirurgia Endovascular,1,1,0
+2026,548,6279103000208,Médica,Cardiologia,2,4,5
+2026,548,6279103000208,Médica,Cirurgia Bariátrica,2,2,0
+2026,548,6279103000208,Médica,Cirurgia Cardiovascular,5,2,0
+2026,548,6279103000208,Médica,Cirurgia Geral,3,9,19
+2026,548,6279103000208,Médica,Cirurgia Pediátrica,3,1,0
+2026,548,6279103000208,Médica,Cirurgia Vascular,2,1,1
+2026,548,6279103000208,Médica,Cirurgia do Aparelho Digestivo,2,2,2
+2026,548,6279103000208,Médica,Clínica Médica,2,15,13
+2026,548,6279103000208,Médica,Coloproctologia,2,1,1
+2026,548,6279103000208,Médica,Ecocardiografia,2,2,2
+2026,548,6279103000208,Médica,Endocrinologia Pediátrica,2,1,0
+2026,548,6279103000208,Médica,Endocrinologia e Metabologia,2,4,5
+2026,548,6279103000208,Médica,Endocrinologia e metabologia - 1 ano,1,1,0
+2026,548,6279103000208,Médica,Endoscopia Digestiva,1,1,0
+2026,548,6279103000208,Médica,Endoscopia Ginecológica,1,1,0
+2026,548,6279103000208,Médica,Gastroenterologia,2,3,3
+2026,548,6279103000208,Médica,Geriatria,2,3,3
+2026,548,6279103000208,Médica,Ginecologia e Obstetrícia,3,10,22
+2026,548,6279103000208,Médica,Hemodinâmica e Cardiologia Intervencionista,2,1,0
+2026,548,6279103000208,Médica,Infectologia Pediátrica,2,1,0
+2026,548,6279103000208,Médica,Mastologia,2,1,0
+2026,548,6279103000208,Médica,Medicina Intensiva,3,5,8
+2026,548,6279103000208,Médica,Medicina Intensiva Pediátrica,2,3,1
+2026,548,6279103000208,Médica,Nefrologia,2,3,2
+2026,548,6279103000208,Médica,Nefrologia Pediátrica,2,1,0
+2026,548,6279103000208,Médica,Neonatologia,2,5,2
+2026,548,6279103000208,Médica,Neurocirurgia,5,1,0
+2026,548,6279103000208,Médica,Neurologia,3,1,0
+2026,548,6279103000208,Médica,Neurologia Pediátrica,2,1,0
+2026,548,6279103000208,Médica,Oftalmologia,3,5,6
+2026,548,6279103000208,Médica,Ortopedia e Traumatologia,3,4,8
+2026,548,6279103000208,Médica,Patologia,3,4,2
+2026,548,6279103000208,Médica,Pediatria,3,15,29
+2026,548,6279103000208,Médica,Pneumologia,2,2,0
+2026,548,6279103000208,Médica,Radiologia e Diagnóstico por Imagem,3,8,6
+2026,548,6279103000208,Médica,Ultrassonografia em Ginecologia e Obstetrícia,1,2,0
+2026,548,6279103000208,Médica,Urologia,3,2,3
 2026,549,63602940000170,Médica,Anestesiologia,3,2,5
 2026,549,63602940000170,Médica,Cardiologia,2,3,0
 2026,549,63602940000170,Médica,Cirurgia Geral,3,6,10
@@ -346,31 +273,10 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,549,63602940000170,Médica,Ortopedia e Traumatologia,3,3,4
 2026,549,63602940000170,Médica,Pediatria,3,7,16
 2026,549,63602940000170,Médica,Radioterapia,4,1,0
-2026,569,34621748000123,Multiprofissional,Atenção Ao Câncer,2,,17
-2026,569,34621748000123,Multiprofissional,Atenção Integral No Sistema Público De Saúde,2,,10
-2026,569,34621748000123,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,5
-2026,569,34621748000123,Multiprofissional,Clínica De Grandes Animais,2,,3
-2026,569,34621748000123,Multiprofissional,Clínica Médica E Cirúrgica De Animais Silvestres,2,,5
-2026,569,34621748000123,Multiprofissional,Clínica Médica E Cirúrgica De Pequenos Animais,2,,3
-2026,569,34621748000123,Multiprofissional,Enfermagem Obstétrica,2,,10
-2026,569,34621748000123,Multiprofissional,Intensivismo / Medicina Intensiva,2,,10
-2026,569,34621748000123,Multiprofissional,Patologia Animal,2,,4
-2026,569,34621748000123,Multiprofissional,Patologia Bucal,2,,10
-2026,569,34621748000123,Multiprofissional,Saúde Coletiva,2,,6
-2026,569,34621748000123,Multiprofissional,Saúde Do Idoso,2,,15
-2026,569,34621748000123,Multiprofissional,Saúde Materno Infantil,2,,23
 2026,569,34621748000123,Médica,Ginecologia e Obstetrícia,3,6,13
 2026,569,34621748000123,Médica,Oftalmologia,3,4,8
 2026,569,34621748000123,Médica,Otorrinolaringologia,3,4,7
 2026,569,34621748000123,Médica,Pediatria,3,8,16
-2026,570,24365710000183,Multiprofissional,Atenção Básica / Saúde da Família,2,,31
-2026,570,24365710000183,Multiprofissional,Atenção Cardiovascular,2,,7
-2026,570,24365710000183,Multiprofissional,Atenção À Saúde Da Mulher E Da Criança,2,,13
-2026,570,24365710000183,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,6
-2026,570,24365710000183,Multiprofissional,Intensivismo / Medicina Intensiva,2,,12
-2026,570,24365710000183,Multiprofissional,Neonatologia,2,,14
-2026,570,24365710000183,Multiprofissional,Saúde Da Criança,2,,9
-2026,570,24365710000183,Multiprofissional,Saúde Materno Infantil,2,,11
 2026,570,24365710000183,Médica,Cirurgia Geral,3,3,6
 2026,570,24365710000183,Médica,Clínica Médica,2,3,3
 2026,570,24365710000183,Médica,Medicina de Família e Comunidade,2,24,10
@@ -411,25 +317,6 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,570,24365710001406,Médica,Ginecologia e Obstetrícia,3,12,16
 2026,570,24365710001406,Médica,Mastologia,2,1,0
 2026,570,24365710001406,Médica,Neonatologia,2,5,3
-2026,571,75095679000149,Multiprofissional,Anestesiologia Veterinária,2,,1
-2026,571,75095679000149,Multiprofissional,Atenção Básica / Saúde da Família,2,,16
-2026,571,75095679000149,Multiprofissional,Atenção Cardiovascular,2,,7
-2026,571,75095679000149,Multiprofissional,Atenção À Saúde Da Criança E Do Adolescente,2,,8
-2026,571,75095679000149,Multiprofissional,Atenção À Saúde Do Adulto E Idoso,2,,11
-2026,571,75095679000149,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,4
-2026,571,75095679000149,Multiprofissional,Clínica Cirúrgica De Pequenos Animais,2,,3
-2026,571,75095679000149,Multiprofissional,Clínica Médica De Pequenos Animais,2,,3
-2026,571,75095679000149,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,1
-2026,571,75095679000149,Multiprofissional,Diagnóstico Por Imagem,2,,2
-2026,571,75095679000149,Multiprofissional,Inspeção E Tecnologia De Produtos De Origem Animal,2,,1
-2026,571,75095679000149,Multiprofissional,Laboratório De Anatomia Patológica,2,,1
-2026,571,75095679000149,Multiprofissional,Medicina De Animais De Companhia,2,,26
-2026,571,75095679000149,Multiprofissional,Medicina De Animais Silvestres,2,,2
-2026,571,75095679000149,Multiprofissional,Medicina Veterinária Preventiva,2,,1
-2026,571,75095679000149,Multiprofissional,Onco-Hematologia,2,,14
-2026,571,75095679000149,Multiprofissional,Patologia Clínica Veterinária,2,,1
-2026,571,75095679000149,Multiprofissional,Saúde Da Mulher,2,,4
-2026,571,75095679000149,Multiprofissional,Urgência E Emergência,2,,11
 2026,571,75095679000149,Médica,Alergia e Imunologia Pediátrica,2,2,2
 2026,571,75095679000149,Médica,Anestesiologia,3,5,8
 2026,571,75095679000149,Médica,Angiorradiologia e Cirurgia Endovascular,1,1,0
@@ -535,21 +422,6 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,572,28523215000106,Médica,Reumatologia,2,2,2
 2026,572,28523215000106,Médica,Transplante De Córnea / Oftalmologia,1,1,0
 2026,572,28523215000106,Médica,Urologia,3,2,4
-2026,572,28523215003393,Multiprofissional,Anestesiologia Veterinária,2,,2
-2026,572,28523215003393,Multiprofissional,Atenção Em Oncologia - Hematologia,2,,8
-2026,572,28523215003393,Multiprofissional,"Atenção À Saúde Da Mulher, Da Criança E Do Adolescente",2,,5
-2026,572,28523215003393,Multiprofissional,Clínica Cirúrgica De Animais De Companhia,2,,3
-2026,572,28523215003393,Multiprofissional,Clínica Médica De Pequenos Animais,2,,6
-2026,572,28523215003393,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,2
-2026,572,28523215003393,Multiprofissional,Enfermagem Obstétrica,2,,24
-2026,572,28523215003393,Multiprofissional,Intensivismo / Medicina Intensiva,2,,3
-2026,572,28523215003393,Multiprofissional,Patologia Animal,2,,6
-2026,572,28523215003393,Multiprofissional,Patologia Clínica Veterinária,2,,2
-2026,572,28523215003393,Multiprofissional,Saúde Do Idoso,2,,4
-2026,573,32479123000143,Multiprofissional,Clínica Cirúrgica De Animais De Companhia,2,,2
-2026,573,32479123000143,Multiprofissional,Clínica Médica De Animais De Companhia,2,,1
-2026,573,32479123000143,Multiprofissional,Patologia Clínica Veterinária,2,,1
-2026,573,32479123000143,Multiprofissional,Saúde Da Criança,2,,14
 2026,573,32479123000143,Médica,Anestesiologia,3,3,6
 2026,573,32479123000143,Médica,Cardiologia,2,2,2
 2026,573,32479123000143,Médica,Cirurgia Geral,3,8,16
@@ -579,38 +451,6 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,573,32479123000143,Médica,Transplante De Fígado / Cirurgia Do Aparelho Digestivo,1,1,0
 2026,573,32479123000143,Médica,Ultrassonografia em Ginecologia e Obstetrícia,1,1,0
 2026,573,32479123000143,Médica,Urologia,3,3,5
-2026,574,29427465000105,Multiprofissional,Anestesiologia E Medicina De Emergência Veterinária,2,,3
-2026,574,29427465000105,Multiprofissional,Cardiologia e Doenças Respiratórias de Animais de Companhia,2,,2
-2026,574,29427465000105,Multiprofissional,Clínica Cirúrgica De Animais De Companhia,2,,2
-2026,574,29427465000105,Multiprofissional,Clínica Médica De Animais De Companhia,2,,2
-2026,574,29427465000105,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,2
-2026,574,29427465000105,Multiprofissional,Clínica Médica dos Gatos Domésticos,2,,1
-2026,574,29427465000105,Multiprofissional,Dermatologia de Animais de Companhia,2,,1
-2026,574,29427465000105,Multiprofissional,Diagnóstico Microbiológico Veterinário,2,,2
-2026,574,29427465000105,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,2
-2026,574,29427465000105,Multiprofissional,Diagnóstico em Parasitologia Animal,2,,2
-2026,574,29427465000105,Multiprofissional,Oftalmologia de Animais de Companhia,2,,1
-2026,574,29427465000105,Multiprofissional,Oncologia de Animais de Companhia,2,,2
-2026,574,29427465000105,Multiprofissional,Patologia Animal,2,,1
-2026,574,29427465000105,Multiprofissional,Patologia Clínica Veterinária,2,,3
-2026,575,17217985000104,Multiprofissional,Anestesiologia Em Animais De Companhia,2,,2
-2026,575,17217985000104,Multiprofissional,Atenção Cardiovascular,2,,9
-2026,575,17217985000104,Multiprofissional,Atenção À Saúde Do Idoso,2,,11
-2026,575,17217985000104,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,2
-2026,575,17217985000104,Multiprofissional,Clínica Cirúrgica De Animais De Companhia,2,,5
-2026,575,17217985000104,Multiprofissional,Clínica Médica De Equídeos,2,,2
-2026,575,17217985000104,Multiprofissional,Clínica Médica De Pequenos Animais,2,,5
-2026,575,17217985000104,Multiprofissional,Clínica Médica De Ruminantes,2,,2
-2026,575,17217985000104,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,1
-2026,575,17217985000104,Multiprofissional,Diagnóstico Por Imagem De Animais De Companhia,2,,2
-2026,575,17217985000104,Multiprofissional,Enfermagem Obstétrica,2,,13
-2026,575,17217985000104,Multiprofissional,Medicina Veterinária Preventiva,2,,1
-2026,575,17217985000104,Multiprofissional,Patologia Animal,2,,2
-2026,575,17217985000104,Multiprofissional,Patologia Clínica Veterinária,2,,3
-2026,575,17217985000104,Multiprofissional,Saúde Animal Integrada A Saúde Pública,2,,3
-2026,575,17217985000104,Multiprofissional,Saúde Da Criança,2,,6
-2026,575,17217985000104,Multiprofissional,Saúde Do Adulto E Idoso,2,,9
-2026,575,17217985000104,Multiprofissional,Urgência E Emergência,2,,2
 2026,575,17217985003472,Médica,Alergia e Imunologia Pediátrica,2,2,2
 2026,575,17217985003472,Médica,Anestesiologia,3,10,20
 2026,575,17217985003472,Médica,Cardiologia,2,6,6
@@ -676,9 +516,6 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,575,17217985003472,Médica,Reumatologia,2,4,4
 2026,575,17217985003472,Médica,Ultrassonografia em Ginecologia e Obstetrícia,1,1,0
 2026,575,17217985003472,Médica,Urologia,3,3,6
-2026,576,21195755000169,Multiprofissional,Atenção Básica / Saúde da Família,2,,9
-2026,576,21195755000169,Multiprofissional,Atenção Hospitalar,2,,16
-2026,576,21195755000169,Multiprofissional,Saúde Do Adulto - Ênfase Em Doenças Crônico Degenerativas,2,,15
 2026,576,21195755000169,Médica,Anestesiologia,3,4,6
 2026,576,21195755000169,Médica,Cardiologia,2,2,2
 2026,576,21195755000169,Médica,Cirurgia Geral,3,4,9
@@ -709,7 +546,6 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,576,21195755000169,Médica,Radiologia e Diagnóstico por Imagem,3,3,4
 2026,576,21195755000169,Médica,Reumatologia,2,2,2
 2026,576,21195755000169,Médica,Urologia,3,1,2
-2026,577,24464109000148,Multiprofissional,Atenção À Saúde Do Adulto E Idoso,2,,21
 2026,577,24464109000148,Médica,Anestesiologia,3,4,8
 2026,577,24464109000148,Médica,Cirurgia Bariátrica,2,1,0
 2026,577,24464109000148,Médica,Cirurgia Geral,3,4,8
@@ -732,21 +568,6 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,577,24464109000148,Médica,Pediatria,3,5,10
 2026,577,24464109000148,Médica,Psiquiatria,3,2,5
 2026,577,24464109000148,Médica,Reumatologia,2,2,1
-2026,578,15180714000104,Multiprofissional,Anestesiologia E Medicina De Emergência Veterinária,2,,2
-2026,578,15180714000104,Multiprofissional,Cirurgia De Pequenos Animais,2,,4
-2026,578,15180714000104,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,4
-2026,578,15180714000104,Multiprofissional,Clínica De Grandes Animais,2,,2
-2026,578,15180714000104,Multiprofissional,Clínica Médica De Pequenos Animais,2,,4
-2026,578,15180714000104,Multiprofissional,Enfermagem Obstétrica,2,,10
-2026,578,15180714000104,Multiprofissional,Nutrição Clínica,2,,15
-2026,578,15180714000104,Multiprofissional,Patologia Animal,2,,2
-2026,578,15180714000104,Multiprofissional,Patologia Clínica Veterinária,2,,2
-2026,578,15180714000104,Multiprofissional,Reprodução Animal,2,,2
-2026,578,15180714000104,Multiprofissional,Saúde Coletiva,2,,12
-2026,578,15180714000104,Multiprofissional,Saúde Da Criança,2,,8
-2026,578,15180714000104,Multiprofissional,Saúde Do Adulto,2,,7
-2026,578,15180714000104,Multiprofissional,Saúde Mental Coletiva,2,,7
-2026,578,15180714000104,Multiprofissional,Urgência E Emergência,2,,10
 2026,578,15180714000104,Médica,Anestesiologia,3,8,17
 2026,578,15180714000104,Médica,Angiorradiologia e Cirurgia Endovascular,1,1,0
 2026,578,15180714000104,Médica,Cardio-oncologia - 1 ano,1,2,0
@@ -793,18 +614,6 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,578,15180714000104,Médica,Reumatologia,2,4,4
 2026,578,15180714000104,Médica,Ultrassonografia em Ginecologia e Obstetrícia,1,2,0
 2026,578,15180714000104,Médica,Urologia,3,2,4
-2026,579,24098477000110,Multiprofissional,Anestesiologia Veterinária,2,,1
-2026,579,24098477000110,Multiprofissional,Atenção À Saúde Da Criança E Do Adolescente,2,,9
-2026,579,24098477000110,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,4
-2026,579,24098477000110,Multiprofissional,Clínica Cirúrgica De Pequenos Animais,2,,1
-2026,579,24098477000110,Multiprofissional,Clínica Médica De Pequenos Animais,2,,2
-2026,579,24098477000110,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,1
-2026,579,24098477000110,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,1
-2026,579,24098477000110,Multiprofissional,Intensivismo / Medicina Intensiva,2,,12
-2026,579,24098477000110,Multiprofissional,Patologia Animal,2,,1
-2026,579,24098477000110,Multiprofissional,Patologia Clínica Veterinária,2,,2
-2026,579,24098477000110,Multiprofissional,Saúde Do Idoso,2,,14
-2026,579,24098477000110,Multiprofissional,Saúde Mental,2,,19
 2026,579,24098477000110,Médica,Anestesiologia,3,4,8
 2026,579,24098477000110,Médica,Cirurgia Geral,3,5,10
 2026,579,24098477000110,Médica,Cirurgia do Aparelho Digestivo,2,2,0
@@ -828,22 +637,6 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,579,24098477000110,Médica,Radiologia e Diagnóstico por Imagem,3,2,0
 2026,579,24098477000110,Médica,Reumatologia,2,2,2
 2026,579,24098477000705,Médica,Medicina de Família e Comunidade,2,5,0
-2026,580,24134488000108,Multiprofissional,Atenção Básica / Saúde da Família,2,,14
-2026,580,24134488000108,Multiprofissional,Atenção Clínica Especializada: Ortopedia,2,,2
-2026,580,24134488000108,Multiprofissional,Atenção À Saúde Da Mulher,2,,3
-2026,580,24134488000108,Multiprofissional,Atenção À Saúde Renal,2,,8
-2026,580,24134488000108,Multiprofissional,Cirurgia E Anestesiologia,2,,2
-2026,580,24134488000108,Multiprofissional,Clínica Cirúrgica,2,,1
-2026,580,24134488000108,Multiprofissional,Enfermagem,2,,2
-2026,580,24134488000108,Multiprofissional,Enfermagem Em Nefrologia,2,,3
-2026,580,24134488000108,Multiprofissional,Enfermagem Em Urgência E Emergência,2,,2
-2026,580,24134488000108,Multiprofissional,Intensivismo / Medicina Intensiva,2,,7
-2026,580,24134488000108,Multiprofissional,Nutrição,2,,9
-2026,580,24134488000108,Multiprofissional,Nutrição Clínica,2,,3
-2026,580,24134488000108,Multiprofissional,Nutrição Hospitalar,2,,3
-2026,580,24134488000108,Multiprofissional,Saúde Da Criança,2,,2
-2026,580,24134488000108,Multiprofissional,Saúde Da Família,2,,12
-2026,580,24134488000108,Multiprofissional,Saúde Da Mulher,2,,4
 2026,580,24134488000299,Médica,Acupuntura,2,2,2
 2026,580,24134488000299,Médica,Alergia e Imunologia,2,2,2
 2026,580,24134488000299,Médica,Alergia e Imunologia Pediátrica,2,2,2
@@ -897,15 +690,6 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,580,24134488000370,Médica,Neonatologia,2,2,0
 2026,580,24134488000370,Médica,Pediatria,3,4,4
 2026,580,24134488000370,Médica,Psiquiatria,3,3,6
-2026,581,87020517000120,Multiprofissional,Adulto Crítico,2,,8
-2026,581,87020517000120,Multiprofissional,Atenção Básica / Saúde da Família,2,,4
-2026,581,87020517000120,Multiprofissional,Atenção Cardiovascular,2,,3
-2026,581,87020517000120,Multiprofissional,Controle De Infecção Hospitalar,2,,2
-2026,581,87020517000120,Multiprofissional,Física Médica,2,,3
-2026,581,87020517000120,Multiprofissional,Onco-Hematologia,2,,3
-2026,581,87020517000120,Multiprofissional,Reabilitação Psicossocial,2,,4
-2026,581,87020517000120,Multiprofissional,Saúde Da Criança,2,,13
-2026,581,87020517000120,Multiprofissional,Saúde Mental,2,,3
 2026,581,87020517000120,Médica,Administração em Saúde,1,3,0
 2026,581,87020517000120,Médica,Anestesiologia,3,12,24
 2026,581,87020517000120,Médica,Angiorradiologia e Cirurgia Endovascular,1,2,0
@@ -997,30 +781,6 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,581,87020517000120,Médica,Transplante De Rim / Urologia,1,2,0
 2026,581,87020517000120,Médica,Transplante de medula óssea,1,2,0
 2026,581,87020517000120,Médica,Urologia,3,4,6
-2026,581,92969856000198,Multiprofissional,Anestesiologia Veterinária,2,,4
-2026,581,92969856000198,Multiprofissional,Cirurgia De Pequenos Animais,2,,5
-2026,581,92969856000198,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,4
-2026,581,92969856000198,Multiprofissional,Clínica Médica De Pequenos Animais,2,,5
-2026,581,92969856000198,Multiprofissional,Clínica Médica E Cirúrgica De Animais Silvestres,2,,1
-2026,581,92969856000198,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,2
-2026,581,92969856000198,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,3
-2026,581,92969856000198,Multiprofissional,Estomatologia,2,,5
-2026,581,92969856000198,Multiprofissional,Patologia Animal,2,,2
-2026,581,92969856000198,Multiprofissional,Patologia Clínica Veterinária,2,,2
-2026,581,92969856000198,Multiprofissional,Periodontia,2,,1
-2026,581,92969856000198,Multiprofissional,Saúde Coletiva,2,,12
-2026,582,95591764000105,Multiprofissional,Atenção Básica / Saúde da Família,2,,9
-2026,582,95591764000105,Multiprofissional,Cirurgia E Anestesiologia,2,,6
-2026,582,95591764000105,Multiprofissional,Clínica Médica De Pequenos Animais,2,,3
-2026,582,95591764000105,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,1
-2026,582,95591764000105,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,2
-2026,582,95591764000105,Multiprofissional,Medicina Veterinária Preventiva,2,,3
-2026,582,95591764000105,Multiprofissional,Onco-Hematologia,2,,7
-2026,582,95591764000105,Multiprofissional,Patologia Clínica Veterinária,2,,2
-2026,582,95591764000105,Multiprofissional,Saúde Do Adulto - Ênfase Em Doenças Crônico Degenerativas,2,,7
-2026,582,95591764000105,Multiprofissional,Saúde Materno Infantil,2,,6
-2026,582,95591764000105,Multiprofissional,Saúde Mental,2,,9
-2026,582,95591764000105,Multiprofissional,Vigilância Em Saúde,2,,8
 2026,582,95591764000105,Médica,Administração em Saúde,1,2,0
 2026,582,95591764000105,Médica,Anestesiologia,3,6,11
 2026,582,95591764000105,Médica,Cardiologia,2,3,1
@@ -1071,137 +831,111 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,582,95591764000105,Médica,Transplante de medula óssea,1,2,0
 2026,582,95591764000105,Médica,Ultrassonografia em Ginecologia e Obstetrícia,1,1,0
 2026,582,95591764000105,Médica,Urologia,3,1,2
-2026,583,07272636000131,Multiprofissional,Assistência Em Diabetes,2,,10
-2026,583,07272636000131,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,4
-2026,583,07272636000131,Multiprofissional,Enfermagem Obstétrica,2,,6
-2026,583,07272636000131,Multiprofissional,Intensivismo / Medicina Intensiva,2,,7
-2026,583,07272636000131,Multiprofissional,Onco-Hematologia,2,,4
-2026,583,07272636000131,Multiprofissional,Saúde Materno Infantil,2,,12
-2026,583,07272636000131,Multiprofissional,Saúde Mental,2,,4
-2026,583,07272636000131,Multiprofissional,Transplante,2,,13
-2026,583,07272636000131,Médica,Geriatria,2,2,0
-2026,583,07272636000131,Médica,Medicina do Sono,1,1,0
-2026,583,07272636000212,Médica,Anestesiologia,3,5,10
-2026,583,07272636000212,Médica,Cardiologia,2,2,2
-2026,583,07272636000212,Médica,Cirurgia Crânio-Maxilo-Facial,1,1,0
-2026,583,07272636000212,Médica,Cirurgia Geral,3,6,12
-2026,583,07272636000212,Médica,Cirurgia Plástica,3,2,4
-2026,583,07272636000212,Médica,Cirurgia Vascular,2,3,2
-2026,583,07272636000212,Médica,Cirurgia da Cabeça e Pescoço,2,2,2
-2026,583,07272636000212,Médica,Cirurgia do Aparelho Digestivo,2,2,2
-2026,583,07272636000212,Médica,Clínica Médica,2,20,21
-2026,583,07272636000212,Médica,Clínica médica - 1 ano,1,2,0
-2026,583,07272636000212,Médica,Coloproctologia,2,2,3
-2026,583,07272636000212,Médica,Dermatologia,3,2,4
-2026,583,07272636000212,Médica,Dor,1,2,0
-2026,583,07272636000212,Médica,Ecocardiografia,2,2,2
-2026,583,07272636000212,Médica,Ecografia Vascular com Doppler,1,2,0
-2026,583,07272636000212,Médica,Endocrinologia Pediátrica,2,2,2
-2026,583,07272636000212,Médica,Endocrinologia e Metabologia,2,4,4
-2026,583,07272636000212,Médica,Endoscopia,2,2,1
-2026,583,07272636000212,Médica,Endoscopia Digestiva,1,1,0
-2026,583,07272636000212,Médica,Endoscopia Ginecológica,1,2,0
-2026,583,07272636000212,Médica,Gastroenterologia,2,3,3
-2026,583,07272636000212,Médica,Genética Médica,3,2,0
-2026,583,07272636000212,Médica,Geriatria,2,4,2
-2026,583,07272636000212,Médica,Ginecologia e Obstetrícia,3,12,20
-2026,583,07272636000212,Médica,Hematologia e Hemoterapia,2,4,4
-2026,583,07272636000212,Médica,Infectologia,3,1,2
-2026,583,07272636000212,Médica,Mastologia,2,2,0
-2026,583,07272636000212,Médica,Medicina Fetal,1,2,0
-2026,583,07272636000212,Médica,Medicina Intensiva,3,6,5
-2026,583,07272636000212,Médica,Medicina Legal e Perícia Médica,3,3,2
-2026,583,07272636000212,Médica,Medicina Paliativa,2,4,4
-2026,583,07272636000212,Médica,Medicina de Família e Comunidade,2,7,7
-2026,583,07272636000212,Médica,Medicina do Sono,1,2,0
-2026,583,07272636000212,Médica,Nefrologia,2,4,4
-2026,583,07272636000212,Médica,Neonatologia,2,7,6
-2026,583,07272636000212,Médica,Neurofisiologia Clínica,2,2,2
-2026,583,07272636000212,Médica,Neurologia,3,4,8
-2026,583,07272636000212,Médica,Neurologia - 1 ano,1,1,0
-2026,583,07272636000212,Médica,Neurologia Pediátrica,2,1,0
-2026,583,07272636000212,Médica,Nutrição Parenteral e Enteral,1,1,0
-2026,583,07272636000212,Médica,Oftalmologia,3,2,4
-2026,583,07272636000212,Médica,Ortopedia e Traumatologia,3,3,5
-2026,583,07272636000212,Médica,Otorrinolaringologia,3,2,4
-2026,583,07272636000212,Médica,Otorrinolaringologia - 1 ano,1,1,0
-2026,583,07272636000212,Médica,Patologia,3,3,5
-2026,583,07272636000212,Médica,Pediatria,3,10,19
-2026,583,07272636000212,Médica,Pneumologia,2,2,1
-2026,583,07272636000212,Médica,Psicogeriatria,1,2,0
-2026,583,07272636000212,Médica,Psiquiatria,3,6,12
-2026,583,07272636000212,Médica,Psiquiatria Forense,1,2,0
-2026,583,07272636000212,Médica,Psiquiatria da Infância e Adolescência,1,2,0
-2026,583,07272636000212,Médica,Radiologia e Diagnóstico por Imagem,3,4,6
-2026,583,07272636000212,Médica,Reumatologia,2,2,2
-2026,583,07272636000212,Médica,Transplante De Fígado / Cirurgia Do Aparelho Digestivo,1,1,0
-2026,583,07272636000212,Médica,Transplante de Medula Óssea,1,1,0
-2026,583,07272636000212,Médica,Transplante de medula óssea,1,2,0
-2026,583,07272636000212,Médica,Urologia,3,2,4
-2026,584,01567601000224,Multiprofissional,Anestesiologia E Medicina De Emergência Veterinária,2,,2
-2026,584,01567601000224,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,4
-2026,584,01567601000224,Multiprofissional,Clínica E Cirurgia De Pequenos Animais,2,,4
-2026,584,01567601000224,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,2
-2026,584,01567601000224,Multiprofissional,Diagnóstico Por Imagem,2,,2
-2026,584,01567601000224,Multiprofissional,Hematologia,2,,8
-2026,584,01567601000224,Multiprofissional,Intensivismo / Medicina Intensiva,2,,6
-2026,584,01567601000224,Multiprofissional,Patologia Animal,2,,1
-2026,584,01567601000224,Multiprofissional,Patologia Clínica Veterinária,2,,1
-2026,584,01567601000224,Multiprofissional,Saúde Animal Integrada A Saúde Pública,2,,1
-2026,584,01567601000224,Multiprofissional,Saúde Materno Infantil,2,,5
-2026,584,01567601000224,Multiprofissional,Toxicologia Veterinária,2,,1
-2026,584,01567601000224,Multiprofissional,Urgência E Emergência,2,,7
-2026,584,01567601000224,Médica,Anestesiologia,3,5,12
-2026,584,01567601000224,Médica,Cardiologia,2,3,3
-2026,584,01567601000224,Médica,Cirurgia Geral,3,3,6
-2026,584,01567601000224,Médica,Cirurgia Plástica,3,1,2
-2026,584,01567601000224,Médica,Cirurgia Vascular,2,2,2
-2026,584,01567601000224,Médica,Cirurgia da Mão,2,1,1
-2026,584,01567601000224,Médica,Cirurgia do Aparelho Digestivo,2,2,1
-2026,584,01567601000224,Médica,Clínica Médica,2,12,12
-2026,584,01567601000224,Médica,Coloproctologia,2,2,2
-2026,584,01567601000224,Médica,Dermatologia,3,4,8
-2026,584,01567601000224,Médica,Dor,1,2,0
-2026,584,01567601000224,Médica,Ecocardiografia,2,1,0
-2026,584,01567601000224,Médica,Endocrinologia e Metabologia,2,2,2
-2026,584,01567601000224,Médica,Gastroenterologia,2,2,2
-2026,584,01567601000224,Médica,Gastroenterologia Pediátrica,2,2,0
-2026,584,01567601000224,Médica,Genética Médica,3,1,0
-2026,584,01567601000224,Médica,Ginecologia e Obstetrícia,3,6,12
-2026,584,01567601000224,Médica,Hematologia e Hemoterapia,2,2,2
-2026,584,01567601000224,Médica,Homeopatia,2,2,0
-2026,584,01567601000224,Médica,Infectologia,3,2,4
-2026,584,01567601000224,Médica,Mastologia,2,2,2
-2026,584,01567601000224,Médica,Medicina Fetal,1,2,0
-2026,584,01567601000224,Médica,Medicina Intensiva,3,3,6
-2026,584,01567601000224,Médica,Medicina Intensiva Pediátrica,2,2,0
-2026,584,01567601000224,Médica,Medicina de Emergência,3,2,0
-2026,584,01567601000224,Médica,Medicina do Adolescente,1,2,0
-2026,584,01567601000224,Médica,Nefrologia,2,3,3
-2026,584,01567601000224,Médica,Nefrologia Pediátrica,2,1,0
-2026,584,01567601000224,Médica,Neonatologia,2,2,1
-2026,584,01567601000224,Médica,Neurocirurgia,5,2,8
-2026,584,01567601000224,Médica,Neurologia,3,2,4
-2026,584,01567601000224,Médica,Neurologia - 1 ano,1,2,0
-2026,584,01567601000224,Médica,Oftalmologia,3,6,12
-2026,584,01567601000224,Médica,Oncologia Clínica,3,1,2
-2026,584,01567601000224,Médica,Ortopedia e Traumatologia,3,4,7
-2026,584,01567601000224,Médica,Otorrinolaringologia,3,2,4
-2026,584,01567601000224,Médica,Patologia,3,2,4
-2026,584,01567601000224,Médica,Pediatria,3,9,19
-2026,584,01567601000224,Médica,Pneumologia,2,2,2
-2026,584,01567601000224,Médica,Pneumologia Pediátrica,2,2,2
-2026,584,01567601000224,Médica,Psiquiatria,3,2,4
-2026,584,01567601000224,Médica,Radiologia e Diagnóstico por Imagem,3,4,8
-2026,584,01567601000224,Médica,Reprodução Assistida,1,2,0
-2026,584,01567601000224,Médica,Reumatologia,2,2,2
-2026,584,01567601000224,Médica,Ultrassonografia em Ginecologia e Obstetrícia,1,2,0
-2026,584,01567601000224,Médica,Urologia,3,1,2
-2026,585,83899526000182,Multiprofissional,Atenção Básica / Saúde da Família,2,,9
-2026,585,83899526000182,Multiprofissional,Atenção Em Alta Complexidade,2,,22
-2026,585,83899526000182,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,2
-2026,585,83899526000182,Multiprofissional,Saúde Materno Infantil,2,,6
-2026,585,83899526000182,Multiprofissional,Urgência E Emergência,2,,6
+2026,583,7272636000131,Médica,Geriatria,2,2,0
+2026,583,7272636000131,Médica,Medicina do Sono,1,1,0
+2026,583,7272636000212,Médica,Anestesiologia,3,5,10
+2026,583,7272636000212,Médica,Cardiologia,2,2,2
+2026,583,7272636000212,Médica,Cirurgia Crânio-Maxilo-Facial,1,1,0
+2026,583,7272636000212,Médica,Cirurgia Geral,3,6,12
+2026,583,7272636000212,Médica,Cirurgia Plástica,3,2,4
+2026,583,7272636000212,Médica,Cirurgia Vascular,2,3,2
+2026,583,7272636000212,Médica,Cirurgia da Cabeça e Pescoço,2,2,2
+2026,583,7272636000212,Médica,Cirurgia do Aparelho Digestivo,2,2,2
+2026,583,7272636000212,Médica,Clínica Médica,2,20,21
+2026,583,7272636000212,Médica,Clínica médica - 1 ano,1,2,0
+2026,583,7272636000212,Médica,Coloproctologia,2,2,3
+2026,583,7272636000212,Médica,Dermatologia,3,2,4
+2026,583,7272636000212,Médica,Dor,1,2,0
+2026,583,7272636000212,Médica,Ecocardiografia,2,2,2
+2026,583,7272636000212,Médica,Ecografia Vascular com Doppler,1,2,0
+2026,583,7272636000212,Médica,Endocrinologia Pediátrica,2,2,2
+2026,583,7272636000212,Médica,Endocrinologia e Metabologia,2,4,4
+2026,583,7272636000212,Médica,Endoscopia,2,2,1
+2026,583,7272636000212,Médica,Endoscopia Digestiva,1,1,0
+2026,583,7272636000212,Médica,Endoscopia Ginecológica,1,2,0
+2026,583,7272636000212,Médica,Gastroenterologia,2,3,3
+2026,583,7272636000212,Médica,Genética Médica,3,2,0
+2026,583,7272636000212,Médica,Geriatria,2,4,2
+2026,583,7272636000212,Médica,Ginecologia e Obstetrícia,3,12,20
+2026,583,7272636000212,Médica,Hematologia e Hemoterapia,2,4,4
+2026,583,7272636000212,Médica,Infectologia,3,1,2
+2026,583,7272636000212,Médica,Mastologia,2,2,0
+2026,583,7272636000212,Médica,Medicina Fetal,1,2,0
+2026,583,7272636000212,Médica,Medicina Intensiva,3,6,5
+2026,583,7272636000212,Médica,Medicina Legal e Perícia Médica,3,3,2
+2026,583,7272636000212,Médica,Medicina Paliativa,2,4,4
+2026,583,7272636000212,Médica,Medicina de Família e Comunidade,2,7,7
+2026,583,7272636000212,Médica,Medicina do Sono,1,2,0
+2026,583,7272636000212,Médica,Nefrologia,2,4,4
+2026,583,7272636000212,Médica,Neonatologia,2,7,6
+2026,583,7272636000212,Médica,Neurofisiologia Clínica,2,2,2
+2026,583,7272636000212,Médica,Neurologia,3,4,8
+2026,583,7272636000212,Médica,Neurologia - 1 ano,1,1,0
+2026,583,7272636000212,Médica,Neurologia Pediátrica,2,1,0
+2026,583,7272636000212,Médica,Nutrição Parenteral e Enteral,1,1,0
+2026,583,7272636000212,Médica,Oftalmologia,3,2,4
+2026,583,7272636000212,Médica,Ortopedia e Traumatologia,3,3,5
+2026,583,7272636000212,Médica,Otorrinolaringologia,3,2,4
+2026,583,7272636000212,Médica,Otorrinolaringologia - 1 ano,1,1,0
+2026,583,7272636000212,Médica,Patologia,3,3,5
+2026,583,7272636000212,Médica,Pediatria,3,10,19
+2026,583,7272636000212,Médica,Pneumologia,2,2,1
+2026,583,7272636000212,Médica,Psicogeriatria,1,2,0
+2026,583,7272636000212,Médica,Psiquiatria,3,6,12
+2026,583,7272636000212,Médica,Psiquiatria Forense,1,2,0
+2026,583,7272636000212,Médica,Psiquiatria da Infância e Adolescência,1,2,0
+2026,583,7272636000212,Médica,Radiologia e Diagnóstico por Imagem,3,4,6
+2026,583,7272636000212,Médica,Reumatologia,2,2,2
+2026,583,7272636000212,Médica,Transplante De Fígado / Cirurgia Do Aparelho Digestivo,1,1,0
+2026,583,7272636000212,Médica,Transplante de Medula Óssea,1,1,0
+2026,583,7272636000212,Médica,Transplante de medula óssea,1,2,0
+2026,583,7272636000212,Médica,Urologia,3,2,4
+2026,584,1567601000224,Médica,Anestesiologia,3,5,12
+2026,584,1567601000224,Médica,Cardiologia,2,3,3
+2026,584,1567601000224,Médica,Cirurgia Geral,3,3,6
+2026,584,1567601000224,Médica,Cirurgia Plástica,3,1,2
+2026,584,1567601000224,Médica,Cirurgia Vascular,2,2,2
+2026,584,1567601000224,Médica,Cirurgia da Mão,2,1,1
+2026,584,1567601000224,Médica,Cirurgia do Aparelho Digestivo,2,2,1
+2026,584,1567601000224,Médica,Clínica Médica,2,12,12
+2026,584,1567601000224,Médica,Coloproctologia,2,2,2
+2026,584,1567601000224,Médica,Dermatologia,3,4,8
+2026,584,1567601000224,Médica,Dor,1,2,0
+2026,584,1567601000224,Médica,Ecocardiografia,2,1,0
+2026,584,1567601000224,Médica,Endocrinologia e Metabologia,2,2,2
+2026,584,1567601000224,Médica,Gastroenterologia,2,2,2
+2026,584,1567601000224,Médica,Gastroenterologia Pediátrica,2,2,0
+2026,584,1567601000224,Médica,Genética Médica,3,1,0
+2026,584,1567601000224,Médica,Ginecologia e Obstetrícia,3,6,12
+2026,584,1567601000224,Médica,Hematologia e Hemoterapia,2,2,2
+2026,584,1567601000224,Médica,Homeopatia,2,2,0
+2026,584,1567601000224,Médica,Infectologia,3,2,4
+2026,584,1567601000224,Médica,Mastologia,2,2,2
+2026,584,1567601000224,Médica,Medicina Fetal,1,2,0
+2026,584,1567601000224,Médica,Medicina Intensiva,3,3,6
+2026,584,1567601000224,Médica,Medicina Intensiva Pediátrica,2,2,0
+2026,584,1567601000224,Médica,Medicina de Emergência,3,2,0
+2026,584,1567601000224,Médica,Medicina do Adolescente,1,2,0
+2026,584,1567601000224,Médica,Nefrologia,2,3,3
+2026,584,1567601000224,Médica,Nefrologia Pediátrica,2,1,0
+2026,584,1567601000224,Médica,Neonatologia,2,2,1
+2026,584,1567601000224,Médica,Neurocirurgia,5,2,8
+2026,584,1567601000224,Médica,Neurologia,3,2,4
+2026,584,1567601000224,Médica,Neurologia - 1 ano,1,2,0
+2026,584,1567601000224,Médica,Oftalmologia,3,6,12
+2026,584,1567601000224,Médica,Oncologia Clínica,3,1,2
+2026,584,1567601000224,Médica,Ortopedia e Traumatologia,3,4,7
+2026,584,1567601000224,Médica,Otorrinolaringologia,3,2,4
+2026,584,1567601000224,Médica,Patologia,3,2,4
+2026,584,1567601000224,Médica,Pediatria,3,9,19
+2026,584,1567601000224,Médica,Pneumologia,2,2,2
+2026,584,1567601000224,Médica,Pneumologia Pediátrica,2,2,2
+2026,584,1567601000224,Médica,Psiquiatria,3,2,4
+2026,584,1567601000224,Médica,Radiologia e Diagnóstico por Imagem,3,4,8
+2026,584,1567601000224,Médica,Reprodução Assistida,1,2,0
+2026,584,1567601000224,Médica,Reumatologia,2,2,2
+2026,584,1567601000224,Médica,Ultrassonografia em Ginecologia e Obstetrícia,1,2,0
+2026,584,1567601000224,Médica,Urologia,3,1,2
 2026,585,83899526000182,Médica,Acupuntura,2,2,1
 2026,585,83899526000182,Médica,Alergia e Imunologia,2,1,0
 2026,585,83899526000182,Médica,Anestesiologia,3,3,3
@@ -1291,47 +1025,7 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,586,33663683005347,Médica,Transplante de medula óssea,1,3,0
 2026,586,33663683005347,Médica,Ultrassonografia em Ginecologia e Obstetrícia,1,3,1
 2026,586,33663683005347,Médica,Urologia,3,2,1
-2026,586,33663683006742,Multiprofissional,Atenção Básica / Saúde da Família,2,,9
-2026,586,33663683006742,Multiprofissional,Atenção À Saúde Perinatal,2,,9
-2026,586,33663683006742,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,2
-2026,586,33663683006742,Multiprofissional,Clínica Médica,2,,24
-2026,586,33663683006742,Multiprofissional,Enfermagem Obstétrica,2,,12
-2026,586,33663683006742,Multiprofissional,Saúde Da Criança,2,,13
-2026,586,33663683006742,Multiprofissional,Saúde Mental,2,,19
-2026,587,24416174000106,Multiprofissional,Clínica Médica De Ruminantes,2,,4
-2026,587,24416174000106,Multiprofissional,Saúde Animal Integrada A Saúde Pública,2,,18
-2026,589,24529265000140,Multiprofissional,Anestesiologia Veterinária,2,,2
-2026,589,24529265000140,Multiprofissional,Clínica Cirúrgica De Animais De Companhia,2,,1
-2026,589,24529265000140,Multiprofissional,Clínica Médica De Pequenos Animais,2,,1
-2026,589,24529265000140,Multiprofissional,Clínica Médica E Cirúrgica De Animais Silvestres,2,,1
-2026,589,24529265000140,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,2
-2026,589,24529265000140,Multiprofissional,Diagnóstico Por Imagem De Animais De Companhia,2,,1
-2026,589,24529265000140,Multiprofissional,Patologia Clínica,2,,1
 2026,589,24529265000140,Médica,Pediatria,3,6,0
-2026,590,05200001000101,Multiprofissional,Anestesiologia Veterinária,2,,2
-2026,590,05200001000101,Multiprofissional,Clínica Cirúrgica De Animais De Companhia,2,,5
-2026,590,05200001000101,Multiprofissional,Clínica Médica De Animais De Companhia,2,,4
-2026,590,05200001000101,Multiprofissional,Clínica Médica De Equídeos,2,,1
-2026,590,05200001000101,Multiprofissional,Diagnóstico Por Imagem De Animais De Companhia,2,,3
-2026,590,05200001000101,Multiprofissional,Inspeção E Tecnologia De Produtos De Origem Animal,2,,1
-2026,590,05200001000101,Multiprofissional,Medicina De Animais Silvestres,2,,1
-2026,590,05200001000101,Multiprofissional,Medicina Veterinária Preventiva,2,,3
-2026,590,05200001000101,Multiprofissional,Patologia Animal,2,,2
-2026,590,05200001000101,Multiprofissional,Patologia Clínica Veterinária,2,,2
-2026,590,05200001000101,Multiprofissional,Reprodução Animal,2,,3
-2026,591,60453032000174,Multiprofissional,Atenção Ao Câncer,2,,22
-2026,591,60453032000174,Multiprofissional,Atenção Cardiovascular,2,,17
-2026,591,60453032000174,Multiprofissional,Atenção Clínica Especializada: Ortopedia,2,,6
-2026,591,60453032000174,Multiprofissional,Enfermagem Obstétrica,2,,7
-2026,591,60453032000174,Multiprofissional,Física Médica,2,,1
-2026,591,60453032000174,Multiprofissional,Intensivismo / Medicina Intensiva,2,,19
-2026,591,60453032000174,Multiprofissional,Neonatologia,2,,6
-2026,591,60453032000174,Multiprofissional,Oncologia Pediátrica,2,,13
-2026,591,60453032000174,Multiprofissional,Saúde Da Criança E Do Adolescente,2,,11
-2026,591,60453032000174,Multiprofissional,Saúde Do Idoso,2,,5
-2026,591,60453032000174,Multiprofissional,Saúde Mental,2,,9
-2026,591,60453032000174,Multiprofissional,Saúde Mental Coletiva,2,,6
-2026,591,60453032000174,Multiprofissional,Transplante,2,,10
 2026,591,60453032000174,Médica,Acupuntura,2,3,3
 2026,591,60453032000174,Médica,Administração em Saúde,1,3,0
 2026,591,60453032000174,Médica,Alergia e Imunologia Pediátrica,2,6,6
@@ -1434,28 +1128,13 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,591,60453032000174,Médica,Transplante de medula óssea,1,2,0
 2026,591,60453032000174,Médica,Transplantes de Medula Óssea - Pediatria,1,2,0
 2026,591,60453032000174,Médica,Urologia,3,3,6
-2026,592,22078679000174,Multiprofissional,Clínica Cirúrgica E Anestesiologia De Animais De Companhia,2,,5
-2026,592,22078679000174,Multiprofissional,Clínica De Grandes Animais,2,,2
-2026,592,22078679000174,Multiprofissional,Clínica Médica De Animais De Companhia,2,,5
-2026,592,22078679000174,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,2
-2026,592,22078679000174,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,2
-2026,592,22078679000174,Multiprofissional,Patologia Animal,2,,1
-2026,592,22078679000174,Multiprofissional,Patologia Clínica Veterinária,2,,2
 2026,592,22078679000174,Médica,Medicina de Família e Comunidade,2,4,0
-2026,595,17879859000115,Multiprofissional,Atenção Básica / Saúde da Família,2,,7
-2026,595,17879859000115,Multiprofissional,Enfermagem Obstétrica,2,,4
-2026,596,16888315000157,Multiprofissional,Saúde Coletiva,2,,2
-2026,596,16888315000157,Multiprofissional,Saúde Do Adulto E Idoso,2,,10
 2026,596,16888315000157,Médica,Cirurgia Geral,3,1,1
 2026,596,16888315000157,Médica,Clínica Médica,2,6,6
 2026,596,16888315000157,Médica,Ginecologia e Obstetrícia,3,3,6
 2026,596,16888315000157,Médica,Neurocirurgia,5,1,4
 2026,596,16888315000157,Médica,Ortopedia e Traumatologia,3,2,4
 2026,596,16888315000157,Médica,Pediatria,3,2,4
-2026,597,25437484000161,Multiprofissional,Adulto Crítico,2,,5
-2026,597,25437484000161,Multiprofissional,Atenção À Saúde Da Criança,2,,2
-2026,597,25437484000161,Multiprofissional,Saúde Do Adulto,2,,7
-2026,597,25437484000161,Multiprofissional,Saúde Do Idoso,2,,6
 2026,597,25437484000161,Médica,Anestesiologia,3,8,10
 2026,597,25437484000161,Médica,Cardiologia,2,2,2
 2026,597,25437484000161,Médica,Cirurgia Geral,3,8,16
@@ -1492,20 +1171,6 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,597,25437484000161,Médica,Radiologia e Diagnóstico por Imagem,3,4,8
 2026,597,25437484000161,Médica,Reumatologia,2,2,1
 2026,597,25437484000161,Médica,Urologia,3,2,3
-2026,634,92242080000100,Multiprofissional,Anestesiologia Veterinária,2,,2
-2026,634,92242080000100,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,2
-2026,634,92242080000100,Multiprofissional,Clínica Cirúrgica De Animais De Companhia,2,,2
-2026,634,92242080000100,Multiprofissional,Clínica Médica De Animais De Companhia,2,,2
-2026,634,92242080000100,Multiprofissional,Clínica Médica De Equídeos,2,,2
-2026,634,92242080000100,Multiprofissional,Clínica Médica De Ruminantes,2,,1
-2026,634,92242080000100,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,1
-2026,634,92242080000100,Multiprofissional,Inspeção E Tecnologia De Produtos De Origem Animal,2,,1
-2026,634,92242080000100,Multiprofissional,Medicina De Animais Silvestres,2,,2
-2026,634,92242080000100,Multiprofissional,Medicina Veterinária Preventiva,2,,2
-2026,634,92242080000100,Multiprofissional,Patologia Animal,2,,1
-2026,634,92242080000100,Multiprofissional,Patologia Clínica Veterinária,2,,1
-2026,634,92242080000100,Multiprofissional,Saúde Animal Integrada A Saúde Pública,2,,1
-2026,634,92242080000100,Multiprofissional,Saúde Coletiva,2,,3
 2026,634,92242080000100,Médica,Cirurgia Geral,3,2,0
 2026,634,92242080000100,Médica,Cirurgia Oncológica,3,1,0
 2026,634,92242080000100,Médica,Clínica Médica,2,15,16
@@ -1519,7 +1184,6 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,634,92242080000100,Médica,Oncologia Clínica,3,2,0
 2026,634,92242080000100,Médica,Pediatria,3,6,12
 2026,634,92242080000100,Médica,Psiquiatria,3,5,10
-2026,693,34023077000107,Multiprofissional,Políticas E Práticas Em Situações De Saúde No Espaço Hospitalar,2,,15
 2026,693,34023077000107,Médica,Alergia e Imunologia,2,2,0
 2026,693,34023077000107,Médica,Anestesiologia,3,4,8
 2026,693,34023077000107,Médica,Cirurgia Geral,3,4,8
@@ -1558,20 +1222,6 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,693,34023077000107,Médica,Pneumologia,2,1,2
 2026,693,34023077000107,Médica,Reumatologia,2,2,2
 2026,693,34023077000107,Médica,Urologia,3,2,4
-2026,694,15461510000133,Multiprofissional,Anestesiologia E Medicina De Emergência Veterinária,2,,2
-2026,694,15461510000133,Multiprofissional,Cirurgia De Pequenos Animais,2,,1
-2026,694,15461510000133,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,3
-2026,694,15461510000133,Multiprofissional,Clínica Médica De Pequenos Animais,2,,2
-2026,694,15461510000133,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,1
-2026,694,15461510000133,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,1
-2026,694,15461510000133,Multiprofissional,Enfermagem Obstétrica,2,,6
-2026,694,15461510000133,Multiprofissional,Intensivismo / Medicina Intensiva,2,,17
-2026,694,15461510000133,Multiprofissional,Medicina Veterinária Preventiva,2,,2
-2026,694,15461510000133,Multiprofissional,Patologia Animal,2,,1
-2026,694,15461510000133,Multiprofissional,Patologia Clínica Veterinária,2,,2
-2026,694,15461510000133,Multiprofissional,Saúde Animal Integrada A Saúde Pública,2,,2
-2026,694,15461510000133,Multiprofissional,Saúde Do Idoso,2,,11
-2026,694,15461510000133,Multiprofissional,Teriogenologia Em Animais De Companhia,2,,1
 2026,694,15461510000133,Médica,Anestesiologia,3,2,3
 2026,694,15461510000133,Médica,Cardiologia,2,4,5
 2026,694,15461510000133,Médica,Cirurgia Geral,3,5,10
@@ -1594,11 +1244,7 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,694,15461510000133,Médica,Reumatologia,2,2,2
 2026,694,15461510000133,Médica,Urologia,3,2,2
 2026,694,15461510000648,Médica,Medicina de Família e Comunidade,2,2,0
-2026,699,04418943000190,Médica,Medicina de Família e Comunidade,2,5,5
-2026,717,92967595000177,Multiprofissional,Intensivismo / Medicina Intensiva,2,,19
-2026,717,92967595000177,Multiprofissional,Onco-Hematologia,2,,15
-2026,717,92967595000177,Multiprofissional,Radioterapia,2,,2
-2026,717,92967595000177,Multiprofissional,Saúde Da Criança,2,,8
+2026,699,4418943000190,Médica,Medicina de Família e Comunidade,2,5,5
 2026,717,92967595000177,Médica,Anestesiologia,3,5,10
 2026,717,92967595000177,Médica,Angiorradiologia e Cirurgia Endovascular,1,1,0
 2026,717,92967595000177,Médica,Cardiologia,2,10,8
@@ -1670,7 +1316,6 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,717,92967595000177,Médica,Transplante de Medula Óssea / Hematologia e Hemoterapia,1,1,0
 2026,717,92967595000177,Médica,Transplantes Realizados Em Crianças E Adolescentes / Pediatria,1,1,0
 2026,717,92967595000177,Médica,Urologia,3,2,4
-2026,789,34792077000163,Multiprofissional,Adulto Crítico,2,,12
 2026,789,34792077000163,Médica,Anestesiologia,3,3,5
 2026,789,34792077000163,Médica,Cirurgia Geral,3,3,5
 2026,789,34792077000163,Médica,Clínica Médica,2,6,6
@@ -1680,9 +1325,6 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,789,34792077000163,Médica,Medicina de Família e Comunidade,2,8,4
 2026,789,34792077000163,Médica,Ortopedia e Traumatologia,3,4,0
 2026,789,34792077000163,Médica,Pediatria,3,6,8
-2026,830,34868257000181,Multiprofissional,Atenção À Saúde Da Criança E Do Adolescente,2,,7
-2026,830,34868257000181,Multiprofissional,Saúde Do Adulto E Idoso,2,,10
-2026,830,34868257000181,Multiprofissional,Saúde Mental,2,,11
 2026,830,34868257000181,Médica,Anestesiologia,3,3,0
 2026,830,34868257000181,Médica,Cirurgia Geral,3,4,7
 2026,830,34868257000181,Médica,Clínica Médica,2,6,6
@@ -1690,88 +1332,68 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,830,34868257000181,Médica,Medicina de Família e Comunidade,2,4,0
 2026,830,34868257000181,Médica,Ortopedia e Traumatologia,3,4,3
 2026,830,34868257000181,Médica,Pediatria,3,6,12
-2026,2564,05055128000176,Multiprofissional,Anestesiologia Veterinária,2,,2
-2026,2564,05055128000176,Multiprofissional,Cirurgia De Pequenos Animais,2,,1
-2026,2564,05055128000176,Multiprofissional,Clínica Médica De Pequenos Animais,2,,3
-2026,2564,05055128000176,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,2
-2026,2564,05055128000176,Multiprofissional,Diagnóstico Por Imagem Animal,2,,1
-2026,2564,05055128000176,Multiprofissional,Patologia Animal,2,,1
-2026,2564,05055128000176,Multiprofissional,Patologia Clínica Veterinária,2,,1
-2026,2564,05055128000257,Médica,Anestesiologia,3,2,0
-2026,2564,05055128000257,Médica,Cirurgia Geral,3,4,8
-2026,2564,05055128000257,Médica,Cirurgia Pediátrica,3,1,0
-2026,2564,05055128000257,Médica,Clínica Médica,2,8,9
-2026,2564,05055128000257,Médica,Dermatologia,3,2,0
-2026,2564,05055128000257,Médica,Endocrinologia e Metabologia,2,4,5
-2026,2564,05055128000257,Médica,Ginecologia e Obstetrícia,3,3,6
-2026,2564,05055128000257,Médica,Infectologia,3,3,7
-2026,2564,05055128000257,Médica,Oncologia Pediátrica,2,2,0
-2026,2564,05055128000257,Médica,Pediatria,3,5,10
-2026,2564,05055128000257,Médica,Pneumologia,2,2,0
-2026,2564,05055128000257,Médica,Radiologia e Diagnóstico por Imagem,3,2,0
-2026,2564,05055128000338,Médica,Clínica Médica,2,2,0
-2026,2564,05055128000338,Médica,Medicina de Família e Comunidade,2,8,7
+2026,2564,5055128000257,Médica,Anestesiologia,3,2,0
+2026,2564,5055128000257,Médica,Cirurgia Geral,3,4,8
+2026,2564,5055128000257,Médica,Cirurgia Pediátrica,3,1,0
+2026,2564,5055128000257,Médica,Clínica Médica,2,8,9
+2026,2564,5055128000257,Médica,Dermatologia,3,2,0
+2026,2564,5055128000257,Médica,Endocrinologia e Metabologia,2,4,5
+2026,2564,5055128000257,Médica,Ginecologia e Obstetrícia,3,3,6
+2026,2564,5055128000257,Médica,Infectologia,3,3,7
+2026,2564,5055128000257,Médica,Oncologia Pediátrica,2,2,0
+2026,2564,5055128000257,Médica,Pediatria,3,5,10
+2026,2564,5055128000257,Médica,Pneumologia,2,2,0
+2026,2564,5055128000257,Médica,Radiologia e Diagnóstico por Imagem,3,2,0
+2026,2564,5055128000338,Médica,Clínica Médica,2,2,0
+2026,2564,5055128000338,Médica,Medicina de Família e Comunidade,2,8,7
 2026,2564,15126437003320,Médica,Ginecologia e Obstetrícia,3,2,0
 2026,2564,15126437003320,Médica,Pediatria,3,2,0
-2026,3849,05149726000104,Médica,Anestesiologia,3,3,7
-2026,3849,05149726000104,Médica,Angiorradiologia e Cirurgia Endovascular,1,1,0
-2026,3849,05149726000104,Médica,Cardiologia,2,2,2
-2026,3849,05149726000104,Médica,Cirurgia Geral,3,6,8
-2026,3849,05149726000104,Médica,Cirurgia Plástica,3,2,0
-2026,3849,05149726000104,Médica,Cirurgia Torácica,2,2,0
-2026,3849,05149726000104,Médica,Cirurgia do Aparelho Digestivo,2,2,1
-2026,3849,05149726000104,Médica,Cirurgia do aparelho digestivo - 1 ano,1,1,0
-2026,3849,05149726000104,Médica,Clínica Médica,2,6,6
-2026,3849,05149726000104,Médica,Ginecologia e Obstetrícia,3,4,8
-2026,3849,05149726000104,Médica,Ginecologia e obstetrícia - 1 ano,1,2,0
-2026,3849,05149726000104,Médica,Infectologia,3,2,5
-2026,3849,05149726000104,Médica,Medicina Intensiva,3,3,3
-2026,3849,05149726000104,Médica,Medicina de Família e Comunidade,2,5,5
-2026,3849,05149726000104,Médica,Nefrologia,2,2,0
-2026,3849,05149726000104,Médica,Ortopedia e Traumatologia,3,2,4
-2026,3849,05149726000104,Médica,Pediatria,3,6,15
-2026,3849,05149726000104,Médica,Psiquiatria,3,2,4
-2026,3849,05149726000104,Médica,Reumatologia,2,1,1
-2026,3984,05440725000114,Multiprofissional,Atenção Básica / Saúde da Família,2,,8
-2026,3984,05440725000114,Multiprofissional,Intensivismo / Medicina Intensiva,2,,5
-2026,3984,05440725000114,Multiprofissional,Saúde Mental,2,,6
-2026,3984,05440725000114,Multiprofissional,Urgência E Emergência,2,,5
-2026,3984,05440725000114,Médica,Anestesiologia,3,3,4
-2026,3984,05440725000114,Médica,Angiorradiologia e Cirurgia Endovascular,1,2,0
-2026,3984,05440725000114,Médica,Cardiologia,2,3,0
-2026,3984,05440725000114,Médica,Cirurgia Geral,3,2,4
-2026,3984,05440725000114,Médica,Cirurgia Vascular,2,2,1
-2026,3984,05440725000114,Médica,Clínica Médica,2,8,8
-2026,3984,05440725000114,Médica,Ecocardiografia,2,2,2
-2026,3984,05440725000114,Médica,Medicina Paliativa,2,2,2
-2026,3984,05440725000114,Médica,Medicina de Família e Comunidade,2,20,5
-2026,3984,05440725000114,Médica,Medicina de família e comunidade - Saúde Mental,1,3,0
-2026,3984,05440725000114,Médica,Ortopedia e Traumatologia,3,4,2
-2026,3984,05440725000114,Médica,Psiquiatria,3,3,0
-2026,3984,05440725000114,Médica,Radiologia e Diagnóstico por Imagem,3,2,2
-2026,4503,07777800000162,Multiprofissional,Nutrição Clínica,2,,7
-2026,4503,07777800000162,Médica,Medicina de Família e Comunidade,2,10,9
-2026,4503,07777800000162,Médica,Medicina de família e comunidade - Saúde do Campo da Floresta e das Águas,1,2,0
-2026,4504,07775847000278,Multiprofissional,Atenção Cardiovascular,2,,5
-2026,4504,07775847000278,Multiprofissional,Atenção À Saúde Indígena,2,,5
-2026,4504,07775847000278,Médica,Cirurgia Geral,3,2,5
-2026,4504,07775847000278,Médica,Clínica Médica,2,10,7
-2026,4504,07775847000278,Médica,Ginecologia e Obstetrícia,3,8,9
-2026,4504,07775847000278,Médica,Medicina Intensiva,3,6,0
-2026,4504,07775847000278,Médica,Medicina de família e comunidade - Saúde Indígena,1,2,0
-2026,4504,07775847000278,Médica,Nefrologia,2,2,0
-2026,4504,07775847000278,Médica,Neonatologia,2,4,0
-2026,4504,07775847000278,Médica,Pediatria,3,6,13
-2026,4504,07775847000278,Médica,Radiologia e Diagnóstico por Imagem,3,2,0
-2026,5322,09341233000122,Multiprofissional,Medicina De Animais De Companhia,2,,6
-2026,5322,09341233000122,Multiprofissional,Saúde Coletiva,2,,4
-2026,5322,09341233000122,Multiprofissional,Saúde Mental,2,,5
-2026,5322,09341233000122,Multiprofissional,Urgência E Emergência,2,,7
-2026,5322,09341233000122,Médica,Cirurgia Geral,3,2,2
-2026,5322,09341233000122,Médica,Clínica Médica,2,2,2
-2026,5322,09341233000122,Médica,Medicina de Família e Comunidade,2,2,0
-2026,15001,11806275000133,Multiprofissional,Atenção Básica / Saúde da Família,2,,10
-2026,15059,11118393000159,Multiprofissional,Saúde Da Família - População Ribeirinha,2,,10
+2026,3849,5149726000104,Médica,Anestesiologia,3,3,7
+2026,3849,5149726000104,Médica,Angiorradiologia e Cirurgia Endovascular,1,1,0
+2026,3849,5149726000104,Médica,Cardiologia,2,2,2
+2026,3849,5149726000104,Médica,Cirurgia Geral,3,6,8
+2026,3849,5149726000104,Médica,Cirurgia Plástica,3,2,0
+2026,3849,5149726000104,Médica,Cirurgia Torácica,2,2,0
+2026,3849,5149726000104,Médica,Cirurgia do Aparelho Digestivo,2,2,1
+2026,3849,5149726000104,Médica,Cirurgia do aparelho digestivo - 1 ano,1,1,0
+2026,3849,5149726000104,Médica,Clínica Médica,2,6,6
+2026,3849,5149726000104,Médica,Ginecologia e Obstetrícia,3,4,8
+2026,3849,5149726000104,Médica,Ginecologia e obstetrícia - 1 ano,1,2,0
+2026,3849,5149726000104,Médica,Infectologia,3,2,5
+2026,3849,5149726000104,Médica,Medicina Intensiva,3,3,3
+2026,3849,5149726000104,Médica,Medicina de Família e Comunidade,2,5,5
+2026,3849,5149726000104,Médica,Nefrologia,2,2,0
+2026,3849,5149726000104,Médica,Ortopedia e Traumatologia,3,2,4
+2026,3849,5149726000104,Médica,Pediatria,3,6,15
+2026,3849,5149726000104,Médica,Psiquiatria,3,2,4
+2026,3849,5149726000104,Médica,Reumatologia,2,1,1
+2026,3984,5440725000114,Médica,Anestesiologia,3,3,4
+2026,3984,5440725000114,Médica,Angiorradiologia e Cirurgia Endovascular,1,2,0
+2026,3984,5440725000114,Médica,Cardiologia,2,3,0
+2026,3984,5440725000114,Médica,Cirurgia Geral,3,2,4
+2026,3984,5440725000114,Médica,Cirurgia Vascular,2,2,1
+2026,3984,5440725000114,Médica,Clínica Médica,2,8,8
+2026,3984,5440725000114,Médica,Ecocardiografia,2,2,2
+2026,3984,5440725000114,Médica,Medicina Paliativa,2,2,2
+2026,3984,5440725000114,Médica,Medicina de Família e Comunidade,2,20,5
+2026,3984,5440725000114,Médica,Medicina de família e comunidade - Saúde Mental,1,3,0
+2026,3984,5440725000114,Médica,Ortopedia e Traumatologia,3,4,2
+2026,3984,5440725000114,Médica,Psiquiatria,3,3,0
+2026,3984,5440725000114,Médica,Radiologia e Diagnóstico por Imagem,3,2,2
+2026,4503,7777800000162,Médica,Medicina de Família e Comunidade,2,10,9
+2026,4503,7777800000162,Médica,Medicina de família e comunidade - Saúde do Campo da Floresta e das Águas,1,2,0
+2026,4504,7775847000278,Médica,Cirurgia Geral,3,2,5
+2026,4504,7775847000278,Médica,Clínica Médica,2,10,7
+2026,4504,7775847000278,Médica,Ginecologia e Obstetrícia,3,8,9
+2026,4504,7775847000278,Médica,Medicina Intensiva,3,6,0
+2026,4504,7775847000278,Médica,Medicina de família e comunidade - Saúde Indígena,1,2,0
+2026,4504,7775847000278,Médica,Nefrologia,2,2,0
+2026,4504,7775847000278,Médica,Neonatologia,2,4,0
+2026,4504,7775847000278,Médica,Pediatria,3,6,13
+2026,4504,7775847000278,Médica,Radiologia e Diagnóstico por Imagem,3,2,0
+2026,5322,9341233000122,Médica,Cirurgia Geral,3,2,2
+2026,5322,9341233000122,Médica,Clínica Médica,2,2,2
+2026,5322,9341233000122,Médica,Medicina de Família e Comunidade,2,2,0
 2026,15059,11118393000159,Médica,Medicina de família e comunidade - Saúde do Campo da Floresta e das Águas,1,2,0
 2026,15121,11234780000150,Médica,Anestesiologia,3,3,5
 2026,15121,11234780000150,Médica,Cirurgia Geral,3,4,8
@@ -1779,7 +1401,6 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,15121,11234780000150,Médica,Ginecologia e Obstetrícia,3,2,4
 2026,15121,11234780000150,Médica,Ortopedia e Traumatologia,3,3,5
 2026,15121,11234780000150,Médica,Pediatria,3,3,6
-2026,15121,11234780000665,Multiprofissional,Atenção Básica / Saúde da Família,2,,2
 2026,15121,11234780000665,Médica,Alergia e Imunologia Pediátrica,2,2,2
 2026,15121,11234780000665,Médica,Anestesiologia,3,2,4
 2026,15121,11234780000665,Médica,Cardiologia,2,9,8
@@ -1825,11 +1446,8 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,18812,18560547000107,Médica,Ginecologia e Obstetrícia,3,3,4
 2026,18812,18560547000107,Médica,Medicina de Família e Comunidade,2,3,0
 2026,18812,18560547000107,Médica,Pediatria,3,3,3
-2026,25282,35840659000130,Multiprofissional,Clínica Cirúrgica E Anestesiologia De Animais De Companhia,2,,5
 2026,25282,35840659000130,Médica,Clínica Médica,2,4,0
 2026,25282,35840659000130,Médica,Medicina Intensiva,3,2,0
-2026,25352,35854176000195,Multiprofissional,Atenção Básica / Saúde da Família,2,,6
-2026,25352,35854176000195,Multiprofissional,Saúde Do Adulto E Idoso,2,,8
 2026,25352,35854176000195,Médica,Medicina de Família e Comunidade,2,4,4
 2026,25352,35854176000195,Médica,Psiquiatria,3,2,2
 2026,29118,15126437002782,Médica,Clínica Médica,2,2,0
@@ -1846,3 +1464,385 @@ ano,id_ies,id_hospital,tipo_residencia,programa,duracao_anos,bolsas_r1_concedida
 2026,29118,38178825000173,Médica,Neonatologia,2,5,0
 2026,29118,38178825000173,Médica,Oftalmologia,3,1,0
 2026,29118,38178825000173,Médica,Pediatria,3,2,0
+2026,1,33004540000100,Multiprofissional,Anestesiologia E Medicina De Emergência Veterinária,2,,2
+2026,1,33004540000100,Multiprofissional,Clínica Cirúrgica De Animais De Companhia,2,,4
+2026,1,33004540000100,Multiprofissional,Clínica Médica De Animais De Companhia,2,,5
+2026,1,33004540000100,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,2
+2026,1,33004540000100,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,2
+2026,1,33004540000100,Multiprofissional,Gestão Hospitalar - Gestão Hospitalar Para O Sus,2,,6
+2026,1,33004540000100,Multiprofissional,Medicina De Animais Silvestres,2,,2
+2026,1,33004540000100,Multiprofissional,Medicina Veterinária Preventiva,2,,3
+2026,1,33004540000100,Multiprofissional,Patologia Animal,2,,2
+2026,1,33004540000100,Multiprofissional,Patologia Clínica Veterinária,2,,2
+2026,1,33004540000100,Multiprofissional,Saúde Do Adulto E Do Idoso Com Ênfase Em Atenção Cardiovascular,2,,1
+2026,2,38174000658,Multiprofissional,Anestesiologia Veterinária,2,,3
+2026,2,38174000658,Multiprofissional,Atenção Ao Câncer,2,,16
+2026,2,38174000658,Multiprofissional,Atenção Básica / Saúde da Família,2,,19
+2026,2,38174000658,Multiprofissional,Atenção Em Pneumologia,2,,6
+2026,2,38174000658,Multiprofissional,Clínica Cirúrgica De Pequenos Animais,2,,1
+2026,2,38174000658,Multiprofissional,Clínica Médica De Pequenos Animais,2,,3
+2026,2,38174000658,Multiprofissional,Clínica Médica E Cirúrgica De Animais Silvestres,2,,3
+2026,2,38174000658,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,2
+2026,2,38174000658,Multiprofissional,Doenças Infecto-Contagiosas E Parasitárias,2,,1
+2026,2,38174000658,Multiprofissional,Patologia Animal,2,,3
+2026,2,38174000658,Multiprofissional,Patologia Clínica Veterinária,2,,3
+2026,3,13031547000104,Multiprofissional,Atenção Básica / Saúde da Família,2,,6
+2026,3,13031547000104,Multiprofissional,Atenção Hospitalar,2,,12
+2026,3,13031547000104,Multiprofissional,Atenção À Saúde Do Adulto E Idoso,2,,32
+2026,3,13031547000104,Multiprofissional,Enfermagem Obstétrica,2,,6
+2026,3,13031547000104,Multiprofissional,Física Médica,2,,2
+2026,3,13031547000104,Multiprofissional,Saúde Da Família,2,,5
+2026,3,13031547000104,Multiprofissional,Saúde Mental,2,,11
+2026,3,13031547000104,Multiprofissional,Vigilância Em Saúde,2,,5
+2026,4,4378626000197,Multiprofissional,Atenção Em Terapia Intensiva,2,,5
+2026,4,4378626000197,Multiprofissional,Enfermagem Obstétrica,2,,6
+2026,4,4378626000197,Multiprofissional,Intensivismo / Medicina Intensiva,2,,5
+2026,4,4378626000197,Multiprofissional,Patologia Bucal,2,,2
+2026,4,4378626000197,Multiprofissional,Reabilitação Física,2,,5
+2026,5,6517387000134,Multiprofissional,Anestesiologia Veterinária,2,,2
+2026,5,6517387000134,Multiprofissional,Atenção Em Alta Complexidade,2,,15
+2026,5,6517387000134,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,3
+2026,5,6517387000134,Multiprofissional,Enfermagem Obstétrica,2,,7
+2026,5,6517387000134,Multiprofissional,Medicina De Animais De Companhia,2,,19
+2026,5,6517387000134,Multiprofissional,Reprodução Animal,2,,2
+2026,8,25944455000196,Multiprofissional,Clínica Médica E Cirúrgica,2,,16
+2026,12,94877586000110,Multiprofissional,Atenção Básica / Saúde da Família,2,,4
+2026,12,94877586000110,Multiprofissional,Saúde Do Adulto E Do Idoso Com Ênfase Em Atenção Cardiovascular,2,,6
+2026,17,25648387000118,Multiprofissional,Atenção Ao Câncer,2,,8
+2026,17,25648387000118,Multiprofissional,Atenção Integral No Sistema Público De Saúde - Necessidades Especiais,2,,4
+2026,17,25648387000118,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,6
+2026,17,25648387000118,Multiprofissional,Clínica Cirúrgica De Animais De Companhia,2,,3
+2026,17,25648387000118,Multiprofissional,Clínica Médica De Animais De Companhia,2,,5
+2026,17,25648387000118,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,2
+2026,17,25648387000118,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,3
+2026,17,25648387000118,Multiprofissional,Intensivismo / Medicina Intensiva,2,,11
+2026,17,25648387000118,Multiprofissional,Medicina De Animais Silvestres,2,,2
+2026,17,25648387000118,Multiprofissional,Medicina Veterinária Preventiva,2,,2
+2026,17,25648387000118,Multiprofissional,Nutrição Clínica,2,,5
+2026,17,25648387000118,Multiprofissional,Patologia Animal,2,,2
+2026,17,25648387000118,Multiprofissional,Patologia Clínica Veterinária,2,,2
+2026,17,25648387000118,Multiprofissional,Saúde Coletiva,2,,6
+2026,17,25648387000118,Multiprofissional,Saúde Da Criança,2,,6
+2026,17,25648387000118,Multiprofissional,Saúde Mental,2,,3
+2026,107,21186804000105,Multiprofissional,Atenção Básica / Saúde da Família,2,,7
+2026,107,21186804000105,Multiprofissional,Saúde Da Criança E Do Adolescente,2,,5
+2026,548,6279103000119,Multiprofissional,Atenção Cardiovascular,2,,5
+2026,548,6279103000119,Multiprofissional,Atenção À Saúde Renal,2,,11
+2026,548,6279103000119,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,4
+2026,548,6279103000119,Multiprofissional,Clínica Médica E Cirúrgica,2,,18
+2026,548,6279103000119,Multiprofissional,Intensivismo / Medicina Intensiva,2,,7
+2026,548,6279103000119,Multiprofissional,Neonatologia,2,,8
+2026,548,6279103000119,Multiprofissional,Saúde Da Criança,2,,13
+2026,548,6279103000119,Multiprofissional,Saúde Da Mulher,2,,8
+2026,549,4071106000137,Multiprofissional,Atenção Básica / Saúde da Família,2,,8
+2026,549,4071106000137,Multiprofissional,Enfermagem Obstétrica,2,,6
+2026,549,4071106000137,Multiprofissional,Intensivismo / Medicina Intensiva,2,,7
+2026,569,34621748000123,Multiprofissional,Atenção Ao Câncer,2,,17
+2026,569,34621748000123,Multiprofissional,Atenção Integral No Sistema Público De Saúde,2,,10
+2026,569,34621748000123,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,5
+2026,569,34621748000123,Multiprofissional,Clínica De Grandes Animais,2,,3
+2026,569,34621748000123,Multiprofissional,Clínica Médica E Cirúrgica De Animais Silvestres,2,,5
+2026,569,34621748000123,Multiprofissional,Clínica Médica E Cirúrgica De Pequenos Animais,2,,3
+2026,569,34621748000123,Multiprofissional,Enfermagem Obstétrica,2,,10
+2026,569,34621748000123,Multiprofissional,Intensivismo / Medicina Intensiva,2,,10
+2026,569,34621748000123,Multiprofissional,Patologia Animal,2,,4
+2026,569,34621748000123,Multiprofissional,Patologia Bucal,2,,10
+2026,569,34621748000123,Multiprofissional,Saúde Coletiva,2,,6
+2026,569,34621748000123,Multiprofissional,Saúde Do Idoso,2,,15
+2026,569,34621748000123,Multiprofissional,Saúde Materno Infantil,2,,23
+2026,570,24365710000183,Multiprofissional,Atenção Básica / Saúde da Família,2,,31
+2026,570,24365710000183,Multiprofissional,Atenção Cardiovascular,2,,7
+2026,570,24365710000183,Multiprofissional,Atenção À Saúde Da Mulher E Da Criança,2,,13
+2026,570,24365710000183,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,6
+2026,570,24365710000183,Multiprofissional,Intensivismo / Medicina Intensiva,2,,12
+2026,570,24365710000183,Multiprofissional,Neonatologia,2,,14
+2026,570,24365710000183,Multiprofissional,Saúde Da Criança,2,,9
+2026,570,24365710000183,Multiprofissional,Saúde Materno Infantil,2,,11
+2026,571,75095679000149,Multiprofissional,Anestesiologia Veterinária,2,,1
+2026,571,75095679000149,Multiprofissional,Atenção Básica / Saúde da Família,2,,16
+2026,571,75095679000149,Multiprofissional,Atenção Cardiovascular,2,,7
+2026,571,75095679000149,Multiprofissional,Atenção À Saúde Da Criança E Do Adolescente,2,,8
+2026,571,75095679000149,Multiprofissional,Atenção À Saúde Do Adulto E Idoso,2,,11
+2026,571,75095679000149,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,4
+2026,571,75095679000149,Multiprofissional,Clínica Cirúrgica De Pequenos Animais,2,,3
+2026,571,75095679000149,Multiprofissional,Clínica Médica De Pequenos Animais,2,,3
+2026,571,75095679000149,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,1
+2026,571,75095679000149,Multiprofissional,Diagnóstico Por Imagem,2,,2
+2026,571,75095679000149,Multiprofissional,Inspeção E Tecnologia De Produtos De Origem Animal,2,,1
+2026,571,75095679000149,Multiprofissional,Laboratório De Anatomia Patológica,2,,1
+2026,571,75095679000149,Multiprofissional,Medicina De Animais De Companhia,2,,26
+2026,571,75095679000149,Multiprofissional,Medicina De Animais Silvestres,2,,2
+2026,571,75095679000149,Multiprofissional,Medicina Veterinária Preventiva,2,,1
+2026,571,75095679000149,Multiprofissional,Onco-Hematologia,2,,14
+2026,571,75095679000149,Multiprofissional,Patologia Clínica Veterinária,2,,1
+2026,571,75095679000149,Multiprofissional,Saúde Da Mulher,2,,4
+2026,571,75095679000149,Multiprofissional,Urgência E Emergência,2,,11
+2026,572,28523215003393,Multiprofissional,Anestesiologia Veterinária,2,,2
+2026,572,28523215003393,Multiprofissional,Atenção Em Oncologia - Hematologia,2,,8
+2026,572,28523215003393,Multiprofissional,"Atenção À Saúde Da Mulher, Da Criança E Do Adolescente",2,,5
+2026,572,28523215003393,Multiprofissional,Clínica Cirúrgica De Animais De Companhia,2,,3
+2026,572,28523215003393,Multiprofissional,Clínica Médica De Pequenos Animais,2,,6
+2026,572,28523215003393,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,2
+2026,572,28523215003393,Multiprofissional,Enfermagem Obstétrica,2,,24
+2026,572,28523215003393,Multiprofissional,Intensivismo / Medicina Intensiva,2,,3
+2026,572,28523215003393,Multiprofissional,Patologia Animal,2,,6
+2026,572,28523215003393,Multiprofissional,Patologia Clínica Veterinária,2,,2
+2026,572,28523215003393,Multiprofissional,Saúde Do Idoso,2,,4
+2026,573,32479123000143,Multiprofissional,Clínica Cirúrgica De Animais De Companhia,2,,2
+2026,573,32479123000143,Multiprofissional,Clínica Médica De Animais De Companhia,2,,1
+2026,573,32479123000143,Multiprofissional,Patologia Clínica Veterinária,2,,1
+2026,573,32479123000143,Multiprofissional,Saúde Da Criança,2,,14
+2026,574,29427465000105,Multiprofissional,Anestesiologia E Medicina De Emergência Veterinária,2,,3
+2026,574,29427465000105,Multiprofissional,Cardiologia e Doenças Respiratórias de Animais de Companhia,2,,2
+2026,574,29427465000105,Multiprofissional,Clínica Cirúrgica De Animais De Companhia,2,,2
+2026,574,29427465000105,Multiprofissional,Clínica Médica De Animais De Companhia,2,,2
+2026,574,29427465000105,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,2
+2026,574,29427465000105,Multiprofissional,Clínica Médica dos Gatos Domésticos,2,,1
+2026,574,29427465000105,Multiprofissional,Dermatologia de Animais de Companhia,2,,1
+2026,574,29427465000105,Multiprofissional,Diagnóstico Microbiológico Veterinário,2,,2
+2026,574,29427465000105,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,2
+2026,574,29427465000105,Multiprofissional,Diagnóstico em Parasitologia Animal,2,,2
+2026,574,29427465000105,Multiprofissional,Oftalmologia de Animais de Companhia,2,,1
+2026,574,29427465000105,Multiprofissional,Oncologia de Animais de Companhia,2,,2
+2026,574,29427465000105,Multiprofissional,Patologia Animal,2,,1
+2026,574,29427465000105,Multiprofissional,Patologia Clínica Veterinária,2,,3
+2026,575,17217985000104,Multiprofissional,Anestesiologia Em Animais De Companhia,2,,2
+2026,575,17217985000104,Multiprofissional,Atenção Cardiovascular,2,,9
+2026,575,17217985000104,Multiprofissional,Atenção À Saúde Do Idoso,2,,11
+2026,575,17217985000104,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,2
+2026,575,17217985000104,Multiprofissional,Clínica Cirúrgica De Animais De Companhia,2,,5
+2026,575,17217985000104,Multiprofissional,Clínica Médica De Equídeos,2,,2
+2026,575,17217985000104,Multiprofissional,Clínica Médica De Pequenos Animais,2,,5
+2026,575,17217985000104,Multiprofissional,Clínica Médica De Ruminantes,2,,2
+2026,575,17217985000104,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,1
+2026,575,17217985000104,Multiprofissional,Diagnóstico Por Imagem De Animais De Companhia,2,,2
+2026,575,17217985000104,Multiprofissional,Enfermagem Obstétrica,2,,13
+2026,575,17217985000104,Multiprofissional,Medicina Veterinária Preventiva,2,,1
+2026,575,17217985000104,Multiprofissional,Patologia Animal,2,,2
+2026,575,17217985000104,Multiprofissional,Patologia Clínica Veterinária,2,,3
+2026,575,17217985000104,Multiprofissional,Saúde Animal Integrada A Saúde Pública,2,,3
+2026,575,17217985000104,Multiprofissional,Saúde Da Criança,2,,6
+2026,575,17217985000104,Multiprofissional,Saúde Do Adulto E Idoso,2,,9
+2026,575,17217985000104,Multiprofissional,Urgência E Emergência,2,,2
+2026,576,21195755000169,Multiprofissional,Atenção Básica / Saúde da Família,2,,9
+2026,576,21195755000169,Multiprofissional,Atenção Hospitalar,2,,16
+2026,576,21195755000169,Multiprofissional,Saúde Do Adulto - Ênfase Em Doenças Crônico Degenerativas,2,,15
+2026,577,24464109000148,Multiprofissional,Atenção À Saúde Do Adulto E Idoso,2,,21
+2026,578,15180714000104,Multiprofissional,Anestesiologia E Medicina De Emergência Veterinária,2,,2
+2026,578,15180714000104,Multiprofissional,Cirurgia De Pequenos Animais,2,,4
+2026,578,15180714000104,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,4
+2026,578,15180714000104,Multiprofissional,Clínica De Grandes Animais,2,,2
+2026,578,15180714000104,Multiprofissional,Clínica Médica De Pequenos Animais,2,,4
+2026,578,15180714000104,Multiprofissional,Enfermagem Obstétrica,2,,10
+2026,578,15180714000104,Multiprofissional,Nutrição Clínica,2,,15
+2026,578,15180714000104,Multiprofissional,Patologia Animal,2,,2
+2026,578,15180714000104,Multiprofissional,Patologia Clínica Veterinária,2,,2
+2026,578,15180714000104,Multiprofissional,Reprodução Animal,2,,2
+2026,578,15180714000104,Multiprofissional,Saúde Coletiva,2,,12
+2026,578,15180714000104,Multiprofissional,Saúde Da Criança,2,,8
+2026,578,15180714000104,Multiprofissional,Saúde Do Adulto,2,,7
+2026,578,15180714000104,Multiprofissional,Saúde Mental Coletiva,2,,7
+2026,578,15180714000104,Multiprofissional,Urgência E Emergência,2,,10
+2026,579,24098477000110,Multiprofissional,Anestesiologia Veterinária,2,,1
+2026,579,24098477000110,Multiprofissional,Atenção À Saúde Da Criança E Do Adolescente,2,,9
+2026,579,24098477000110,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,4
+2026,579,24098477000110,Multiprofissional,Clínica Cirúrgica De Pequenos Animais,2,,1
+2026,579,24098477000110,Multiprofissional,Clínica Médica De Pequenos Animais,2,,2
+2026,579,24098477000110,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,1
+2026,579,24098477000110,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,1
+2026,579,24098477000110,Multiprofissional,Intensivismo / Medicina Intensiva,2,,12
+2026,579,24098477000110,Multiprofissional,Patologia Animal,2,,1
+2026,579,24098477000110,Multiprofissional,Patologia Clínica Veterinária,2,,2
+2026,579,24098477000110,Multiprofissional,Saúde Do Idoso,2,,14
+2026,579,24098477000110,Multiprofissional,Saúde Mental,2,,19
+2026,580,24134488000108,Multiprofissional,Atenção Básica / Saúde da Família,2,,14
+2026,580,24134488000108,Multiprofissional,Atenção Clínica Especializada: Ortopedia,2,,2
+2026,580,24134488000108,Multiprofissional,Atenção À Saúde Da Mulher,2,,3
+2026,580,24134488000108,Multiprofissional,Atenção À Saúde Renal,2,,8
+2026,580,24134488000108,Multiprofissional,Cirurgia E Anestesiologia,2,,2
+2026,580,24134488000108,Multiprofissional,Clínica Cirúrgica,2,,1
+2026,580,24134488000108,Multiprofissional,Enfermagem,2,,2
+2026,580,24134488000108,Multiprofissional,Enfermagem Em Nefrologia,2,,3
+2026,580,24134488000108,Multiprofissional,Enfermagem Em Urgência E Emergência,2,,2
+2026,580,24134488000108,Multiprofissional,Intensivismo / Medicina Intensiva,2,,7
+2026,580,24134488000108,Multiprofissional,Nutrição,2,,9
+2026,580,24134488000108,Multiprofissional,Nutrição Clínica,2,,3
+2026,580,24134488000108,Multiprofissional,Nutrição Hospitalar,2,,3
+2026,580,24134488000108,Multiprofissional,Saúde Da Criança,2,,2
+2026,580,24134488000108,Multiprofissional,Saúde Da Família,2,,12
+2026,580,24134488000108,Multiprofissional,Saúde Da Mulher,2,,4
+2026,581,87020517000120,Multiprofissional,Adulto Crítico,2,,8
+2026,581,87020517000120,Multiprofissional,Atenção Básica / Saúde da Família,2,,4
+2026,581,87020517000120,Multiprofissional,Atenção Cardiovascular,2,,3
+2026,581,87020517000120,Multiprofissional,Controle De Infecção Hospitalar,2,,2
+2026,581,87020517000120,Multiprofissional,Física Médica,2,,3
+2026,581,87020517000120,Multiprofissional,Onco-Hematologia,2,,3
+2026,581,87020517000120,Multiprofissional,Reabilitação Psicossocial,2,,4
+2026,581,87020517000120,Multiprofissional,Saúde Da Criança,2,,13
+2026,581,87020517000120,Multiprofissional,Saúde Mental,2,,3
+2026,581,92969856000198,Multiprofissional,Anestesiologia Veterinária,2,,4
+2026,581,92969856000198,Multiprofissional,Cirurgia De Pequenos Animais,2,,5
+2026,581,92969856000198,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,4
+2026,581,92969856000198,Multiprofissional,Clínica Médica De Pequenos Animais,2,,5
+2026,581,92969856000198,Multiprofissional,Clínica Médica E Cirúrgica De Animais Silvestres,2,,1
+2026,581,92969856000198,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,2
+2026,581,92969856000198,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,3
+2026,581,92969856000198,Multiprofissional,Estomatologia,2,,5
+2026,581,92969856000198,Multiprofissional,Patologia Animal,2,,2
+2026,581,92969856000198,Multiprofissional,Patologia Clínica Veterinária,2,,2
+2026,581,92969856000198,Multiprofissional,Periodontia,2,,1
+2026,581,92969856000198,Multiprofissional,Saúde Coletiva,2,,12
+2026,582,95591764000105,Multiprofissional,Atenção Básica / Saúde da Família,2,,9
+2026,582,95591764000105,Multiprofissional,Cirurgia E Anestesiologia,2,,6
+2026,582,95591764000105,Multiprofissional,Clínica Médica De Pequenos Animais,2,,3
+2026,582,95591764000105,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,1
+2026,582,95591764000105,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,2
+2026,582,95591764000105,Multiprofissional,Medicina Veterinária Preventiva,2,,3
+2026,582,95591764000105,Multiprofissional,Onco-Hematologia,2,,7
+2026,582,95591764000105,Multiprofissional,Patologia Clínica Veterinária,2,,2
+2026,582,95591764000105,Multiprofissional,Saúde Do Adulto - Ênfase Em Doenças Crônico Degenerativas,2,,7
+2026,582,95591764000105,Multiprofissional,Saúde Materno Infantil,2,,6
+2026,582,95591764000105,Multiprofissional,Saúde Mental,2,,9
+2026,582,95591764000105,Multiprofissional,Vigilância Em Saúde,2,,8
+2026,583,7272636000131,Multiprofissional,Assistência Em Diabetes,2,,10
+2026,583,7272636000131,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,4
+2026,583,7272636000131,Multiprofissional,Enfermagem Obstétrica,2,,6
+2026,583,7272636000131,Multiprofissional,Intensivismo / Medicina Intensiva,2,,7
+2026,583,7272636000131,Multiprofissional,Onco-Hematologia,2,,4
+2026,583,7272636000131,Multiprofissional,Saúde Materno Infantil,2,,12
+2026,583,7272636000131,Multiprofissional,Saúde Mental,2,,4
+2026,583,7272636000131,Multiprofissional,Transplante,2,,13
+2026,584,1567601000224,Multiprofissional,Anestesiologia E Medicina De Emergência Veterinária,2,,2
+2026,584,1567601000224,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,4
+2026,584,1567601000224,Multiprofissional,Clínica E Cirurgia De Pequenos Animais,2,,4
+2026,584,1567601000224,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,2
+2026,584,1567601000224,Multiprofissional,Diagnóstico Por Imagem,2,,2
+2026,584,1567601000224,Multiprofissional,Hematologia,2,,8
+2026,584,1567601000224,Multiprofissional,Intensivismo / Medicina Intensiva,2,,6
+2026,584,1567601000224,Multiprofissional,Patologia Animal,2,,1
+2026,584,1567601000224,Multiprofissional,Patologia Clínica Veterinária,2,,1
+2026,584,1567601000224,Multiprofissional,Saúde Animal Integrada A Saúde Pública,2,,1
+2026,584,1567601000224,Multiprofissional,Saúde Materno Infantil,2,,5
+2026,584,1567601000224,Multiprofissional,Toxicologia Veterinária,2,,1
+2026,584,1567601000224,Multiprofissional,Urgência E Emergência,2,,7
+2026,585,83899526000182,Multiprofissional,Atenção Básica / Saúde da Família,2,,9
+2026,585,83899526000182,Multiprofissional,Atenção Em Alta Complexidade,2,,22
+2026,585,83899526000182,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,2
+2026,585,83899526000182,Multiprofissional,Saúde Materno Infantil,2,,6
+2026,585,83899526000182,Multiprofissional,Urgência E Emergência,2,,6
+2026,586,33663683006742,Multiprofissional,Atenção Básica / Saúde da Família,2,,9
+2026,586,33663683006742,Multiprofissional,Atenção À Saúde Perinatal,2,,9
+2026,586,33663683006742,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,2
+2026,586,33663683006742,Multiprofissional,Clínica Médica,2,,24
+2026,586,33663683006742,Multiprofissional,Enfermagem Obstétrica,2,,12
+2026,586,33663683006742,Multiprofissional,Saúde Da Criança,2,,13
+2026,586,33663683006742,Multiprofissional,Saúde Mental,2,,19
+2026,587,24416174000106,Multiprofissional,Clínica Médica De Ruminantes,2,,4
+2026,587,24416174000106,Multiprofissional,Saúde Animal Integrada A Saúde Pública,2,,18
+2026,589,24529265000140,Multiprofissional,Anestesiologia Veterinária,2,,2
+2026,589,24529265000140,Multiprofissional,Clínica Cirúrgica De Animais De Companhia,2,,1
+2026,589,24529265000140,Multiprofissional,Clínica Médica De Pequenos Animais,2,,1
+2026,589,24529265000140,Multiprofissional,Clínica Médica E Cirúrgica De Animais Silvestres,2,,1
+2026,589,24529265000140,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,2
+2026,589,24529265000140,Multiprofissional,Diagnóstico Por Imagem De Animais De Companhia,2,,1
+2026,589,24529265000140,Multiprofissional,Patologia Clínica,2,,1
+2026,590,5200001000101,Multiprofissional,Anestesiologia Veterinária,2,,2
+2026,590,5200001000101,Multiprofissional,Clínica Cirúrgica De Animais De Companhia,2,,5
+2026,590,5200001000101,Multiprofissional,Clínica Médica De Animais De Companhia,2,,4
+2026,590,5200001000101,Multiprofissional,Clínica Médica De Equídeos,2,,1
+2026,590,5200001000101,Multiprofissional,Diagnóstico Por Imagem De Animais De Companhia,2,,3
+2026,590,5200001000101,Multiprofissional,Inspeção E Tecnologia De Produtos De Origem Animal,2,,1
+2026,590,5200001000101,Multiprofissional,Medicina De Animais Silvestres,2,,1
+2026,590,5200001000101,Multiprofissional,Medicina Veterinária Preventiva,2,,3
+2026,590,5200001000101,Multiprofissional,Patologia Animal,2,,2
+2026,590,5200001000101,Multiprofissional,Patologia Clínica Veterinária,2,,2
+2026,590,5200001000101,Multiprofissional,Reprodução Animal,2,,3
+2026,591,60453032000174,Multiprofissional,Atenção Ao Câncer,2,,22
+2026,591,60453032000174,Multiprofissional,Atenção Cardiovascular,2,,17
+2026,591,60453032000174,Multiprofissional,Atenção Clínica Especializada: Ortopedia,2,,6
+2026,591,60453032000174,Multiprofissional,Enfermagem Obstétrica,2,,7
+2026,591,60453032000174,Multiprofissional,Física Médica,2,,1
+2026,591,60453032000174,Multiprofissional,Intensivismo / Medicina Intensiva,2,,19
+2026,591,60453032000174,Multiprofissional,Neonatologia,2,,6
+2026,591,60453032000174,Multiprofissional,Oncologia Pediátrica,2,,13
+2026,591,60453032000174,Multiprofissional,Saúde Da Criança E Do Adolescente,2,,11
+2026,591,60453032000174,Multiprofissional,Saúde Do Idoso,2,,5
+2026,591,60453032000174,Multiprofissional,Saúde Mental,2,,9
+2026,591,60453032000174,Multiprofissional,Saúde Mental Coletiva,2,,6
+2026,591,60453032000174,Multiprofissional,Transplante,2,,10
+2026,592,22078679000174,Multiprofissional,Clínica Cirúrgica E Anestesiologia De Animais De Companhia,2,,5
+2026,592,22078679000174,Multiprofissional,Clínica De Grandes Animais,2,,2
+2026,592,22078679000174,Multiprofissional,Clínica Médica De Animais De Companhia,2,,5
+2026,592,22078679000174,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,2
+2026,592,22078679000174,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,2
+2026,592,22078679000174,Multiprofissional,Patologia Animal,2,,1
+2026,592,22078679000174,Multiprofissional,Patologia Clínica Veterinária,2,,2
+2026,595,17879859000115,Multiprofissional,Atenção Básica / Saúde da Família,2,,7
+2026,595,17879859000115,Multiprofissional,Enfermagem Obstétrica,2,,4
+2026,596,16888315000157,Multiprofissional,Saúde Coletiva,2,,2
+2026,596,16888315000157,Multiprofissional,Saúde Do Adulto E Idoso,2,,10
+2026,597,25437484000161,Multiprofissional,Adulto Crítico,2,,5
+2026,597,25437484000161,Multiprofissional,Atenção À Saúde Da Criança,2,,2
+2026,597,25437484000161,Multiprofissional,Saúde Do Adulto,2,,7
+2026,597,25437484000161,Multiprofissional,Saúde Do Idoso,2,,6
+2026,634,92242080000100,Multiprofissional,Anestesiologia Veterinária,2,,2
+2026,634,92242080000100,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,2
+2026,634,92242080000100,Multiprofissional,Clínica Cirúrgica De Animais De Companhia,2,,2
+2026,634,92242080000100,Multiprofissional,Clínica Médica De Animais De Companhia,2,,2
+2026,634,92242080000100,Multiprofissional,Clínica Médica De Equídeos,2,,2
+2026,634,92242080000100,Multiprofissional,Clínica Médica De Ruminantes,2,,1
+2026,634,92242080000100,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,1
+2026,634,92242080000100,Multiprofissional,Inspeção E Tecnologia De Produtos De Origem Animal,2,,1
+2026,634,92242080000100,Multiprofissional,Medicina De Animais Silvestres,2,,2
+2026,634,92242080000100,Multiprofissional,Medicina Veterinária Preventiva,2,,2
+2026,634,92242080000100,Multiprofissional,Patologia Animal,2,,1
+2026,634,92242080000100,Multiprofissional,Patologia Clínica Veterinária,2,,1
+2026,634,92242080000100,Multiprofissional,Saúde Animal Integrada A Saúde Pública,2,,1
+2026,634,92242080000100,Multiprofissional,Saúde Coletiva,2,,3
+2026,693,34023077000107,Multiprofissional,Políticas E Práticas Em Situações De Saúde No Espaço Hospitalar,2,,15
+2026,694,15461510000133,Multiprofissional,Anestesiologia E Medicina De Emergência Veterinária,2,,2
+2026,694,15461510000133,Multiprofissional,Cirurgia De Pequenos Animais,2,,1
+2026,694,15461510000133,Multiprofissional,Cirurgia E Traumatologia Bucomaxilofacial,3,,3
+2026,694,15461510000133,Multiprofissional,Clínica Médica De Pequenos Animais,2,,2
+2026,694,15461510000133,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,1
+2026,694,15461510000133,Multiprofissional,Diagnóstico Por Imagem Em Medicina Veterinária,2,,1
+2026,694,15461510000133,Multiprofissional,Enfermagem Obstétrica,2,,6
+2026,694,15461510000133,Multiprofissional,Intensivismo / Medicina Intensiva,2,,17
+2026,694,15461510000133,Multiprofissional,Medicina Veterinária Preventiva,2,,2
+2026,694,15461510000133,Multiprofissional,Patologia Animal,2,,1
+2026,694,15461510000133,Multiprofissional,Patologia Clínica Veterinária,2,,2
+2026,694,15461510000133,Multiprofissional,Saúde Animal Integrada A Saúde Pública,2,,2
+2026,694,15461510000133,Multiprofissional,Saúde Do Idoso,2,,11
+2026,694,15461510000133,Multiprofissional,Teriogenologia Em Animais De Companhia,2,,1
+2026,717,92967595000177,Multiprofissional,Intensivismo / Medicina Intensiva,2,,19
+2026,717,92967595000177,Multiprofissional,Onco-Hematologia,2,,15
+2026,717,92967595000177,Multiprofissional,Radioterapia,2,,2
+2026,717,92967595000177,Multiprofissional,Saúde Da Criança,2,,8
+2026,789,34792077000163,Multiprofissional,Adulto Crítico,2,,12
+2026,830,34868257000181,Multiprofissional,Atenção À Saúde Da Criança E Do Adolescente,2,,7
+2026,830,34868257000181,Multiprofissional,Saúde Do Adulto E Idoso,2,,10
+2026,830,34868257000181,Multiprofissional,Saúde Mental,2,,11
+2026,2564,5055128000176,Multiprofissional,Anestesiologia Veterinária,2,,2
+2026,2564,5055128000176,Multiprofissional,Cirurgia De Pequenos Animais,2,,1
+2026,2564,5055128000176,Multiprofissional,Clínica Médica De Pequenos Animais,2,,3
+2026,2564,5055128000176,Multiprofissional,Clínica Médica E Cirúrgica De Grandes Animais,2,,2
+2026,2564,5055128000176,Multiprofissional,Diagnóstico Por Imagem Animal,2,,1
+2026,2564,5055128000176,Multiprofissional,Patologia Animal,2,,1
+2026,2564,5055128000176,Multiprofissional,Patologia Clínica Veterinária,2,,1
+2026,3984,5440725000114,Multiprofissional,Atenção Básica / Saúde da Família,2,,8
+2026,3984,5440725000114,Multiprofissional,Intensivismo / Medicina Intensiva,2,,5
+2026,3984,5440725000114,Multiprofissional,Saúde Mental,2,,6
+2026,3984,5440725000114,Multiprofissional,Urgência E Emergência,2,,5
+2026,4503,7777800000162,Multiprofissional,Nutrição Clínica,2,,7
+2026,4504,7775847000278,Multiprofissional,Atenção Cardiovascular,2,,5
+2026,4504,7775847000278,Multiprofissional,Atenção À Saúde Indígena,2,,5
+2026,5322,9341233000122,Multiprofissional,Medicina De Animais De Companhia,2,,6
+2026,5322,9341233000122,Multiprofissional,Saúde Coletiva,2,,4
+2026,5322,9341233000122,Multiprofissional,Saúde Mental,2,,5
+2026,5322,9341233000122,Multiprofissional,Urgência E Emergência,2,,7
+2026,15001,11806275000133,Multiprofissional,Atenção Básica / Saúde da Família,2,,10
+2026,15059,11118393000159,Multiprofissional,Saúde Da Família - População Ribeirinha,2,,10
+2026,15121,11234780000665,Multiprofissional,Atenção Básica / Saúde da Família,2,,2
+2026,25282,35840659000130,Multiprofissional,Clínica Cirúrgica E Anestesiologia De Animais De Companhia,2,,5
+2026,25352,35854176000195,Multiprofissional,Atenção Básica / Saúde da Família,2,,6
+2026,25352,35854176000195,Multiprofissional,Saúde Do Adulto E Idoso,2,,8

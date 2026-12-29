@@ -1,0 +1,9 @@
+id_resultado_primario,descricao,ano_ini,ano_fim
+0,Financeira,2010,2027
+1,"Primária obrigatória, considerada no cálculo do RP",2010,2027
+2,"Primária discricionária, considerada no cálculo do RP",2010,2027
+3,"Primária discricionária, PAC, considerada no cálculo do RP",2016,2019
+6,"Primária discricionária, decorrente de emendas individuais, considerada no cálculo do RP",2014,2026
+7,"Primária discricionária, decorrente de emendas de bancada estadual, considerada no cálculo do RP",2018,2026
+8,"Primária discricionária, decorrente de emendas de comissão permanente do SF, da CD e de comissão mista permanente do CN, considerada no cálculo do RP",2024,2024
+9,"Primária discricionária, decorrente de emendas de relator-geral do PLOA, excluídas as de ordem técnica, considerada no cálculo do RP",2020,2020

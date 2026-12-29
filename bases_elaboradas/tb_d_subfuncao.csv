@@ -1,0 +1,22 @@
+id_funcao,id_subfuncao,descricao,ano_ini,ano_fim
+09,272,Previdência do Regime Estatutário,2010,2027
+09,274,Previdência Especial,2013,2019
+12,122,Administração Geral,2010,2027
+12,128,Formação de Recursos Humanos,2010,2027
+12,131,Comunicação Social,2016,2027
+12,212,Cooperação Internacional,2011,2013
+12,301,Atenção Básica,2010,2026
+12,302,Assistência Hospitalar e Ambulatorial,2010,2019
+12,303,Suporte Profilático e Terapêutico,2010,2017
+12,306,Alimentação e Nutrição,2010,2019
+12,331,Proteção e Benefícios ao Trabalhador,2010,2027
+12,361,Ensino Fundamental,2010,2019
+12,362,Ensino Médio,2010,2019
+12,363,Ensino Profissional,2010,2027
+12,364,Ensino Superior,2010,2027
+12,365,Educação Infantil,2010,2016
+12,368,Educação Básica,2012,2027
+12,571,Desenvolvimento Científico,2010,2022
+12,846,Outros Encargos Especiais,2017,2027
+28,846,Outros Encargos Especiais,2010,2027
+99,999,Reserva de Contingência,2016,2021

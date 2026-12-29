@@ -1148,6 +1148,11 @@
       "description": "Categoria da UBC pelo motor de custo: Estudantes; Infraestrutura; Pessoal e serviços; Operação; Obrigações, transferências e benefícios."
      },
      {
+      "name": "despesa_pesos",
+      "type": "string",
+      "description": "Classe da UBC nos pesos de custo por curso, pelo teste da nota de pesos: especifica (a matrícula de alto score está associada a uma despesa maior que a de baixo score, com significância de 5%), comum (demais UBCs do funcionamento e da manutenção) ou fora_escopo (auxílios, fornecimento de alimentação e despesas de exercícios anteriores, que não entram no cálculo). Nos pesos, entra só o custeio das ações de funcionamento, de reestruturação e de implantação e expansão das IFES."
+     },
+     {
       "name": "descricao",
       "type": "string",
       "description": "Naturezas de despesa (elementos e subitens) que compõem a UBC."
@@ -1238,42 +1243,576 @@
    }
   },
   {
-   "name": "tb_f_docente_pos_ies",
-   "path": "bases_elaboradas/tb_f_docente_pos_ies.csv",
+   "name": "tb_f_orcamento_ifes_ano",
+   "path": "bases_elaboradas/tb_f_orcamento_ifes_ano.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "Tabela fato dos vínculos de docentes com programas de pós-graduação stricto sensu, por IFES e ano, 2013–2025, a partir dos docentes por programa da CAPES (nota ; ).",
+   "description": "Tabela fato do orçamento das IFES por ano, unidade orçamentária, esfera, função, subfunção, programa, ação, fonte, GND e resultado primário, de 2010 a 2027, a partir do SIOP (extração de 21 de dezembro de 2026). Reúne a PLOA, a LOA ajustada, a dotação atual, o empenhado e o disponível, para todo o orçamento das unidades (pessoal, custeio, investimento e demais), e não só o custeio. O ano de 2026 está em execução e 2027 traz só a PLOA. Linhas com todos os valores nulos ou zero foram retiradas.",
    "schema": {
     "fields": [
      {
       "name": "ano",
       "type": "integer",
-      "description": "Ano de referência da CAPES."
+      "description": "Ano do exercício."
      },
      {
-      "name": "id_ies",
-      "type": "integer",
-      "description": "Código da IFES, chave de tb_d_ifes.csv."
+      "name": "id_uo",
+      "type": "string",
+      "description": "Código da unidade orçamentária da IFES, chave de tb_d_ifes.csv."
      },
      {
-      "name": "vinculos_docentes_pos",
+      "name": "id_esfera",
+      "type": "string",
+      "description": "Esfera orçamentária: 10, orçamento fiscal; 20, orçamento da seguridade social."
+     },
+     {
+      "name": "id_funcao",
+      "type": "string",
+      "description": "Código da função, com dois dígitos: 09 previdência social, 12 educação, 28 encargos especiais e 99 reserva de contingência."
+     },
+     {
+      "name": "id_subfuncao",
+      "type": "string",
+      "description": "Código da subfunção; com a função, é a chave de tb_d_subfuncao.csv."
+     },
+     {
+      "name": "id_programa",
+      "type": "string",
+      "description": "Código do programa orçamentário, chave de tb_d_programa.csv; os programas mudam com o plano plurianual."
+     },
+     {
+      "name": "id_acao",
+      "type": "string",
+      "description": "Código da ação orçamentária, chave de tb_d_acao_orcamentaria.csv."
+     },
+     {
+      "name": "id_fonte",
+      "type": "string",
+      "description": "Código da fonte de recursos, chave de tb_d_fonte_recurso.csv."
+     },
+     {
+      "name": "id_gnd",
+      "type": "string",
+      "description": "Grupo de natureza da despesa, chave de tb_d_gnd.csv."
+     },
+     {
+      "name": "id_resultado_primario",
+      "type": "string",
+      "description": "Identificador de resultado primário, chave de tb_d_resultado_primario.csv."
+     },
+     {
+      "name": "ploa",
       "type": "integer",
-      "description": "Soma, sobre os programas da IFES, dos docentes da IFES informados pela CAPES; o docente que atua em mais de um programa é contado em cada um."
+      "description": "Valor da proposta de lei orçamentária (PLOA), em reais."
+     },
+     {
+      "name": "loa_ajustada",
+      "type": "integer",
+      "description": "Valor da LOA (ajustado), em reais."
+     },
+     {
+      "name": "dotacao_atual",
+      "type": "integer",
+      "description": "Dotação atual, em reais."
+     },
+     {
+      "name": "empenhado",
+      "type": "number",
+      "description": "Valor empenhado no ano, em reais: soma das duas colunas de empenhado do SIOP (inscrito em RAP não processado e demais). Em 2026, ano em execução, é a dotação atual menos o disponível."
+     },
+     {
+      "name": "empenhado_inscrito_rap_np",
+      "type": "number",
+      "description": "Parte do empenhado que ficou inscrita em restos a pagar não processados ao fim do ano (empenhado não liquidado), em reais; nula quando não houve inscrição."
+     },
+     {
+      "name": "disponivel",
+      "type": "number",
+      "description": "Dotação ainda não empenhada, em reais, como calculada pelo SIOP. De 2010 a 2025 a diferença para a dotação atual menos o empenhado é menor que 3% da dotação em todos os anos (a maior, em 2012)."
      }
     ],
     "primaryKey": [
      "ano",
-     "id_ies"
+     "id_uo",
+     "id_esfera",
+     "id_funcao",
+     "id_subfuncao",
+     "id_programa",
+     "id_acao",
+     "id_fonte",
+     "id_gnd",
+     "id_resultado_primario"
     ],
     "foreignKeys": [
      {
-      "fields": "id_ies",
+      "fields": "id_uo",
       "reference": {
        "resource": "tb_d_ifes",
-       "fields": "id_ies"
+       "fields": "id_uo"
+      }
+     },
+     {
+      "fields": "id_fonte",
+      "reference": {
+       "resource": "tb_d_fonte_recurso",
+       "fields": "id_fonte"
+      }
+     },
+     {
+      "fields": "id_acao",
+      "reference": {
+       "resource": "tb_d_acao_orcamentaria",
+       "fields": "id_acao"
+      }
+     },
+     {
+      "fields": "id_programa",
+      "reference": {
+       "resource": "tb_d_programa",
+       "fields": "id_programa"
+      }
+     },
+     {
+      "fields": "id_gnd",
+      "reference": {
+       "resource": "tb_d_gnd",
+       "fields": "id_gnd"
+      }
+     },
+     {
+      "fields": "id_resultado_primario",
+      "reference": {
+       "resource": "tb_d_resultado_primario",
+       "fields": "id_resultado_primario"
       }
      }
+    ]
+   }
+  },
+  {
+   "name": "tb_f_rap_ifes_ano",
+   "path": "bases_elaboradas/tb_f_rap_ifes_ano.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Tabela fato dos restos a pagar não processados (RAP NP) das IFES, com as mesmas chaves da tabela de orçamento, de 2011 a 2026, a partir do SIOP (extração de 21 de dezembro de 2026). O RAP inscrito em um ano é o empenhado inscrito em RAP no ano anterior, de modo que as duas tabelas se ligam. Linhas com todos os valores nulos ou zero foram retiradas.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ano",
+      "type": "integer",
+      "description": "Ano do exercício."
+     },
+     {
+      "name": "id_uo",
+      "type": "string",
+      "description": "Código da unidade orçamentária da IFES, chave de tb_d_ifes.csv."
+     },
+     {
+      "name": "id_esfera",
+      "type": "string",
+      "description": "Esfera orçamentária: 10, orçamento fiscal; 20, orçamento da seguridade social."
+     },
+     {
+      "name": "id_funcao",
+      "type": "string",
+      "description": "Código da função, com dois dígitos: 09 previdência social, 12 educação, 28 encargos especiais e 99 reserva de contingência."
+     },
+     {
+      "name": "id_subfuncao",
+      "type": "string",
+      "description": "Código da subfunção; com a função, é a chave de tb_d_subfuncao.csv."
+     },
+     {
+      "name": "id_programa",
+      "type": "string",
+      "description": "Código do programa orçamentário, chave de tb_d_programa.csv; os programas mudam com o plano plurianual."
+     },
+     {
+      "name": "id_acao",
+      "type": "string",
+      "description": "Código da ação orçamentária, chave de tb_d_acao_orcamentaria.csv."
+     },
+     {
+      "name": "id_fonte",
+      "type": "string",
+      "description": "Código da fonte de recursos, chave de tb_d_fonte_recurso.csv."
+     },
+     {
+      "name": "id_gnd",
+      "type": "string",
+      "description": "Grupo de natureza da despesa, chave de tb_d_gnd.csv."
+     },
+     {
+      "name": "id_resultado_primario",
+      "type": "string",
+      "description": "Identificador de resultado primário, chave de tb_d_resultado_primario.csv."
+     },
+     {
+      "name": "rap_np_inscrito",
+      "type": "number",
+      "description": "RAP não processado inscrito no ano, em reais: o empenhado do exercício anterior que não foi liquidado."
+     },
+     {
+      "name": "rap_np_cancelado",
+      "type": "number",
+      "description": "RAP não processado cancelado no ano, em reais. Sempre positivo: a origem traz o valor negativo até 2014 e positivo desde 2015."
+     },
+     {
+      "name": "rap_np_a_pagar",
+      "type": "number",
+      "description": "RAP não processado a pagar no ano, em reais."
+     },
+     {
+      "name": "rap_np_liquidado_a_pagar",
+      "type": "number",
+      "description": "RAP não processado já liquidado e ainda a pagar, em reais."
+     },
+     {
+      "name": "rap_exercicios_anteriores",
+      "type": "number",
+      "description": "Coluna do SIOP RAP Exercícios Anteriores, em reais, mantida como na origem; não é parte do RAP a pagar da linha."
+     }
+    ],
+    "primaryKey": [
+     "ano",
+     "id_uo",
+     "id_esfera",
+     "id_funcao",
+     "id_subfuncao",
+     "id_programa",
+     "id_acao",
+     "id_fonte",
+     "id_gnd",
+     "id_resultado_primario"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_uo",
+      "reference": {
+       "resource": "tb_d_ifes",
+       "fields": "id_uo"
+      }
+     },
+     {
+      "fields": "id_fonte",
+      "reference": {
+       "resource": "tb_d_fonte_recurso",
+       "fields": "id_fonte"
+      }
+     },
+     {
+      "fields": "id_acao",
+      "reference": {
+       "resource": "tb_d_acao_orcamentaria",
+       "fields": "id_acao"
+      }
+     },
+     {
+      "fields": "id_programa",
+      "reference": {
+       "resource": "tb_d_programa",
+       "fields": "id_programa"
+      }
+     },
+     {
+      "fields": "id_gnd",
+      "reference": {
+       "resource": "tb_d_gnd",
+       "fields": "id_gnd"
+      }
+     },
+     {
+      "fields": "id_resultado_primario",
+      "reference": {
+       "resource": "tb_d_resultado_primario",
+       "fields": "id_resultado_primario"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "tb_f_custeio_ubc",
+   "path": "bases_elaboradas/tb_f_custeio_ubc.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Tabela fato do custeio das IFES (grupo de natureza 3, resultado primário 2) por ano, fonte, ação e natureza de despesa de oito dígitos, de 2010 a 2025, a partir do SIOP (extração de 20 de dezembro de 2026). Traz o empenhado da rede das 71 IFES, sem a unidade orçamentária. A UBC e a marca de recursos próprios vêm das dimensões, pela natureza e pela fonte.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ano",
+      "type": "integer",
+      "description": "Ano do exercício."
+     },
+     {
+      "name": "id_fonte",
+      "type": "string",
+      "description": "Código da fonte de recursos, chave de tb_d_fonte_recurso.csv."
+     },
+     {
+      "name": "id_acao",
+      "type": "string",
+      "description": "Código da ação orçamentária, chave de tb_d_acao_orcamentaria.csv."
+     },
+     {
+      "name": "id_natureza_despesa",
+      "type": "string",
+      "description": "Natureza de despesa de oito dígitos, chave de tb_d_natureza_despesa.csv; cinco naturezas (R\\$5,2 mil no período) não constam da dimensão."
+     },
+     {
+      "name": "id_gnd",
+      "type": "string",
+      "description": "Grupo de natureza da despesa, chave de tb_d_gnd.csv; vale 3 em todas as linhas."
+     },
+     {
+      "name": "id_resultado_primario",
+      "type": "string",
+      "description": "Identificador de resultado primário, chave de tb_d_resultado_primario.csv; vale 2 em todas as linhas."
+     },
+     {
+      "name": "empenhado",
+      "type": "number",
+      "description": "Valor empenhado no ano, em reais nominais, da rede das 71 IFES."
+     }
+    ],
+    "primaryKey": [
+     "ano",
+     "id_fonte",
+     "id_acao",
+     "id_natureza_despesa",
+     "id_gnd",
+     "id_resultado_primario"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_fonte",
+      "reference": {
+       "resource": "tb_d_fonte_recurso",
+       "fields": "id_fonte"
+      }
+     },
+     {
+      "fields": "id_acao",
+      "reference": {
+       "resource": "tb_d_acao_orcamentaria",
+       "fields": "id_acao"
+      }
+     },
+     {
+      "fields": "id_natureza_despesa",
+      "reference": {
+       "resource": "tb_d_natureza_despesa",
+       "fields": "id_natureza_despesa"
+      }
+     },
+     {
+      "fields": "id_gnd",
+      "reference": {
+       "resource": "tb_d_gnd",
+       "fields": "id_gnd"
+      }
+     },
+     {
+      "fields": "id_resultado_primario",
+      "reference": {
+       "resource": "tb_d_resultado_primario",
+       "fields": "id_resultado_primario"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "tb_d_acao_orcamentaria",
+   "path": "bases_elaboradas/tb_d_acao_orcamentaria.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Dimensão das ações orçamentárias das IFES (224 códigos), com a descrição mais recente de cada código (a descrição de uma ação pode mudar ao longo dos anos) e os anos de primeira e de última ocorrência.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_acao",
+      "type": "string",
+      "description": "Código da ação, quatro caracteres."
+     },
+     {
+      "name": "descricao",
+      "type": "string",
+      "description": "Descrição da ação, a mais recente."
+     },
+     {
+      "name": "ano_ini",
+      "type": "integer",
+      "description": "Primeiro ano com valor na base."
+     },
+     {
+      "name": "ano_fim",
+      "type": "integer",
+      "description": "Último ano com valor na base."
+     },
+     {
+      "name": "tipo_acao",
+      "type": "string",
+      "description": "Tipo da ação: atividade, projeto ou operação especial."
+     },
+     {
+      "name": "tema_acao",
+      "type": "string",
+      "description": "Tema da ação, em 15 grupos (por exemplo, funcionamento, obras do REUNI, assistência estudantil)."
+     }
+    ],
+    "primaryKey": [
+     "id_acao"
+    ]
+   }
+  },
+  {
+   "name": "tb_d_programa",
+   "path": "bases_elaboradas/tb_d_programa.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Dimensão dos programas orçamentários (27 códigos), com a descrição mais recente e os anos de ocorrência.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_programa",
+      "type": "string",
+      "description": "Código do programa, quatro dígitos."
+     },
+     {
+      "name": "descricao",
+      "type": "string",
+      "description": "Descrição do programa, a mais recente."
+     },
+     {
+      "name": "ano_ini",
+      "type": "integer",
+      "description": "Primeiro ano com valor na base."
+     },
+     {
+      "name": "ano_fim",
+      "type": "integer",
+      "description": "Último ano com valor na base."
+     }
+    ],
+    "primaryKey": [
+     "id_programa"
+    ]
+   }
+  },
+  {
+   "name": "tb_d_subfuncao",
+   "path": "bases_elaboradas/tb_d_subfuncao.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Dimensão das subfunções (21 pares de função e subfunção), com a descrição mais recente e os anos de ocorrência.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_funcao",
+      "type": "string",
+      "description": "Código da função, dois dígitos."
+     },
+     {
+      "name": "id_subfuncao",
+      "type": "string",
+      "description": "Código da subfunção, três dígitos."
+     },
+     {
+      "name": "descricao",
+      "type": "string",
+      "description": "Descrição da subfunção, a mais recente."
+     },
+     {
+      "name": "ano_ini",
+      "type": "integer",
+      "description": "Primeiro ano com valor na base."
+     },
+     {
+      "name": "ano_fim",
+      "type": "integer",
+      "description": "Último ano com valor na base."
+     }
+    ],
+    "primaryKey": [
+     "id_funcao",
+     "id_subfuncao"
+    ]
+   }
+  },
+  {
+   "name": "tb_d_resultado_primario",
+   "path": "bases_elaboradas/tb_d_resultado_primario.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Dimensão dos identificadores de resultado primário (8 códigos): 0 financeira, 1 primária obrigatória, 2 primária discricionária e os demais, discricionárias decorrentes de emendas ou do PAC.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_resultado_primario",
+      "type": "string",
+      "description": "Código do identificador de resultado primário."
+     },
+     {
+      "name": "descricao",
+      "type": "string",
+      "description": "Descrição do identificador."
+     },
+     {
+      "name": "ano_ini",
+      "type": "integer",
+      "description": "Primeiro ano com valor na base."
+     },
+     {
+      "name": "ano_fim",
+      "type": "integer",
+      "description": "Último ano com valor na base."
+     }
+    ],
+    "primaryKey": [
+     "id_resultado_primario"
+    ]
+   }
+  },
+  {
+   "name": "tb_d_gnd",
+   "path": "bases_elaboradas/tb_d_gnd.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Dimensão dos grupos de natureza da despesa (5 códigos): 1 pessoal e encargos sociais, 3 outras despesas correntes, 4 investimentos, 5 inversões financeiras e 9 reserva de contingência.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id_gnd",
+      "type": "string",
+      "description": "Código do grupo de natureza da despesa."
+     },
+     {
+      "name": "descricao",
+      "type": "string",
+      "description": "Descrição do grupo."
+     },
+     {
+      "name": "ano_ini",
+      "type": "integer",
+      "description": "Primeiro ano com valor na base."
+     },
+     {
+      "name": "ano_fim",
+      "type": "integer",
+      "description": "Último ano com valor na base."
+     }
+    ],
+    "primaryKey": [
+     "id_gnd"
     ]
    }
   },
@@ -1283,7 +1822,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "Tabela fato da força de trabalho das IFES por ano, 2010–2025: técnico-administrativos e docentes em exercício, por regime de trabalho, a partir do Censo da Educação Superior (nota ; ).",
+   "description": "Tabela fato por IFES e ano com a força de trabalho de 2010 a 2025 (técnico-administrativos e docentes em exercício por regime de trabalho, do Censo da Educação Superior) e, de 2013 a 2025, os vínculos de docentes com programas de pós-graduação, da CAPES (nota ; ). Em 2021 e 2022 a UFNT tem vínculos de pós-graduação mas ainda não tem as colunas do Censo.",
    "schema": {
     "fields": [
      {
@@ -1315,6 +1854,11 @@
       "name": "docentes_parcial",
       "type": "integer",
       "description": "Docentes em exercício em tempo parcial."
+     },
+     {
+      "name": "vinculos_docentes_pos",
+      "type": "integer",
+      "description": "De 2013 em diante: soma, sobre os programas da IFES, dos docentes da IFES informados pela CAPES; o docente que atua em mais de um programa é contado em cada um. Vazia antes de 2013."
      }
     ],
     "primaryKey": [
@@ -1338,13 +1882,13 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "Matrícula de Referência e Aluno Equivalente de graduação de 2025 por curso e turno nas IFES, base do rateio dos modelos de financiamento da graduação (notas e ). Nos cursos consolidados, com 10 anos ou mais, é estimada pelo Modelo de Estoque-Fluxo de Matrículas (MEF); nos cursos novos, com menos de 10 anos, é a matrícula observada.",
+   "description": "Matrícula de Referência e Aluno Equivalente de graduação de 2018 a 2025 por ano, curso e turno nas IFES, base do rateio dos modelos de financiamento da graduação (notas e ). Nos cursos consolidados, com 10 anos ou mais, é estimada pelo Modelo de Estoque-Fluxo de Matrículas (MEF); nos cursos novos, com menos de 10 anos, é a matrícula observada.",
    "schema": {
     "fields": [
      {
       "name": "ano",
       "type": "integer",
-      "description": "Ano do Censo (2025)."
+      "description": "Ano do Censo (2018 a 2025)."
      },
      {
       "name": "id_ies",
@@ -1399,17 +1943,17 @@
      {
       "name": "ingressantes",
       "type": "integer",
-      "description": "Ingressantes do curso-turno em 2025."
+      "description": "Ingressantes do curso-turno no ano."
      },
      {
       "name": "concluintes",
       "type": "integer",
-      "description": "Concluintes do curso-turno em 2025."
+      "description": "Concluintes do curso-turno no ano."
      },
      {
       "name": "matriculas",
       "type": "integer",
-      "description": "Matrículas observadas do curso-turno em 2025."
+      "description": "Matrículas observadas do curso-turno no ano."
      },
      {
       "name": "excedente",
@@ -1459,7 +2003,7 @@
      {
       "name": "lambda",
       "type": "number",
-      "description": "Parâmetro $\\lambda$ do MEF (0,6 em 2025)."
+      "description": "Parâmetro $\\lambda$ do MEF (0,6)."
      },
      {
       "name": "coef_continuidade",
@@ -1692,7 +2236,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "Tabela fato da nota (conceito) CAPES dos programas de pós-graduação das IFES, em 2024 e 2025.",
+   "description": "Tabela fato da nota (conceito) CAPES dos programas de pós-graduação das IFES, em 2024 e 2025, com a nota por nível, em que o conceito A (programa novo, sem nota numérica) é substituído por 3 no mestrado e por 4 no doutorado.",
    "schema": {
     "fields": [
      {
@@ -1714,6 +2258,16 @@
       "name": "nota_programa",
       "type": "string",
       "description": "Nota do programa de 1 a 7 ou A, como informada pela CAPES (A é a categoria não numérica da CAPES, para programas sem nota numérica)."
+     },
+     {
+      "name": "nota_mestrado",
+      "type": "integer",
+      "description": "Nota do programa no mestrado, de 1 a 7: repete a nota da CAPES e, no conceito A, é substituída por 3."
+     },
+     {
+      "name": "nota_doutorado",
+      "type": "integer",
+      "description": "Nota do programa no doutorado, de 1 a 7: repete a nota da CAPES e, no conceito A, é substituída por 4."
      }
     ],
     "primaryKey": [
@@ -1782,6 +2336,21 @@
       "name": "grau_programa",
       "type": "string",
       "description": "Níveis oferecidos (mestrado, doutorado, mestrado profissional e combinações); vazio nos programas que não constam da base de 2024."
+     },
+     {
+      "name": "idade_programa",
+      "type": "integer",
+      "description": "Idade do programa em 2025, em anos: 2025 menos o ano de início."
+     },
+     {
+      "name": "mestrado_novo",
+      "type": "integer",
+      "description": "1 se o programa tem até 4 anos em 2025 (mestrado novo); 0 se tem mais."
+     },
+     {
+      "name": "doutorado_novo",
+      "type": "integer",
+      "description": "1 se o programa tem até 8 anos em 2025 (doutorado novo); 0 se tem mais."
      }
     ],
     "primaryKey": [
@@ -1790,12 +2359,42 @@
    }
   },
   {
-   "name": "tb_f_cpc_enade_curso",
-   "path": "bases_elaboradas/tb_f_cpc_enade_curso.csv",
+   "name": "tb_d_nivel_pos",
+   "path": "bases_elaboradas/tb_d_nivel_pos.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "Tabela fato da qualidade dos cursos de graduação presenciais das IFES: Conceito Enade, IDD e Conceito Preliminar de Curso (CPC) de 2021, 2022 e 2023, e Conceito Enade das licenciaturas e de Medicina em 2025.",
+   "description": "Dimensão dos níveis da pós-graduação stricto sensu com a duração padrão, parâmetros da matrícula de referência do mestrado e do doutorado.",
+   "schema": {
+    "fields": [
+     {
+      "name": "nivel_pos",
+      "type": "string",
+      "description": "Nível: Mestrado ou Doutorado."
+     },
+     {
+      "name": "duracao_padrao_anos",
+      "type": "integer",
+      "description": "Duração padrão do nível, em anos (2 no mestrado e 4 no doutorado)."
+     },
+     {
+      "name": "idade_maxima_novo_anos",
+      "type": "integer",
+      "description": "Idade máxima, em anos, de um programa novo no nível (4 no mestrado e 8 no doutorado)."
+     }
+    ],
+    "primaryKey": [
+     "nivel_pos"
+    ]
+   }
+  },
+  {
+   "name": "tb_f_enade_curso",
+   "path": "bases_elaboradas/tb_f_enade_curso.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Tabela fato do Enade dos cursos de graduação presenciais das IFES: Conceito Enade contínuo de 2021 a 2023; Conceito Enade em faixa e proporção de concluintes no padrão de proficiência das licenciaturas e de Medicina em 2025; e, em 2025, a nota geral média dos concluintes das licenciaturas, dos bacharelados e dos cursos superiores de tecnologia das universidades federais, a partir dos microdados do Inep.",
    "schema": {
     "fields": [
      {
@@ -1826,7 +2425,7 @@
      {
       "name": "grau_academico",
       "type": "string",
-      "description": "Grau acadêmico informado pelo Inep; só consta em 2021 e 2025."
+      "description": "Grau acadêmico: Licenciatura, Bacharelado ou Tecnológico (curso superior de tecnologia); só consta em 2021 e 2025."
      },
      {
       "name": "concluintes_inscritos",
@@ -1841,62 +2440,22 @@
      {
       "name": "enade_continuo",
       "type": "number",
-      "description": "Conceito Enade contínuo (2021 a 2023)."
+      "description": "Conceito Enade contínuo (2021 a 2023); vazio em 2025."
      },
      {
       "name": "enade_faixa",
       "type": "integer",
-      "description": "Conceito Enade em faixa, de 1 a 5 (2025); vazio quando o curso está sem conceito."
-     },
-     {
-      "name": "idd_padronizado",
-      "type": "number",
-      "description": "Nota padronizada do Indicador de Diferença entre os Desempenhos Observado e Esperado (IDD), 2021 a 2023."
-     },
-     {
-      "name": "org_didatico_padronizada",
-      "type": "number",
-      "description": "Nota padronizada da organização didático-pedagógica (questionário do estudante), 2021 a 2023."
-     },
-     {
-      "name": "infraestrutura_padronizada",
-      "type": "number",
-      "description": "Nota padronizada da infraestrutura e instalações físicas (questionário do estudante), 2021 a 2023."
-     },
-     {
-      "name": "ampliacao_formacao_padronizada",
-      "type": "number",
-      "description": "Nota padronizada da oportunidade de ampliação da formação, 2021 a 2023."
-     },
-     {
-      "name": "mestres_padronizado",
-      "type": "number",
-      "description": "Nota padronizada da proporção de docentes mestres, 2021 a 2023."
-     },
-     {
-      "name": "doutores_padronizado",
-      "type": "number",
-      "description": "Nota padronizada da proporção de docentes doutores, 2021 a 2023."
-     },
-     {
-      "name": "regime_trabalho_padronizado",
-      "type": "number",
-      "description": "Nota padronizada do regime de trabalho dos docentes, 2021 a 2023."
-     },
-     {
-      "name": "cpc_continuo",
-      "type": "number",
-      "description": "CPC contínuo (2021 a 2023)."
-     },
-     {
-      "name": "cpc_faixa",
-      "type": "integer",
-      "description": "CPC em faixa, de 1 a 5 (2021 a 2023); vazio quando o curso está sem conceito."
+      "description": "Conceito Enade em faixa, de 1 a 5 (2025, licenciaturas e Medicina); vazio quando o curso está sem conceito e nos bacharelados e tecnológicos de 2025, cujos microdados não o trazem."
      },
      {
       "name": "pct_acima_padrao",
       "type": "number",
-      "description": "Proporção de concluintes participantes no padrão de proficiência ou acima (2025)."
+      "description": "Proporção de concluintes participantes no padrão de proficiência ou acima (2025, licenciaturas e Medicina)."
+     },
+     {
+      "name": "nota_geral_media",
+      "type": "number",
+      "description": "Média da nota geral (NT_GER, de 0 a 100) dos concluintes participantes (presença válida), calculada a partir dos microdados do Enade 2025; consta nas licenciaturas, nos bacharelados e nos cursos superiores de tecnologia de 2025, e fica vazia nos cursos com um só participante válido. Não é comparável entre áreas, pois cada área tem prova própria."
      }
     ],
     "primaryKey": [
@@ -1916,6 +2475,275 @@
       "reference": {
        "resource": "tb_d_curso",
        "fields": "id_curso"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "tb_f_enamed_curso",
+   "path": "bases_elaboradas/tb_f_enamed_curso.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Tabela fato do Enamed de 2026, o exame de Medicina aplicado em 13 de setembro de 2026, por curso presencial de universidade federal da base de IFES, calculada a partir dos microdados do Inep. Cada curso traz os inscritos concluintes e quartanistas e, entre os participantes de ambos os tipos, a nota geral, a proficiência e os acertos por área; a nota não separa concluintes de quartanistas, porque os arquivos de microdados não permitem ligar o tipo de inscrição à nota.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ano",
+      "type": "integer",
+      "description": "Ano do exame (2026)."
+     },
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IFES, chave de tb_d_ifes.csv."
+     },
+     {
+      "name": "id_curso",
+      "type": "integer",
+      "description": "Código do curso, chave de tb_d_curso.csv."
+     },
+     {
+      "name": "id_area_avaliacao",
+      "type": "integer",
+      "description": "Código da área de avaliação do Enade (12, Medicina)."
+     },
+     {
+      "name": "inscritos_concluintes",
+      "type": "integer",
+      "description": "Inscritos concluintes (tipo de inscrição 1)."
+     },
+     {
+      "name": "inscritos_quartanistas",
+      "type": "integer",
+      "description": "Inscritos quartanistas (tipo de inscrição 3)."
+     },
+     {
+      "name": "participantes",
+      "type": "integer",
+      "description": "Participantes com presença válida (concluintes e quartanistas)."
+     },
+     {
+      "name": "nota_geral_media",
+      "type": "number",
+      "description": "Média da nota geral (NT_GER, de 0 a 100) dos participantes com presença válida; vazia no curso sem nota."
+     },
+     {
+      "name": "proficiencia_media",
+      "type": "number",
+      "description": "Média da proficiência (theta da teoria de resposta ao item) dos participantes com presença válida."
+     },
+     {
+      "name": "optaram_enare",
+      "type": "integer",
+      "description": "Inscritos que optaram por usar o resultado do Enamed no Enare, o exame de ingresso na residência."
+     },
+     {
+      "name": "acertos_area_1_media",
+      "type": "number",
+      "description": "Média de acertos em Clínica Médica (16 itens, no máximo)."
+     },
+     {
+      "name": "acertos_area_2_media",
+      "type": "number",
+      "description": "Média de acertos em Pediatria (16 itens, no máximo)."
+     },
+     {
+      "name": "acertos_area_3_media",
+      "type": "number",
+      "description": "Média de acertos em Cirurgia Geral (14 itens, no máximo)."
+     },
+     {
+      "name": "acertos_area_4_media",
+      "type": "number",
+      "description": "Média de acertos em Ginecologia e Obstetrícia (16 itens, no máximo)."
+     },
+     {
+      "name": "acertos_area_5_media",
+      "type": "number",
+      "description": "Média de acertos em Medicina da Família e Comunidade (15 itens, no máximo)."
+     },
+     {
+      "name": "acertos_area_6_media",
+      "type": "number",
+      "description": "Média de acertos em Saúde Coletiva (10 itens, no máximo)."
+     },
+     {
+      "name": "acertos_area_7_media",
+      "type": "number",
+      "description": "Média de acertos em Saúde Mental (10 itens, no máximo)."
+     }
+    ],
+    "primaryKey": [
+     "ano",
+     "id_curso"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ies",
+      "reference": {
+       "resource": "tb_d_ifes",
+       "fields": "id_ies"
+      }
+     },
+     {
+      "fields": "id_curso",
+      "reference": {
+       "resource": "tb_d_curso",
+       "fields": "id_curso"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "tb_f_qualidade_curso",
+   "path": "resultados_elaborados/tb_f_qualidade_curso.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Indicador relativo de qualidade de cada curso de universidade federal: a razão entre a medida do curso e a média dos cursos federais da mesma área no mesmo ciclo. A medida é o Conceito Enade contínuo de 2021 a 2023, a nota geral média dos concluintes no Enade de 2025 e a nota do Enamed de 2026; ficam os cursos com a medida disponível, sem piso de participantes.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ano",
+      "type": "integer",
+      "description": "Ano do ciclo avaliativo (2021, 2022, 2023, 2025 ou 2026)."
+     },
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IFES, chave de tb_d_ifes.csv."
+     },
+     {
+      "name": "id_curso",
+      "type": "integer",
+      "description": "Código do curso, chave de tb_d_curso.csv."
+     },
+     {
+      "name": "id_area_avaliacao",
+      "type": "integer",
+      "description": "Código da área de avaliação do Enade; no Enamed, 12 (Medicina)."
+     },
+     {
+      "name": "medida",
+      "type": "string",
+      "description": "Medida usada no ciclo: enade_continuo, nota_geral_media ou nota_enamed."
+     },
+     {
+      "name": "valor",
+      "type": "number",
+      "description": "Valor da medida no curso."
+     },
+     {
+      "name": "media_federal_area",
+      "type": "number",
+      "description": "Média da medida entre os cursos federais da mesma área e ciclo, sem ponderação."
+     },
+     {
+      "name": "cursos_federais_area",
+      "type": "integer",
+      "description": "Número de cursos federais com a medida na mesma área e ciclo."
+     },
+     {
+      "name": "razao_relativa",
+      "type": "number",
+      "description": "Valor do curso dividido pela média federal da área: acima de 1, o curso está acima da média da rede."
+     },
+     {
+      "name": "peso_concluintes",
+      "type": "integer",
+      "description": "Concluintes inscritos do curso, usados na média ponderada da IFES (no Enamed, os inscritos concluintes)."
+     },
+     {
+      "name": "area_poucos_cursos",
+      "type": "integer",
+      "description": "1 se a área tem menos de 10 cursos federais com a medida no ciclo, caso em que a média da área é menos estável; é só uma observação e não retira o curso."
+     }
+    ],
+    "primaryKey": [
+     "ano",
+     "id_curso"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ies",
+      "reference": {
+       "resource": "tb_d_ifes",
+       "fields": "id_ies"
+      }
+     },
+     {
+      "fields": "id_curso",
+      "reference": {
+       "resource": "tb_d_curso",
+       "fields": "id_curso"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "tb_f_qualidade_ies",
+   "path": "resultados_elaborados/tb_f_qualidade_ies.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Indicador de qualidade da graduação de cada IFES: a média simples das razões relativas dos seus cursos, com as informações de cobertura e, para consulta, a média ponderada pelos concluintes inscritos.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ano",
+      "type": "integer",
+      "description": "Ano do ciclo avaliativo."
+     },
+     {
+      "name": "id_ies",
+      "type": "integer",
+      "description": "Código da IFES, chave de tb_d_ifes.csv."
+     },
+     {
+      "name": "indicador_qualidade",
+      "type": "number",
+      "description": "Média das razões relativas dos cursos, ponderada pelos concluintes inscritos, para consulta."
+     },
+     {
+      "name": "indicador_media_simples",
+      "type": "number",
+      "description": "Indicador de qualidade da IFES: média simples das razões relativas dos cursos; 1 é a média da rede."
+     },
+     {
+      "name": "cursos_avaliados",
+      "type": "integer",
+      "description": "Cursos da IFES com a medida no ciclo."
+     },
+     {
+      "name": "concluintes_cobertos",
+      "type": "integer",
+      "description": "Soma dos concluintes inscritos dos cursos avaliados."
+     },
+     {
+      "name": "cursos_area_poucos_cursos",
+      "type": "integer",
+      "description": "Cursos avaliados em áreas com menos de 10 cursos federais no ciclo."
+     },
+     {
+      "name": "pct_peso_area_poucos_cursos",
+      "type": "number",
+      "description": "Percentual do peso da média ponderada que vem de cursos em áreas com menos de 10 cursos federais."
+     }
+    ],
+    "primaryKey": [
+     "ano",
+     "id_ies"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "id_ies",
+      "reference": {
+       "resource": "tb_d_ifes",
+       "fields": "id_ies"
       }
      }
     ]
@@ -1966,12 +2794,12 @@
    }
   },
   {
-   "name": "tb_f_residencia_programa",
-   "path": "bases_elaboradas/tb_f_residencia_programa.csv",
+   "name": "tb_f_residencia",
+   "path": "bases_elaboradas/tb_f_residencia.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "Tabela fato das bolsas de residência médica e multiprofissional em saúde por programa e instituição, 2026.",
+   "description": "Tabela fato da residência em saúde, médica e multiprofissional, por programa, instituição e IFES de vínculo, com a duração e as bolsas, 2026.",
    "schema": {
     "fields": [
      {
@@ -1982,7 +2810,7 @@
      {
       "name": "id_ies",
       "type": "integer",
-      "description": "Código da IFES, chave de tb_d_ifes.csv."
+      "description": "Código da IFES a que a instituição se vincula, chave de tb_d_ifes.csv."
      },
      {
       "name": "id_hospital",
@@ -2007,7 +2835,7 @@
      {
       "name": "bolsas_r1_concedidas",
       "type": "integer",
-      "description": "Bolsas do primeiro ano concedidas; só consta na residência médica."
+      "description": "Bolsas do primeiro ano concedidas; só na residência médica, vazia na multiprofissional."
      },
      {
       "name": "bolsas_financiadas",
@@ -2041,18 +2869,18 @@
    }
   },
   {
-   "name": "tb_f_residencia_multi_profissao",
-   "path": "bases_elaboradas/tb_f_residencia_multi_profissao.csv",
+   "name": "tb_f_medicina_sem_hu",
+   "path": "bases_elaboradas/tb_f_medicina_sem_hu.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "Tabela fato das bolsas financiadas da residência multiprofissional por categoria profissional, 2026.",
+   "description": "Tabela fato das matrículas de Medicina, por etapa do curso, nas localidades sem hospital universitário próprio, coletadas pela DDES/SESu junto às universidades, 2026.",
    "schema": {
     "fields": [
      {
       "name": "ano",
       "type": "integer",
-      "description": "Ano da base (2026)."
+      "description": "Ano das matrículas (2026)."
      },
      {
       "name": "id_ies",
@@ -2060,32 +2888,30 @@
       "description": "Código da IFES, chave de tb_d_ifes.csv."
      },
      {
-      "name": "id_hospital",
+      "name": "id_municipio",
       "type": "integer",
-      "description": "CNPJ da instituição, chave de tb_d_hospital_residencia.csv."
+      "description": "Código IBGE do município de oferta, chave de tb_d_municipio.csv."
      },
      {
-      "name": "programa",
-      "type": "string",
-      "description": "Nome do programa."
-     },
-     {
-      "name": "profissao",
-      "type": "string",
-      "description": "Categoria profissional."
-     },
-     {
-      "name": "bolsas_financiadas",
+      "name": "matriculas_ano_1_2",
       "type": "integer",
-      "description": "Bolsas financiadas à categoria no programa; as categorias sem bolsa não têm linha."
+      "description": "Matrículas do primeiro e do segundo ano do curso."
+     },
+     {
+      "name": "matriculas_ano_3_4",
+      "type": "integer",
+      "description": "Matrículas do terceiro e do quarto ano."
+     },
+     {
+      "name": "matriculas_ano_5_6",
+      "type": "integer",
+      "description": "Matrículas do quinto e do sexto ano (internato)."
      }
     ],
     "primaryKey": [
      "ano",
      "id_ies",
-     "id_hospital",
-     "programa",
-     "profissao"
+     "id_municipio"
     ],
     "foreignKeys": [
      {
@@ -2096,10 +2922,10 @@
       }
      },
      {
-      "fields": "id_hospital",
+      "fields": "id_municipio",
       "reference": {
-       "resource": "tb_d_hospital_residencia",
-       "fields": "id_hospital"
+       "resource": "tb_d_municipio",
+       "fields": "id_municipio"
       }
      }
     ]

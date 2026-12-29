@@ -156,6 +156,7 @@ tb_d_ifes.csv,observacao,texto,71,60,10,,,"Federalização (ato e data), quando 
 tb_d_ubc.csv,id_ubc,texto,21,0,21,PK,,Código da UBC (UBC01 a UBC21).
 tb_d_ubc.csv,nome_ubc,texto,21,0,21,,,Nome da UBC.
 tb_d_ubc.csv,categoria,texto,21,0,5,,,"Categoria da UBC pelo motor de custo: Estudantes; Infraestrutura; Pessoal e serviços; Operação; Obrigações, transferências e benefícios."
+tb_d_ubc.csv,despesa_pesos,texto,21,0,3,,,"Classe da UBC nos pesos de custo por curso, pelo teste da nota de pesos: especifica (a matrícula de alto score está associada a uma despesa maior que a de baixo score, com significância de 5%), comum (demais UBCs do funcionamento e da manutenção) ou fora_escopo (auxílios, fornecimento de alimentação e despesas de exercícios anteriores, que não entram no cálculo). Nos pesos, entra só o custeio das ações de funcionamento, de reestruturação e de implantação e expansão das IFES."
 tb_d_ubc.csv,descricao,texto,21,0,21,,,Naturezas de despesa (elementos e subitens) que compõem a UBC.
 tb_d_natureza_despesa.csv,id_natureza_despesa,inteiro,596,0,596,PK,,"Natureza de despesa, oito dígitos: categoria, grupo, modalidade, elemento e subitem."
 tb_d_natureza_despesa.csv,nome_natureza_despesa,texto,596,0,438,,,"Nome da natureza (grafia do cadastro de origem, com os erros de codificação corrigidos)."
@@ -165,47 +166,106 @@ tb_d_natureza_despesa.csv,terceirizado,inteiro,596,0,2,,,"1 se é contratação 
 tb_d_fonte_recurso.csv,id_fonte,inteiro,104,0,104,PK,,Código da fonte de recursos.
 tb_d_fonte_recurso.csv,nome_fonte,texto,104,0,61,,,Nome da fonte.
 tb_d_fonte_recurso.csv,id_propria,inteiro,104,0,2,,,"1 se são recursos próprios da UO: especificações 50, 63, 70, 80, 81, 82, 95 e 96 nos códigos de três dígitos; 049, 050, 051, 081, 095 e 096 nos de quatro."
-tb_f_docente_pos_ies.csv,ano,inteiro,866,0,13,PK,,Ano de referência da CAPES.
-tb_f_docente_pos_ies.csv,id_ies,inteiro,866,0,71,PK,tb_d_ifes.id_ies,"Código da IFES, chave de tb_d_ifes.csv."
-tb_f_docente_pos_ies.csv,vinculos_docentes_pos,inteiro,866,0,689,,,"Soma, sobre os programas da IFES, dos docentes da IFES informados pela CAPES; o docente que atua em mais de um programa é contado em cada um."
-tb_f_forca_trabalho_ies.csv,ano,inteiro,1059,0,16,PK,,Ano do Censo.
-tb_f_forca_trabalho_ies.csv,id_ies,inteiro,1059,0,71,PK,tb_d_ifes.id_ies,"Código da IFES, chave de tb_d_ifes.csv."
-tb_f_forca_trabalho_ies.csv,tecnicos,inteiro,1059,0,861,,,Técnico-administrativos em educação da IFES.
-tb_f_forca_trabalho_ies.csv,docentes_integral_de,inteiro,1059,0,834,,,Docentes em exercício em tempo integral com dedicação exclusiva.
-tb_f_forca_trabalho_ies.csv,docentes_integral_sem_de,inteiro,1059,0,390,,,Docentes em exercício em tempo integral sem dedicação exclusiva.
-tb_f_forca_trabalho_ies.csv,docentes_parcial,inteiro,1059,0,316,,,Docentes em exercício em tempo parcial.
-tb_f_aluno_equivalente_grad.csv,ano,inteiro,5804,0,1,PK,,Ano do Censo (2025).
-tb_f_aluno_equivalente_grad.csv,id_ies,inteiro,5804,0,71,PK,tb_d_ifes.id_ies,"Código da IFES, chave de tb_d_ifes.csv."
-tb_f_aluno_equivalente_grad.csv,sigla_ies,texto,5804,0,71,,,Sigla da IFES.
-tb_f_aluno_equivalente_grad.csv,id_curso,inteiro,5804,0,4888,PK,tb_d_curso.id_curso,Código do curso no Censo.
-tb_f_aluno_equivalente_grad.csv,turno,texto,5804,0,4,PK,,"Turno consolidado: M matutino, V vespertino, N noturno, I integral."
-tb_f_aluno_equivalente_grad.csv,id_municipio,inteiro,5804,0,295,,tb_d_municipio.id_municipio,Código IBGE do município de oferta do curso.
-tb_f_aluno_equivalente_grad.csv,id_cine_grau,texto,5804,0,290,,tb_d_cine_duracao.id_cine_grau,"Chave do rótulo-grau CINE, chave de tb_d_cine_duracao.csv."
-tb_f_aluno_equivalente_grad.csv,duracao_padrao_anos,decimal,5804,30,6,,,"Duração padrão $d$ do rótulo-grau, em anos (nota ); vazio quando o rótulo não tem duração definida."
-tb_f_aluno_equivalente_grad.csv,duracao_inteira,inteiro,5804,30,5,,,"Duração padrão arredondada para cima, em anos inteiros ($\lceil d\rceil$); é a usada no cálculo da Matrícula de Referência."
-tb_f_aluno_equivalente_grad.csv,ano_inicio,inteiro,5804,0,119,,,Ano de início do curso.
-tb_f_aluno_equivalente_grad.csv,consolidado,inteiro,5804,0,2,,,1 se o curso tem 10 anos ou mais (Matrícula de Referência pelo MEF); 0 se é curso novo (matrícula observada).
-tb_f_aluno_equivalente_grad.csv,ingressantes,inteiro,5804,0,201,,,Ingressantes do curso-turno em 2025.
-tb_f_aluno_equivalente_grad.csv,concluintes,inteiro,5804,0,155,,,Concluintes do curso-turno em 2025.
-tb_f_aluno_equivalente_grad.csv,matriculas,inteiro,5804,0,666,,,Matrículas observadas do curso-turno em 2025.
-tb_f_aluno_equivalente_grad.csv,excedente,inteiro,5804,0,134,,,"Excedente de ingressantes sobre concluintes, $x=\max(n-c,0)$ (nota )."
-tb_f_aluno_equivalente_grad.csv,num_permanencia,inteiro,5804,0,1272,,,Numerador do Coeficiente de Permanência na janela de três Censos.
-tb_f_aluno_equivalente_grad.csv,den_permanencia,inteiro,5804,0,1358,,,Denominador do Coeficiente de Permanência.
-tb_f_aluno_equivalente_grad.csv,coef_permanencia,decimal,5804,146,4863,,,"Coeficiente de Permanência, razão entre numerador e denominador; vazio sem janela completa."
-tb_f_aluno_equivalente_grad.csv,num_formacao,inteiro,5804,0,340,,,Numerador do Coeficiente de Formação Regular.
-tb_f_aluno_equivalente_grad.csv,den_formacao,inteiro,5804,30,474,,,Denominador do Coeficiente de Formação Regular.
-tb_f_aluno_equivalente_grad.csv,coef_formacao,decimal,5804,616,3653,,,"Coeficiente de Formação Regular, razão entre numerador e denominador; vazio sem janela completa."
-tb_f_aluno_equivalente_grad.csv,coef_permanencia_trunc,decimal,5804,146,4336,,,"Coeficiente de Permanência truncado em $[0,1]$."
-tb_f_aluno_equivalente_grad.csv,coef_formacao_trunc,decimal,5804,616,3215,,,"Coeficiente de Formação Regular truncado em $[0,1]$."
-tb_f_aluno_equivalente_grad.csv,lambda,decimal,5804,0,1,,,"Parâmetro $\lambda$ do MEF (0,6 em 2025)."
-tb_f_aluno_equivalente_grad.csv,coef_continuidade,decimal,5804,618,4813,,,"Coeficiente de Continuidade, $\lambda\mathrm{FCR}+(1-\lambda)\mathrm{FP}$, com os coeficientes truncados."
-tb_f_aluno_equivalente_grad.csv,matricula_referencia,decimal,5804,0,3960,,,"Matrícula de Referência: nos cursos consolidados, $\lceil d\rceil(c+xF_{cont})$, isto é, o estoque regular mais o excedente ponderado pelo Coeficiente de Continuidade; nos novos, a matrícula observada."
-tb_f_aluno_equivalente_grad.csv,origem_referencia,texto,5804,0,2,,,MEF (curso consolidado) ou observada (curso novo).
-tb_f_aluno_equivalente_grad.csv,bonus_turno,decimal,5804,0,3,,,"Bônus do turno do curso (0 a 0,2)."
-tb_f_aluno_equivalente_grad.csv,bonus_interior,decimal,5804,0,9,,,"Bônus de interiorização do município do curso (0 a 0,2)."
-tb_f_aluno_equivalente_grad.csv,bonus_amazonia,decimal,5804,0,2,,,"Bônus da Amazônia Legal (0 ou 0,1)."
-tb_f_aluno_equivalente_grad.csv,fator_bonus,decimal,5804,0,39,,,"Produto dos três fatores, $(1+\text{bônus de turno})(1+\text{interiorização})(1+\text{Amazônia})$."
-tb_f_aluno_equivalente_grad.csv,aluno_equivalente,decimal,5804,0,5037,,,Aluno Equivalente de graduação do curso-turno: Matrícula de Referência vezes o fator de bônus.
+tb_f_orcamento_ifes_ano.csv,ano,inteiro,40062,0,18,PK,,Ano do exercício.
+tb_f_orcamento_ifes_ano.csv,id_uo,texto,40062,0,71,PK,tb_d_ifes.id_uo,"Código da unidade orçamentária da IFES, chave de tb_d_ifes.csv."
+tb_f_orcamento_ifes_ano.csv,id_esfera,texto,40062,0,2,PK,,"Esfera orçamentária: 10, orçamento fiscal; 20, orçamento da seguridade social."
+tb_f_orcamento_ifes_ano.csv,id_funcao,texto,40062,0,4,PK,,"Código da função, com dois dígitos: 09 previdência social, 12 educação, 28 encargos especiais e 99 reserva de contingência."
+tb_f_orcamento_ifes_ano.csv,id_subfuncao,texto,40062,0,20,PK,,"Código da subfunção; com a função, é a chave de tb_d_subfuncao.csv."
+tb_f_orcamento_ifes_ano.csv,id_programa,texto,40062,0,27,PK,tb_d_programa.id_programa,"Código do programa orçamentário, chave de tb_d_programa.csv; os programas mudam com o plano plurianual."
+tb_f_orcamento_ifes_ano.csv,id_acao,texto,40062,0,224,PK,tb_d_acao_orcamentaria.id_acao,"Código da ação orçamentária, chave de tb_d_acao_orcamentaria.csv."
+tb_f_orcamento_ifes_ano.csv,id_fonte,texto,40062,0,71,PK,tb_d_fonte_recurso.id_fonte,"Código da fonte de recursos, chave de tb_d_fonte_recurso.csv."
+tb_f_orcamento_ifes_ano.csv,id_gnd,texto,40062,0,5,PK,tb_d_gnd.id_gnd,"Grupo de natureza da despesa, chave de tb_d_gnd.csv."
+tb_f_orcamento_ifes_ano.csv,id_resultado_primario,texto,40062,0,8,PK,tb_d_resultado_primario.id_resultado_primario,"Identificador de resultado primário, chave de tb_d_resultado_primario.csv."
+tb_f_orcamento_ifes_ano.csv,ploa,inteiro,40062,0,20822,,,"Valor da proposta de lei orçamentária (PLOA), em reais."
+tb_f_orcamento_ifes_ano.csv,loa_ajustada,inteiro,40062,0,21185,,,"Valor da LOA (ajustado), em reais."
+tb_f_orcamento_ifes_ano.csv,dotacao_atual,inteiro,40062,0,28041,,,"Dotação atual, em reais."
+tb_f_orcamento_ifes_ano.csv,empenhado,decimal,40062,0,31155,,,"Valor empenhado no ano, em reais: soma das duas colunas de empenhado do SIOP (inscrito em RAP não processado e demais). Em 2026, ano em execução, é a dotação atual menos o disponível."
+tb_f_orcamento_ifes_ano.csv,empenhado_inscrito_rap_np,decimal,40062,3220,17829,,,"Parte do empenhado que ficou inscrita em restos a pagar não processados ao fim do ano (empenhado não liquidado), em reais; nula quando não houve inscrição."
+tb_f_orcamento_ifes_ano.csv,disponivel,decimal,40062,0,23414,,,"Dotação ainda não empenhada, em reais, como calculada pelo SIOP. De 2010 a 2025 a diferença para a dotação atual menos o empenhado é menor que 3% da dotação em todos os anos (a maior, em 2012)."
+tb_f_rap_ifes_ano.csv,ano,inteiro,30192,0,16,PK,,Ano do exercício.
+tb_f_rap_ifes_ano.csv,id_uo,texto,30192,0,71,PK,tb_d_ifes.id_uo,"Código da unidade orçamentária da IFES, chave de tb_d_ifes.csv."
+tb_f_rap_ifes_ano.csv,id_esfera,texto,30192,0,2,PK,,"Esfera orçamentária: 10, orçamento fiscal; 20, orçamento da seguridade social."
+tb_f_rap_ifes_ano.csv,id_funcao,texto,30192,0,3,PK,,"Código da função, com dois dígitos: 09 previdência social, 12 educação, 28 encargos especiais e 99 reserva de contingência."
+tb_f_rap_ifes_ano.csv,id_subfuncao,texto,30192,0,19,PK,,"Código da subfunção; com a função, é a chave de tb_d_subfuncao.csv."
+tb_f_rap_ifes_ano.csv,id_programa,texto,30192,0,25,PK,tb_d_programa.id_programa,"Código do programa orçamentário, chave de tb_d_programa.csv; os programas mudam com o plano plurianual."
+tb_f_rap_ifes_ano.csv,id_acao,texto,30192,0,206,PK,tb_d_acao_orcamentaria.id_acao,"Código da ação orçamentária, chave de tb_d_acao_orcamentaria.csv."
+tb_f_rap_ifes_ano.csv,id_fonte,texto,30192,0,57,PK,tb_d_fonte_recurso.id_fonte,"Código da fonte de recursos, chave de tb_d_fonte_recurso.csv."
+tb_f_rap_ifes_ano.csv,id_gnd,texto,30192,0,4,PK,tb_d_gnd.id_gnd,"Grupo de natureza da despesa, chave de tb_d_gnd.csv."
+tb_f_rap_ifes_ano.csv,id_resultado_primario,texto,30192,0,6,PK,tb_d_resultado_primario.id_resultado_primario,"Identificador de resultado primário, chave de tb_d_resultado_primario.csv."
+tb_f_rap_ifes_ano.csv,rap_np_inscrito,decimal,30192,0,17813,,,"RAP não processado inscrito no ano, em reais: o empenhado do exercício anterior que não foi liquidado."
+tb_f_rap_ifes_ano.csv,rap_np_cancelado,decimal,30192,0,15846,,,"RAP não processado cancelado no ano, em reais. Sempre positivo: a origem traz o valor negativo até 2014 e positivo desde 2015."
+tb_f_rap_ifes_ano.csv,rap_np_a_pagar,decimal,30192,0,16791,,,"RAP não processado a pagar no ano, em reais."
+tb_f_rap_ifes_ano.csv,rap_np_liquidado_a_pagar,decimal,30192,1299,3694,,,"RAP não processado já liquidado e ainda a pagar, em reais."
+tb_f_rap_ifes_ano.csv,rap_exercicios_anteriores,decimal,30192,0,15236,,,"Coluna do SIOP RAP Exercícios Anteriores, em reais, mantida como na origem; não é parte do RAP a pagar da linha."
+tb_f_custeio_ubc.csv,ano,inteiro,40504,0,16,PK,,Ano do exercício.
+tb_f_custeio_ubc.csv,id_fonte,texto,40504,0,35,PK,tb_d_fonte_recurso.id_fonte,"Código da fonte de recursos, chave de tb_d_fonte_recurso.csv."
+tb_f_custeio_ubc.csv,id_acao,texto,40504,0,136,PK,tb_d_acao_orcamentaria.id_acao,"Código da ação orçamentária, chave de tb_d_acao_orcamentaria.csv."
+tb_f_custeio_ubc.csv,id_natureza_despesa,texto,40504,0,598,PK,tb_d_natureza_despesa.id_natureza_despesa,"Natureza de despesa de oito dígitos, chave de tb_d_natureza_despesa.csv; cinco naturezas (R\$5,2 mil no período) não constam da dimensão."
+tb_f_custeio_ubc.csv,id_gnd,texto,40504,0,1,PK,tb_d_gnd.id_gnd,"Grupo de natureza da despesa, chave de tb_d_gnd.csv; vale 3 em todas as linhas."
+tb_f_custeio_ubc.csv,id_resultado_primario,texto,40504,0,1,PK,tb_d_resultado_primario.id_resultado_primario,"Identificador de resultado primário, chave de tb_d_resultado_primario.csv; vale 2 em todas as linhas."
+tb_f_custeio_ubc.csv,empenhado,decimal,40504,0,35859,,,"Valor empenhado no ano, em reais nominais, da rede das 71 IFES."
+tb_d_acao_orcamentaria.csv,id_acao,texto,224,0,224,PK,,"Código da ação, quatro caracteres."
+tb_d_acao_orcamentaria.csv,descricao,texto,224,0,223,,,"Descrição da ação, a mais recente."
+tb_d_acao_orcamentaria.csv,ano_ini,inteiro,224,0,14,,,Primeiro ano com valor na base.
+tb_d_acao_orcamentaria.csv,ano_fim,inteiro,224,0,16,,,Último ano com valor na base.
+tb_d_acao_orcamentaria.csv,tipo_acao,texto,224,0,3,,,"Tipo da ação: atividade, projeto ou operação especial."
+tb_d_acao_orcamentaria.csv,tema_acao,texto,224,0,15,,,"Tema da ação, em 15 grupos (por exemplo, funcionamento, obras do REUNI, assistência estudantil)."
+tb_d_programa.csv,id_programa,texto,27,0,27,PK,,"Código do programa, quatro dígitos."
+tb_d_programa.csv,descricao,texto,27,0,25,,,"Descrição do programa, a mais recente."
+tb_d_programa.csv,ano_ini,inteiro,27,0,7,,,Primeiro ano com valor na base.
+tb_d_programa.csv,ano_fim,inteiro,27,0,9,,,Último ano com valor na base.
+tb_d_subfuncao.csv,id_funcao,texto,21,0,4,PK,,"Código da função, dois dígitos."
+tb_d_subfuncao.csv,id_subfuncao,texto,21,0,20,PK,,"Código da subfunção, três dígitos."
+tb_d_subfuncao.csv,descricao,texto,21,0,20,,,"Descrição da subfunção, a mais recente."
+tb_d_subfuncao.csv,ano_ini,inteiro,21,0,6,,,Primeiro ano com valor na base.
+tb_d_subfuncao.csv,ano_fim,inteiro,21,0,8,,,Último ano com valor na base.
+tb_d_resultado_primario.csv,id_resultado_primario,texto,8,0,8,PK,,Código do identificador de resultado primário.
+tb_d_resultado_primario.csv,descricao,texto,8,0,8,,,Descrição do identificador.
+tb_d_resultado_primario.csv,ano_ini,inteiro,8,0,6,,,Primeiro ano com valor na base.
+tb_d_resultado_primario.csv,ano_fim,inteiro,8,0,5,,,Último ano com valor na base.
+tb_d_gnd.csv,id_gnd,texto,5,0,5,PK,,Código do grupo de natureza da despesa.
+tb_d_gnd.csv,descricao,texto,5,0,5,,,Descrição do grupo.
+tb_d_gnd.csv,ano_ini,inteiro,5,0,2,,,Primeiro ano com valor na base.
+tb_d_gnd.csv,ano_fim,inteiro,5,0,3,,,Último ano com valor na base.
+tb_f_forca_trabalho_ies.csv,ano,inteiro,1061,0,16,PK,,Ano do Censo.
+tb_f_forca_trabalho_ies.csv,id_ies,inteiro,1061,0,71,PK,tb_d_ifes.id_ies,"Código da IFES, chave de tb_d_ifes.csv."
+tb_f_forca_trabalho_ies.csv,tecnicos,inteiro,1061,2,861,,,Técnico-administrativos em educação da IFES.
+tb_f_forca_trabalho_ies.csv,docentes_integral_de,inteiro,1061,2,834,,,Docentes em exercício em tempo integral com dedicação exclusiva.
+tb_f_forca_trabalho_ies.csv,docentes_integral_sem_de,inteiro,1061,2,390,,,Docentes em exercício em tempo integral sem dedicação exclusiva.
+tb_f_forca_trabalho_ies.csv,docentes_parcial,inteiro,1061,2,316,,,Docentes em exercício em tempo parcial.
+tb_f_forca_trabalho_ies.csv,vinculos_docentes_pos,inteiro,1061,195,689,,,"De 2013 em diante: soma, sobre os programas da IFES, dos docentes da IFES informados pela CAPES; o docente que atua em mais de um programa é contado em cada um. Vazia antes de 2013."
+tb_f_aluno_equivalente_grad.csv,ano,inteiro,45268,0,8,PK,,Ano do Censo (2018 a 2025).
+tb_f_aluno_equivalente_grad.csv,id_ies,inteiro,45268,0,71,PK,tb_d_ifes.id_ies,"Código da IFES, chave de tb_d_ifes.csv."
+tb_f_aluno_equivalente_grad.csv,sigla_ies,texto,45268,0,71,,,Sigla da IFES.
+tb_f_aluno_equivalente_grad.csv,id_curso,inteiro,45268,0,5235,PK,tb_d_curso.id_curso,Código do curso no Censo.
+tb_f_aluno_equivalente_grad.csv,turno,texto,45268,0,4,PK,,"Turno consolidado: M matutino, V vespertino, N noturno, I integral."
+tb_f_aluno_equivalente_grad.csv,id_municipio,inteiro,45268,0,304,,tb_d_municipio.id_municipio,Código IBGE do município de oferta do curso.
+tb_f_aluno_equivalente_grad.csv,id_cine_grau,texto,45268,0,301,,tb_d_cine_duracao.id_cine_grau,"Chave do rótulo-grau CINE, chave de tb_d_cine_duracao.csv."
+tb_f_aluno_equivalente_grad.csv,duracao_padrao_anos,decimal,45268,889,6,,,"Duração padrão $d$ do rótulo-grau, em anos (nota ); vazio quando o rótulo não tem duração definida."
+tb_f_aluno_equivalente_grad.csv,duracao_inteira,inteiro,45268,889,5,,,"Duração padrão arredondada para cima, em anos inteiros ($\lceil d\rceil$); é a usada no cálculo da Matrícula de Referência."
+tb_f_aluno_equivalente_grad.csv,ano_inicio,inteiro,45268,0,120,,,Ano de início do curso.
+tb_f_aluno_equivalente_grad.csv,consolidado,inteiro,45268,0,2,,,1 se o curso tem 10 anos ou mais (Matrícula de Referência pelo MEF); 0 se é curso novo (matrícula observada).
+tb_f_aluno_equivalente_grad.csv,ingressantes,inteiro,45268,0,349,,,Ingressantes do curso-turno no ano.
+tb_f_aluno_equivalente_grad.csv,concluintes,inteiro,45268,0,243,,,Concluintes do curso-turno no ano.
+tb_f_aluno_equivalente_grad.csv,matriculas,inteiro,45268,0,1104,,,Matrículas observadas do curso-turno no ano.
+tb_f_aluno_equivalente_grad.csv,excedente,inteiro,45268,0,255,,,"Excedente de ingressantes sobre concluintes, $x=\max(n-c,0)$ (nota )."
+tb_f_aluno_equivalente_grad.csv,num_permanencia,inteiro,45268,0,2236,,,Numerador do Coeficiente de Permanência na janela de três Censos.
+tb_f_aluno_equivalente_grad.csv,den_permanencia,inteiro,45268,0,2300,,,Denominador do Coeficiente de Permanência.
+tb_f_aluno_equivalente_grad.csv,coef_permanencia,decimal,45268,1309,28738,,,"Coeficiente de Permanência, razão entre numerador e denominador; vazio sem janela completa."
+tb_f_aluno_equivalente_grad.csv,num_formacao,inteiro,45268,0,548,,,Numerador do Coeficiente de Formação Regular.
+tb_f_aluno_equivalente_grad.csv,den_formacao,inteiro,45268,889,795,,,Denominador do Coeficiente de Formação Regular.
+tb_f_aluno_equivalente_grad.csv,coef_formacao,decimal,45268,6967,14238,,,"Coeficiente de Formação Regular, razão entre numerador e denominador; vazio sem janela completa."
+tb_f_aluno_equivalente_grad.csv,coef_permanencia_trunc,decimal,45268,1309,24441,,,"Coeficiente de Permanência truncado em $[0,1]$."
+tb_f_aluno_equivalente_grad.csv,coef_formacao_trunc,decimal,45268,6967,12577,,,"Coeficiente de Formação Regular truncado em $[0,1]$."
+tb_f_aluno_equivalente_grad.csv,lambda,decimal,45268,0,1,,,"Parâmetro $\lambda$ do MEF (0,6)."
+tb_f_aluno_equivalente_grad.csv,coef_continuidade,decimal,45268,7048,34851,,,"Coeficiente de Continuidade, $\lambda\mathrm{FCR}+(1-\lambda)\mathrm{FP}$, com os coeficientes truncados."
+tb_f_aluno_equivalente_grad.csv,matricula_referencia,decimal,45268,0,24542,,,"Matrícula de Referência: nos cursos consolidados, $\lceil d\rceil(c+xF_{cont})$, isto é, o estoque regular mais o excedente ponderado pelo Coeficiente de Continuidade; nos novos, a matrícula observada."
+tb_f_aluno_equivalente_grad.csv,origem_referencia,texto,45268,0,2,,,MEF (curso consolidado) ou observada (curso novo).
+tb_f_aluno_equivalente_grad.csv,bonus_turno,decimal,45268,0,3,,,"Bônus do turno do curso (0 a 0,2)."
+tb_f_aluno_equivalente_grad.csv,bonus_interior,decimal,45268,0,9,,,"Bônus de interiorização do município do curso (0 a 0,2)."
+tb_f_aluno_equivalente_grad.csv,bonus_amazonia,decimal,45268,0,2,,,"Bônus da Amazônia Legal (0 ou 0,1)."
+tb_f_aluno_equivalente_grad.csv,fator_bonus,decimal,45268,0,39,,,"Produto dos três fatores, $(1+\text{bônus de turno})(1+\text{interiorização})(1+\text{Amazônia})$."
+tb_f_aluno_equivalente_grad.csv,aluno_equivalente,decimal,45268,0,29994,,,Aluno Equivalente de graduação do curso-turno: Matrícula de Referência vezes o fator de bônus.
 tb_d_matriz_financiamento.csv,id_matriz,inteiro,18,0,18,PK,,Código do modelo de financiamento no SIMEC.
 tb_d_matriz_financiamento.csv,nome_matriz,texto,18,0,18,,,Nome do modelo de financiamento.
 tb_f_ploa_matriz_ies.csv,ano,inteiro,3736,0,6,PK,,Ano do PLOA.
@@ -223,6 +283,8 @@ tb_f_nota_capes_programa.csv,ano,inteiro,5640,0,2,PK,,Ano da base da CAPES (2024
 tb_f_nota_capes_programa.csv,id_ies,inteiro,5640,0,71,PK,tb_d_ifes.id_ies,"Código da IFES, chave de tb_d_ifes.csv."
 tb_f_nota_capes_programa.csv,id_programa,texto,5640,0,2675,PK,tb_d_programa_pos.id_programa,"Código do programa na CAPES, chave de tb_d_programa_pos.csv."
 tb_f_nota_capes_programa.csv,nota_programa,texto,5640,0,8,,,"Nota do programa de 1 a 7 ou A, como informada pela CAPES (A é a categoria não numérica da CAPES, para programas sem nota numérica)."
+tb_f_nota_capes_programa.csv,nota_mestrado,inteiro,5640,0,7,,,"Nota do programa no mestrado, de 1 a 7: repete a nota da CAPES e, no conceito A, é substituída por 3."
+tb_f_nota_capes_programa.csv,nota_doutorado,inteiro,5640,0,7,,,"Nota do programa no doutorado, de 1 a 7: repete a nota da CAPES e, no conceito A, é substituída por 4."
 tb_d_programa_pos.csv,id_programa,texto,2675,0,2675,PK,,Código do programa na CAPES.
 tb_d_programa_pos.csv,nome_programa,texto,2675,0,1203,,,Nome do programa.
 tb_d_programa_pos.csv,area_avaliacao,texto,2675,0,50,,,Área de avaliação da CAPES.
@@ -230,44 +292,78 @@ tb_d_programa_pos.csv,grande_area,texto,2675,0,9,,,Grande área do conhecimento.
 tb_d_programa_pos.csv,ano_inicio_programa,inteiro,2675,0,67,,,Ano de início do programa.
 tb_d_programa_pos.csv,modalidade,texto,2675,152,2,,,Acadêmico ou profissional; vazio nos programas que não constam da base de 2024.
 tb_d_programa_pos.csv,grau_programa,texto,2675,152,6,,,"Níveis oferecidos (mestrado, doutorado, mestrado profissional e combinações); vazio nos programas que não constam da base de 2024."
-tb_f_cpc_enade_curso.csv,ano,inteiro,4255,0,4,PK,,Ano do ciclo avaliativo do Enade.
-tb_f_cpc_enade_curso.csv,id_ies,inteiro,4255,0,71,,tb_d_ifes.id_ies,"Código da IFES, chave de tb_d_ifes.csv."
-tb_f_cpc_enade_curso.csv,id_curso,inteiro,4255,0,3186,PK,tb_d_curso.id_curso,"Código do curso, chave de tb_d_curso.csv."
-tb_f_cpc_enade_curso.csv,id_area_avaliacao,inteiro,4255,0,75,,,Código da área de avaliação do Enade.
-tb_f_cpc_enade_curso.csv,nome_area_avaliacao,texto,4255,0,91,,,Nome da área de avaliação.
-tb_f_cpc_enade_curso.csv,grau_academico,texto,4255,1649,4,,,Grau acadêmico informado pelo Inep; só consta em 2021 e 2025.
-tb_f_cpc_enade_curso.csv,concluintes_inscritos,inteiro,4255,0,251,,,Concluintes inscritos no Enade.
-tb_f_cpc_enade_curso.csv,concluintes_participantes,inteiro,4255,4,207,,,Concluintes participantes do Enade.
-tb_f_cpc_enade_curso.csv,enade_continuo,decimal,4255,1211,2005,,,Conceito Enade contínuo (2021 a 2023).
-tb_f_cpc_enade_curso.csv,enade_faixa,inteiro,4255,3145,5,,,"Conceito Enade em faixa, de 1 a 5 (2025); vazio quando o curso está sem conceito."
-tb_f_cpc_enade_curso.csv,idd_padronizado,decimal,4255,1238,2147,,,"Nota padronizada do Indicador de Diferença entre os Desempenhos Observado e Esperado (IDD), 2021 a 2023."
-tb_f_cpc_enade_curso.csv,org_didatico_padronizada,decimal,4255,1209,2231,,,"Nota padronizada da organização didático-pedagógica (questionário do estudante), 2021 a 2023."
-tb_f_cpc_enade_curso.csv,infraestrutura_padronizada,decimal,4255,1137,2260,,,"Nota padronizada da infraestrutura e instalações físicas (questionário do estudante), 2021 a 2023."
-tb_f_cpc_enade_curso.csv,ampliacao_formacao_padronizada,decimal,4255,1137,2133,,,"Nota padronizada da oportunidade de ampliação da formação, 2021 a 2023."
-tb_f_cpc_enade_curso.csv,mestres_padronizado,decimal,4255,1121,1024,,,"Nota padronizada da proporção de docentes mestres, 2021 a 2023."
-tb_f_cpc_enade_curso.csv,doutores_padronizado,decimal,4255,1121,1283,,,"Nota padronizada da proporção de docentes doutores, 2021 a 2023."
-tb_f_cpc_enade_curso.csv,regime_trabalho_padronizado,decimal,4255,1121,64,,,"Nota padronizada do regime de trabalho dos docentes, 2021 a 2023."
-tb_f_cpc_enade_curso.csv,cpc_continuo,decimal,4255,1216,1944,,,CPC contínuo (2021 a 2023).
-tb_f_cpc_enade_curso.csv,cpc_faixa,inteiro,4255,1216,4,,,"CPC em faixa, de 1 a 5 (2021 a 2023); vazio quando o curso está sem conceito."
-tb_f_cpc_enade_curso.csv,pct_acima_padrao,decimal,4255,3154,334,,,Proporção de concluintes participantes no padrão de proficiência ou acima (2025).
+tb_d_programa_pos.csv,idade_programa,inteiro,2675,0,67,,,"Idade do programa em 2025, em anos: 2025 menos o ano de início."
+tb_d_programa_pos.csv,mestrado_novo,inteiro,2675,0,2,,,1 se o programa tem até 4 anos em 2025 (mestrado novo); 0 se tem mais.
+tb_d_programa_pos.csv,doutorado_novo,inteiro,2675,0,2,,,1 se o programa tem até 8 anos em 2025 (doutorado novo); 0 se tem mais.
+tb_d_nivel_pos.csv,nivel_pos,texto,2,0,2,PK,,Nível: Mestrado ou Doutorado.
+tb_d_nivel_pos.csv,duracao_padrao_anos,inteiro,2,0,2,,,"Duração padrão do nível, em anos (2 no mestrado e 4 no doutorado)."
+tb_d_nivel_pos.csv,idade_maxima_novo_anos,inteiro,2,0,2,,,"Idade máxima, em anos, de um programa novo no nível (4 no mestrado e 8 no doutorado)."
+tb_f_enade_curso.csv,ano,inteiro,4732,0,4,PK,,Ano do ciclo avaliativo do Enade.
+tb_f_enade_curso.csv,id_ies,inteiro,4732,0,71,,tb_d_ifes.id_ies,"Código da IFES, chave de tb_d_ifes.csv."
+tb_f_enade_curso.csv,id_curso,inteiro,4732,0,3200,PK,tb_d_curso.id_curso,"Código do curso, chave de tb_d_curso.csv."
+tb_f_enade_curso.csv,id_area_avaliacao,inteiro,4732,0,75,,,Código da área de avaliação do Enade.
+tb_f_enade_curso.csv,nome_area_avaliacao,texto,4732,0,91,,,Nome da área de avaliação.
+tb_f_enade_curso.csv,grau_academico,texto,4732,1649,3,,,"Grau acadêmico: Licenciatura, Bacharelado ou Tecnológico (curso superior de tecnologia); só consta em 2021 e 2025."
+tb_f_enade_curso.csv,concluintes_inscritos,inteiro,4732,0,268,,,Concluintes inscritos no Enade.
+tb_f_enade_curso.csv,concluintes_participantes,inteiro,4732,4,221,,,Concluintes participantes do Enade.
+tb_f_enade_curso.csv,enade_continuo,decimal,4732,1688,2005,,,Conceito Enade contínuo (2021 a 2023); vazio em 2025.
+tb_f_enade_curso.csv,enade_faixa,inteiro,4732,3622,5,,,"Conceito Enade em faixa, de 1 a 5 (2025, licenciaturas e Medicina); vazio quando o curso está sem conceito e nos bacharelados e tecnológicos de 2025, cujos microdados não o trazem."
+tb_f_enade_curso.csv,pct_acima_padrao,decimal,4732,3631,334,,,"Proporção de concluintes participantes no padrão de proficiência ou acima (2025, licenciaturas e Medicina)."
+tb_f_enade_curso.csv,nota_geral_media,decimal,4732,3226,1476,,,"Média da nota geral (NT_GER, de 0 a 100) dos concluintes participantes (presença válida), calculada a partir dos microdados do Enade 2025; consta nas licenciaturas, nos bacharelados e nos cursos superiores de tecnologia de 2025, e fica vazia nos cursos com um só participante válido. Não é comparável entre áreas, pois cada área tem prova própria."
+tb_f_enamed_curso.csv,ano,inteiro,78,0,1,PK,,Ano do exame (2026).
+tb_f_enamed_curso.csv,id_ies,inteiro,78,0,59,,tb_d_ifes.id_ies,"Código da IFES, chave de tb_d_ifes.csv."
+tb_f_enamed_curso.csv,id_curso,inteiro,78,0,78,PK,tb_d_curso.id_curso,"Código do curso, chave de tb_d_curso.csv."
+tb_f_enamed_curso.csv,id_area_avaliacao,inteiro,78,0,1,,,"Código da área de avaliação do Enade (12, Medicina)."
+tb_f_enamed_curso.csv,inscritos_concluintes,inteiro,78,0,49,,,Inscritos concluintes (tipo de inscrição 1).
+tb_f_enamed_curso.csv,inscritos_quartanistas,inteiro,78,0,53,,,Inscritos quartanistas (tipo de inscrição 3).
+tb_f_enamed_curso.csv,participantes,inteiro,78,0,65,,,Participantes com presença válida (concluintes e quartanistas).
+tb_f_enamed_curso.csv,nota_geral_media,decimal,78,1,77,,,"Média da nota geral (NT_GER, de 0 a 100) dos participantes com presença válida; vazia no curso sem nota."
+tb_f_enamed_curso.csv,proficiencia_media,decimal,78,1,74,,,Média da proficiência (theta da teoria de resposta ao item) dos participantes com presença válida.
+tb_f_enamed_curso.csv,optaram_enare,inteiro,78,0,48,,,"Inscritos que optaram por usar o resultado do Enamed no Enare, o exame de ingresso na residência."
+tb_f_enamed_curso.csv,acertos_area_1_media,decimal,78,1,74,,,"Média de acertos em Clínica Médica (16 itens, no máximo)."
+tb_f_enamed_curso.csv,acertos_area_2_media,decimal,78,1,76,,,"Média de acertos em Pediatria (16 itens, no máximo)."
+tb_f_enamed_curso.csv,acertos_area_3_media,decimal,78,1,71,,,"Média de acertos em Cirurgia Geral (14 itens, no máximo)."
+tb_f_enamed_curso.csv,acertos_area_4_media,decimal,78,1,74,,,"Média de acertos em Ginecologia e Obstetrícia (16 itens, no máximo)."
+tb_f_enamed_curso.csv,acertos_area_5_media,decimal,78,1,76,,,"Média de acertos em Medicina da Família e Comunidade (15 itens, no máximo)."
+tb_f_enamed_curso.csv,acertos_area_6_media,decimal,78,1,75,,,"Média de acertos em Saúde Coletiva (10 itens, no máximo)."
+tb_f_enamed_curso.csv,acertos_area_7_media,decimal,78,1,76,,,"Média de acertos em Saúde Mental (10 itens, no máximo)."
+tb_f_qualidade_curso.csv,ano,inteiro,4627,0,5,PK,,"Ano do ciclo avaliativo (2021, 2022, 2023, 2025 ou 2026)."
+tb_f_qualidade_curso.csv,id_ies,inteiro,4627,0,71,,tb_d_ifes.id_ies,"Código da IFES, chave de tb_d_ifes.csv."
+tb_f_qualidade_curso.csv,id_curso,inteiro,4627,0,3167,PK,tb_d_curso.id_curso,"Código do curso, chave de tb_d_curso.csv."
+tb_f_qualidade_curso.csv,id_area_avaliacao,inteiro,4627,0,75,,,"Código da área de avaliação do Enade; no Enamed, 12 (Medicina)."
+tb_f_qualidade_curso.csv,medida,texto,4627,0,3,,,"Medida usada no ciclo: enade_continuo, nota_geral_media ou nota_enamed."
+tb_f_qualidade_curso.csv,valor,decimal,4627,0,3553,,,Valor da medida no curso.
+tb_f_qualidade_curso.csv,media_federal_area,decimal,4627,0,105,,,"Média da medida entre os cursos federais da mesma área e ciclo, sem ponderação."
+tb_f_qualidade_curso.csv,cursos_federais_area,inteiro,4627,0,63,,,Número de cursos federais com a medida na mesma área e ciclo.
+tb_f_qualidade_curso.csv,razao_relativa,decimal,4627,1,4457,,,"Valor do curso dividido pela média federal da área: acima de 1, o curso está acima da média da rede."
+tb_f_qualidade_curso.csv,peso_concluintes,inteiro,4627,0,265,,,"Concluintes inscritos do curso, usados na média ponderada da IFES (no Enamed, os inscritos concluintes)."
+tb_f_qualidade_curso.csv,area_poucos_cursos,inteiro,4627,0,2,,,"1 se a área tem menos de 10 cursos federais com a medida no ciclo, caso em que a média da área é menos estável; é só uma observação e não retira o curso."
+tb_f_qualidade_ies.csv,ano,inteiro,337,0,5,PK,,Ano do ciclo avaliativo.
+tb_f_qualidade_ies.csv,id_ies,inteiro,337,0,71,PK,tb_d_ifes.id_ies,"Código da IFES, chave de tb_d_ifes.csv."
+tb_f_qualidade_ies.csv,indicador_qualidade,decimal,337,0,336,,,"Média das razões relativas dos cursos, ponderada pelos concluintes inscritos, para consulta."
+tb_f_qualidade_ies.csv,indicador_media_simples,decimal,337,0,337,,,Indicador de qualidade da IFES: média simples das razões relativas dos cursos; 1 é a média da rede.
+tb_f_qualidade_ies.csv,cursos_avaliados,inteiro,337,0,41,,,Cursos da IFES com a medida no ciclo.
+tb_f_qualidade_ies.csv,concluintes_cobertos,inteiro,337,0,298,,,Soma dos concluintes inscritos dos cursos avaliados.
+tb_f_qualidade_ies.csv,cursos_area_poucos_cursos,inteiro,337,0,5,,,Cursos avaliados em áreas com menos de 10 cursos federais no ciclo.
+tb_f_qualidade_ies.csv,pct_peso_area_poucos_cursos,decimal,337,0,41,,,Percentual do peso da média ponderada que vem de cursos em áreas com menos de 10 cursos federais.
 tb_d_hospital_residencia.csv,id_hospital,inteiro,88,0,88,PK,,CNPJ da instituição.
 tb_d_hospital_residencia.csv,razao_social,texto,88,0,64,,,Razão social.
 tb_d_hospital_residencia.csv,nome_fantasia,texto,88,0,88,,,Nome fantasia.
 tb_d_hospital_residencia.csv,id_ies,inteiro,88,0,61,,tb_d_ifes.id_ies,"Código da IFES a que a instituição se vincula, chave de tb_d_ifes.csv."
-tb_f_residencia_programa.csv,ano,inteiro,1847,0,1,PK,,Ano da base (2026).
-tb_f_residencia_programa.csv,id_ies,inteiro,1847,0,61,PK,tb_d_ifes.id_ies,"Código da IFES, chave de tb_d_ifes.csv."
-tb_f_residencia_programa.csv,id_hospital,inteiro,1847,0,88,PK,tb_d_hospital_residencia.id_hospital,"CNPJ da instituição, chave de tb_d_hospital_residencia.csv."
-tb_f_residencia_programa.csv,tipo_residencia,texto,1847,0,2,PK,,Médica ou Multiprofissional.
-tb_f_residencia_programa.csv,programa,texto,1847,0,248,PK,,Nome do programa (especialidade ou área).
-tb_f_residencia_programa.csv,duracao_anos,inteiro,1847,0,5,,,"Duração do programa, em anos."
-tb_f_residencia_programa.csv,bolsas_r1_concedidas,inteiro,1847,382,24,,,Bolsas do primeiro ano concedidas; só consta na residência médica.
-tb_f_residencia_programa.csv,bolsas_financiadas,inteiro,1847,0,36,,,Bolsas financiadas.
-tb_f_residencia_multi_profissao.csv,ano,inteiro,949,0,1,PK,,Ano da base (2026).
-tb_f_residencia_multi_profissao.csv,id_ies,inteiro,949,0,53,PK,tb_d_ifes.id_ies,"Código da IFES, chave de tb_d_ifes.csv."
-tb_f_residencia_multi_profissao.csv,id_hospital,inteiro,949,0,54,PK,tb_d_hospital_residencia.id_hospital,"CNPJ da instituição, chave de tb_d_hospital_residencia.csv."
-tb_f_residencia_multi_profissao.csv,programa,texto,949,0,107,PK,,Nome do programa.
-tb_f_residencia_multi_profissao.csv,profissao,texto,949,0,15,PK,,Categoria profissional.
-tb_f_residencia_multi_profissao.csv,bolsas_financiadas,inteiro,949,0,18,,,Bolsas financiadas à categoria no programa; as categorias sem bolsa não têm linha.
+tb_f_residencia.csv,ano,inteiro,1847,0,1,PK,,Ano da base (2026).
+tb_f_residencia.csv,id_ies,inteiro,1847,0,61,PK,tb_d_ifes.id_ies,"Código da IFES a que a instituição se vincula, chave de tb_d_ifes.csv."
+tb_f_residencia.csv,id_hospital,inteiro,1847,0,88,PK,tb_d_hospital_residencia.id_hospital,"CNPJ da instituição, chave de tb_d_hospital_residencia.csv."
+tb_f_residencia.csv,tipo_residencia,texto,1847,0,2,PK,,Médica ou Multiprofissional.
+tb_f_residencia.csv,programa,texto,1847,0,248,PK,,Nome do programa (especialidade ou área).
+tb_f_residencia.csv,duracao_anos,inteiro,1847,0,5,,,"Duração do programa, em anos."
+tb_f_residencia.csv,bolsas_r1_concedidas,inteiro,1847,382,24,,,"Bolsas do primeiro ano concedidas; só na residência médica, vazia na multiprofissional."
+tb_f_residencia.csv,bolsas_financiadas,inteiro,1847,0,36,,,Bolsas financiadas.
+tb_f_medicina_sem_hu.csv,ano,inteiro,45,0,1,PK,,Ano das matrículas (2026).
+tb_f_medicina_sem_hu.csv,id_ies,inteiro,45,0,40,PK,tb_d_ifes.id_ies,"Código da IFES, chave de tb_d_ifes.csv."
+tb_f_medicina_sem_hu.csv,id_municipio,inteiro,45,0,45,PK,tb_d_municipio.id_municipio,"Código IBGE do município de oferta, chave de tb_d_municipio.csv."
+tb_f_medicina_sem_hu.csv,matriculas_ano_1_2,inteiro,45,0,39,,,Matrículas do primeiro e do segundo ano do curso.
+tb_f_medicina_sem_hu.csv,matriculas_ano_3_4,inteiro,45,0,36,,,Matrículas do terceiro e do quarto ano.
+tb_f_medicina_sem_hu.csv,matriculas_ano_5_6,inteiro,45,0,35,,,Matrículas do quinto e do sexto ano (internato).
 tb_d_campus_novo_pac.csv,id_ies,inteiro,10,0,10,PK,tb_d_ifes.id_ies,"Código da IFES, chave de tb_d_ifes.csv."
 tb_d_campus_novo_pac.csv,id_municipio,inteiro,10,0,10,PK,tb_d_municipio.id_municipio,"Código IBGE do município do campus, chave de tb_d_municipio.csv."
 tb_d_campus_novo_pac.csv,credenciado_2025,inteiro,10,0,2,,,1 se o campus foi credenciado na CERES/MEC em 2025; 0 caso contrário.

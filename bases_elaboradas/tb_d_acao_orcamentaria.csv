@@ -1,0 +1,225 @@
+id_acao,descricao,ano_ini,ano_fim,tipo_acao,tema_acao
+0005,Sentenças Judiciais Transitadas em Julgado (Precatórios),2010,2023,Operação especial,Precatórios e obrigações judiciais
+0048,Apoio a Entidades de Ensino Superior Não Federais,2010,2010,Operação especial,Contribuições a entidades
+00G5,"Contribuição da União, de suas Autarquias e Fundações para o Custeio do Regime de Previdência dos Servidores Públicos Federais decorrente do Pagamento de Precatórios e Requisições de Pequeno Valor",2010,2017,Operação especial,Pessoal e encargos
+00H1,Pagamento de Pessoal Ativo da União,2012,2012,Operação especial,Pessoal e encargos
+00ID,"Contribuição ao Conselho Nacional das Instituições da Rede Federal de Educação Profissional, Científica e Tecnológica - CONIF",2012,2015,Operação especial,Contribuições a entidades
+00IE,Contribuição à Associação Nacional dos Dirigentes das Instituições Federais de Ensino Superior - ANDIFES,2012,2016,Operação especial,Contribuições a entidades
+00M0,Contribuição à Entidades Nacionais Representativas de Educação e Ensino,2013,2019,Operação especial,Contribuições a entidades
+00M1,Benefícios Assistenciais decorrentes do Auxílio-Funeral e Natalidade,2014,2019,Operação especial,Benefícios a servidores
+00OL,Contribuições e Anuidades a Organismos e Entidades Nacionais e Internacionais sem Exigência de Programação Específica,2015,2019,Operação especial,Contribuições a entidades
+00OQ,Contribuições a Organismos Internacionais sem Exigência de Programação Específica,2017,2026,Operação especial,Contribuições a entidades
+00PW,Contribuições Regulares a Entidades ou Organismos Nacionais sem Exigência de Programação Específica,2017,2027,Operação especial,Contribuições a entidades
+00S6,"Benefício Especial - Lei nº 12.618, de 2012",2021,2027,Operação especial,Pessoal e encargos
+00UU,Contribuições Regulares a Organismos Internacionais de Direito Privado sem Exigência de Programação Específica,2024,2027,Operação especial,Contribuições a entidades
+0181,Aposentadorias e Pensões Civis da União,2010,2027,Operação especial,Pessoal e encargos
+0321,Contribuição à Associação das Universidades de Língua Portuguesa - AULP (MEC),2011,2014,Operação especial,Contribuições a entidades
+0328,Contribuição à Associação de Universidades Grupo Montevidéu - AUGM (MEC),2011,2014,Operação especial,Contribuições a entidades
+0486,Cumprimento de Sentença Judicial Transitada em Julgado (Precatórios) oriunda da Justiça Comum Estadual,2011,2011,Operação especial,Precatórios e obrigações judiciais
+0536,Benefícios de Legislação Especial,2013,2027,Operação especial,Benefícios a servidores
+0625,Sentenças Judiciais Transitadas em Julgado de Pequeno Valor,2020,2020,Operação especial,Precatórios e obrigações judiciais
+0716,Cumprimento de Débitos Judiciais Periódicos Vincendos,2010,2013,Operação especial,Precatórios e obrigações judiciais
+09HB,"Contribuição da União, de suas Autarquias e Fundações para o Custeio do Regime de Previdência dos Servidores Públicos Federais",2010,2027,Operação especial,Pessoal e encargos
+0Z00,Reserva de Contingência - Financeira,2016,2021,Operação especial,Outras
+0Z01,Reserva de Contingência Fiscal - Primária,2020,2020,Operação especial,Outras
+10FM,Expansão do Ensino Superior - Campus de Planaltina,2010,2016,Projeto,Funcionamento de universidades em implantação e expansão
+10FO,Expansão do Ensino Superior - Campus de Bragança,2010,2019,Projeto,Funcionamento de universidades em implantação e expansão
+10FP,Expansão do Ensino Superior - Campus do Gama,2010,2015,Projeto,Funcionamento de universidades em implantação e expansão
+10FQ,Expansão do Ensino Superior - Campus de Ceilândia,2010,2016,Projeto,Funcionamento de universidades em implantação e expansão
+10FR,Expansão do Ensino Superior - Campus de Chapadão do Sul,2010,2011,Projeto,Funcionamento de universidades em implantação e expansão
+10FS,Expansão do Ensino Superior - Campus de Nova Andradina,2010,2012,Projeto,Funcionamento de universidades em implantação e expansão
+10FT,Expansão do Ensino Superior - Campus de Pombal,2010,2014,Projeto,Funcionamento de universidades em implantação e expansão
+10FV,Expansão do Ensino Superior - Campus de Quixadá,2010,2014,Projeto,Funcionamento de universidades em implantação e expansão
+10FW,Expansão do Ensino Superior - Campus de Sobral,2010,2016,Projeto,Funcionamento de universidades em implantação e expansão
+10FX,Expansão do Ensino Superior - Campus do Pontal em Ituiutaba,2010,2013,Projeto,Funcionamento de universidades em implantação e expansão
+10FY,Expansão do Ensino Superior - Campus de Itacoatiara,2010,2016,Projeto,Funcionamento de universidades em implantação e expansão
+10FZ,Expansão do Ensino Superior - Campus de Parintins,2010,2016,Projeto,Funcionamento de universidades em implantação e expansão
+10G0,Expansão do Ensino Superior - Campus de Paraopeba,2010,2016,Projeto,Funcionamento de universidades em implantação e expansão
+10G1,Expansão do Ensino Superior - Campus de Rio Paranaíba,2010,2017,Projeto,Funcionamento de universidades em implantação e expansão
+10G2,Expansão do Ensino Superior - Campus do Litoral Norte em Mamanguape,2010,2019,Projeto,Funcionamento de universidades em implantação e expansão
+10GZ,Expansão do Ensino Superior - Campus de Divinópolis,2010,2016,Projeto,Funcionamento de universidades em implantação e expansão
+10H0,Expansão do Ensino Superior - Campus de Itabira,2010,2012,Projeto,Funcionamento de universidades em implantação e expansão
+10H3,Expansão do Ensino Superior - Campus de São Bernardo do Campo,2010,2014,Projeto,Funcionamento de universidades em implantação e expansão
+10H4,Expansão do Ensino Superior - Campus de São José dos Campos,2010,2015,Projeto,Funcionamento de universidades em implantação e expansão
+10TM,Implantação da Universidade Federal do Recôncavo da Bahia,2010,2017,Projeto,Funcionamento de universidades em implantação e expansão
+10U0,Expansão do Ensino Superior - Campus de Rio das Ostras,2010,2013,Projeto,Funcionamento de universidades em implantação e expansão
+10U1,Expansão do Ensino Superior - Campus de Nova Friburgo,2010,2013,Projeto,Funcionamento de universidades em implantação e expansão
+10US,Expansão do Ensino Superior - Campus de Três Rios,2010,2018,Projeto,Funcionamento de universidades em implantação e expansão
+119N,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Vale do São Francisco (UNIVASF),2010,2013,Projeto,Obras do REUNI
+119O,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Lavras (UFLA),2010,2016,Projeto,Obras do REUNI
+119Q,REUNI - Readequação da Infra-Estrutura da Universidade Federal Rural do Semi-Árido (UFERSA),2010,2015,Projeto,Obras do REUNI
+119R,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Alagoas (UFAL),2010,2016,Projeto,Obras do REUNI
+119S,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Rondônia (UNIR),2010,2014,Projeto,Obras do REUNI
+119T,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2010,2019,Projeto,Obras do REUNI
+119U,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Amazonas (UFAM),2010,2016,Projeto,Obras do REUNI
+119V,REUNI - Readequação da Infra-Estrutura da Universidade Federal da Bahia (UFBA),2010,2019,Projeto,Obras do REUNI
+119W,REUNI - Readequação da Infra-Estrutura da Universidade de Brasília (UnB),2010,2016,Projeto,Obras do REUNI
+119X,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Maranhão (UFMA),2010,2019,Projeto,Obras do REUNI
+119Y,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Rio Grande (FURG),2010,2016,Projeto,Obras do REUNI
+119Z,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Uberlândia (UFU),2010,2016,Projeto,Obras do REUNI
+11AG,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Acre (UFAC),2010,2014,Projeto,Obras do REUNI
+11B0,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Mato Grosso (UFMT),2010,2018,Projeto,Obras do REUNI
+11B5,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Ouro Preto (UFOP),2010,2014,Projeto,Obras do REUNI
+11B9,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Pelotas (UFPel),2010,2018,Projeto,Obras do REUNI
+11BA,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Piaui (UFPI),2010,2019,Projeto,Obras do REUNI
+11C1,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Sergipe (UFS),2010,2015,Projeto,Obras do REUNI
+11D0,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Viçosa (UFV),2010,2015,Projeto,Obras do REUNI
+11DH,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Mato Grosso do Sul (UFMS),2010,2015,Projeto,Obras do REUNI
+11DK,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Ciências da Saúde de Porto Alegre (UFCSPA),2010,2015,Projeto,Obras do REUNI
+11DO,REUNI - Readequação da Infra-Estrutura da Universidade Federal de São João Del Rei (UFSJ),2010,2016,Projeto,Obras do REUNI
+11DQ,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Amapá (UNIFAP),2010,2013,Projeto,Obras do REUNI
+11E0,REUNI - Readequação da Infra-Estrutura da Universidade Federal da Grande Dourados (UFGD),2010,2019,Projeto,Obras do REUNI
+11EC,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Recôncavo da Bahia (UFRB),2010,2019,Projeto,Obras do REUNI
+11EM,Expansão do Ensino Superior - Campus de Angicos,2010,2015,Projeto,Funcionamento de universidades em implantação e expansão
+11ER,Expansão do Ensino Superior - Campus de Sete Lagoas,2010,2016,Projeto,Funcionamento de universidades em implantação e expansão
+11EU,Expansão do Ensino Superior - Campus de Sumé,2010,2014,Projeto,Funcionamento de universidades em implantação e expansão
+11F0,Expansão do Ensino Superior - Campus de Varginha,2010,2013,Projeto,Funcionamento de universidades em implantação e expansão
+11G0,Implantação da Universidade Federal do Oeste do Pará - UFOPA,2010,2019,Projeto,Funcionamento de universidades em implantação e expansão
+11G1,Implantação da Universidade Federal da Integração Latino-Americana - UNILA,2010,2020,Projeto,Funcionamento de universidades em implantação e expansão
+11G4,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Ceará (UFC),2010,2019,Projeto,Obras do REUNI
+11GA,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Espírito Santo (UFES),2010,2014,Projeto,Obras do REUNI
+11GD,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Goiás (UFG),2010,2019,Projeto,Obras do REUNI
+11GI,REUNI - Readequação da Infra-Estrutura da Universidade Federal Fluminense (UFF),2010,2019,Projeto,Obras do REUNI
+11GN,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Juiz de Fora (UFJF),2010,2015,Projeto,Obras do REUNI
+11H0,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Minas Gerais (UFMG),2010,2013,Projeto,Obras do REUNI
+11H4,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Pará (UFPA),2010,2019,Projeto,Obras do REUNI
+11HK,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Paraná (UFPR),2010,2019,Projeto,Obras do REUNI
+11I0,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Pernambuco (UFPE),2010,2015,Projeto,Obras do REUNI
+11I9,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Rio Grande do Norte (UFRN),2010,2016,Projeto,Obras do REUNI
+11II,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Rio Grande do Sul (UFRGS),2010,2015,Projeto,Obras do REUNI
+11J0,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Rio de Janeiro (UFRJ),2010,2015,Projeto,Obras do REUNI
+11JK,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Santa Catarina (UFSC),2010,2018,Projeto,Obras do REUNI
+11K0,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Santa Maria (UFSM),2010,2016,Projeto,Obras do REUNI
+11L0,REUNI - Readequação da Infra-Estrutura da Universidade Federal Rural de Pernambuco (UFRPE),2010,2015,Projeto,Obras do REUNI
+11L6,REUNI - Readequação da Infra-Estrutura da Universidade Federal Rural do Rio de Janeiro (UFRRJ),2010,2019,Projeto,Obras do REUNI
+11M0,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Roraima (UFRR),2010,2015,Projeto,Obras do REUNI
+11M6,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Tocantins (UFT),2010,2018,Projeto,Obras do REUNI
+11MW,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Campina Grande (UFCG),2010,2019,Projeto,Obras do REUNI
+11N0,REUNI - Readequação da Infra-Estrutura da Universidade Federal Rural da Amazônia (UFRA),2010,2018,Projeto,Obras do REUNI
+11N2,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Triângulo Mineiro (UFTM),2010,2013,Projeto,Obras do REUNI
+11N9,REUNI - Readequação da Infra-Estrutura da Universidade Federal do Vale do Jequitinhonha e Mucuri (UFVJM),2011,2019,Projeto,Obras do REUNI
+11O0,REUNI - Readequação da Infra-Estrutura da Universidade Tecnológica Federal do Paraná (UTFPR),2010,2015,Projeto,Obras do REUNI
+11O2,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Alfenas (UNIFAL),2010,2012,Projeto,Obras do REUNI
+11OT,REUNI - Readequação da Infra-Estrutura da Universidade Federal de Itajubá (UNIFEI),2010,2014,Projeto,Obras do REUNI
+11OY,REUNI - Readequação da Infra-Estrutura da Universidade Federal de São Paulo (UNIFESP),2010,2015,Projeto,Obras do REUNI
+125B,Implantação da Universidade Federal da Integração Luso Afro Brasileira - UNILAB,2010,2019,Projeto,Funcionamento de universidades em implantação e expansão
+125C,Implantação da Universidade Federal da Fronteira Sul - UFFS,2010,2019,Projeto,Funcionamento de universidades em implantação e expansão
+125D,"Construção de laboratório para as áreas de Quimíca, Engenharia Química e engenharia de Petróleo.",2010,2011,Projeto,Obras e infraestrutura
+12EL,Implantação da Universidade Federal do ABC,2010,2019,Projeto,Funcionamento de universidades em implantação e expansão
+12EM,Implantação da Universidade Federal da Grande Dourados,2010,2017,Projeto,Funcionamento de universidades em implantação e expansão
+12Q4,Construção do Prédio da Reitoria da Universidade Federal de Juiz de Fora - UFJF,2011,2019,Projeto,Obras e infraestrutura
+12Q5,Implantação do Parque Científico e Tecnológico da Universidade Federal de Juiz de Fora - UFJF,2011,2019,Projeto,Obras e infraestrutura
+12Q6,Expansão do Ensino Superior - Campus de Governador Valadares,2011,2014,Projeto,Funcionamento de universidades em implantação e expansão
+14XN,Implantação da Universidade Federal do Oeste da Bahia - UFOB,2014,2021,Projeto,Funcionamento de universidades em implantação e expansão
+14XO,Implantação da Universidade Federal do Sul e Sudeste do Pará - UNIFESSPA,2014,2022,Projeto,Funcionamento de universidades em implantação e expansão
+14XP,Implantação da Universidade Federal do Cariri - UFCA,2014,2022,Projeto,Funcionamento de universidades em implantação e expansão
+14XQ,Implantação da Universidade Federal do Sul da Bahia - UFESBA,2014,2021,Projeto,Funcionamento de universidades em implantação e expansão
+154O,Implantação do Campus de Governador Valadares,2015,2021,Projeto,Funcionamento de universidades em implantação e expansão
+154Q,Construção de Edifício na Universidade Federal do Rio de Janeiro,2015,2015,Projeto,Obras e infraestrutura
+154R,Construção de Edifícios no Campus de São Bernardo do Campo da Universidade Federal do ABC,2015,2019,Projeto,Obras e infraestrutura
+154S,Construção de Edifícios no Campus de Santo André da Universidade Federal do ABC,2015,2019,Projeto,Obras e infraestrutura
+156W,Implantação do Hospital Universitário da Universidade Federal de Roraima,2015,2016,Projeto,Hospitais universitários
+156X,Implantação do Hospital Universitário da Universidade Federal do Tocantins,2015,2019,Projeto,Hospitais universitários
+156Y,Implantação do Hospital Universitário Júlio Bandeira da Universidade Federal de Campina Grande,2015,2017,Projeto,Hospitais universitários
+156Z,Implantação do Hospital Universitário da Universidade Federal de Rondônia,2015,2016,Projeto,Hospitais universitários
+157A,Implantação do Hospital Universitário da Universidade Federal do Acre,2015,2019,Projeto,Hospitais universitários
+157B,Implantação do Hospital Universitário da Universidade Federal do Amapá,2015,2019,Projeto,Hospitais universitários
+15F0,Implantação do Hospital Universitário da Universidade Federal de Lavras,2016,2018,Projeto,Hospitais universitários
+15R3,"Apoio à Implementação, Consolidação, Reestruturação, Expansão e Modernização das Instituições Federais de Ensino Superior",2023,2027,Projeto,Reestruturação e modernização
+1H10,Expansão da Rede Federal de Educação Profissional e Tecnológica,2010,2013,Projeto,Educação básica e educação técnica e tecnológica
+1H54,Expansão do Ensino Superior - Campus da Floresta em Cruzeiro do Sul,2010,2012,Projeto,Funcionamento de universidades em implantação e expansão
+1H55,Expansão do Ensino Superior - Campus de Arapiraca,2010,2016,Projeto,Funcionamento de universidades em implantação e expansão
+1H56,Expansão do Ensino Superior - Campus de Benjamin Constant,2010,2014,Projeto,Funcionamento de universidades em implantação e expansão
+1H57,Expansão do Ensino Superior - Campus de Coari,2010,2016,Projeto,Funcionamento de universidades em implantação e expansão
+1H58,Expansão do Ensino Superior - Campus de Humaitá,2010,2016,Projeto,Funcionamento de universidades em implantação e expansão
+1H59,Expansão do Ensino Superior - Campus de Barreiras,2010,2016,Projeto,Funcionamento de universidades em implantação e expansão
+1H60,Expansão do Ensino Superior - Campus de Vitória da Conquista,2010,2016,Projeto,Funcionamento de universidades em implantação e expansão
+1H61,Expansão do Ensino Superior - Campus do Cariri,2010,2013,Projeto,Funcionamento de universidades em implantação e expansão
+1H62,Expansão do Ensino Superior - Campus de Volta Redonda,2010,2013,Projeto,Funcionamento de universidades em implantação e expansão
+1H63,Expansão do Ensino Superior - Campus de Catalão,2010,2018,Projeto,Funcionamento de universidades em implantação e expansão
+1H64,Expansão do Ensino Superior - Campus de Jataí,2010,2018,Projeto,Funcionamento de universidades em implantação e expansão
+1H65,Expansão do Ensino Superior - Campus de Chapadinha,2010,2012,Projeto,Funcionamento de universidades em implantação e expansão
+1H66,Expansão do Ensino Superior - Campus de Imperatriz,2010,2012,Projeto,Funcionamento de universidades em implantação e expansão
+1H67,Expansão do Ensino Superior - Campus do Médio Araguaia,2010,2015,Projeto,Funcionamento de universidades em implantação e expansão
+1H68,Expansão do Ensino Superior - Campus de Rondonópolis,2010,2015,Projeto,Funcionamento de universidades em implantação e expansão
+1H69,Expansão do Ensino Superior - Campus de Sinop,2010,2016,Projeto,Funcionamento de universidades em implantação e expansão
+1H70,Expansão do Ensino Superior - Campus de Cuité,2010,2012,Projeto,Funcionamento de universidades em implantação e expansão
+1H71,Expansão do Ensino Superior - Campus do Agreste,2010,2014,Projeto,Funcionamento de universidades em implantação e expansão
+1H72,Expansão do Ensino Superior - Campus de Vitória de Santo Antão,2010,2016,Projeto,Funcionamento de universidades em implantação e expansão
+1H73,Expansão do Ensino Superior - Campus de Bom Jesus,2010,2017,Projeto,Funcionamento de universidades em implantação e expansão
+1H74,Expansão do Ensino Superior - Campus de Parnaíba,2010,2019,Projeto,Funcionamento de universidades em implantação e expansão
+1H75,Expansão do Ensino Superior - Campus de Picos,2010,2019,Projeto,Funcionamento de universidades em implantação e expansão
+1H76,Expansão do Ensino Superior - Campus do Litoral,2010,2013,Projeto,Funcionamento de universidades em implantação e expansão
+1H77,Expansão do Ensino Superior - Campus de Garanhuns,2010,2012,Projeto,Funcionamento de universidades em implantação e expansão
+1H78,Expansão do Ensino Superior - Campus de Serra Talhada,2010,2016,Projeto,Funcionamento de universidades em implantação e expansão
+1H79,Expansão do Ensino Superior - Campus de Nova Iguaçu,2010,2019,Projeto,Funcionamento de universidades em implantação e expansão
+1H80,Expansão do Ensino Superior - Campus de Sorocaba,2010,2013,Projeto,Funcionamento de universidades em implantação e expansão
+1H81,Expansão do Ensino Superior - Campus de Itabaiana,2010,2012,Projeto,Funcionamento de universidades em implantação e expansão
+1H84,Expansão do Ensino Superior - Campus de Diadema,2010,2013,Projeto,Funcionamento de universidades em implantação e expansão
+1H85,Expansão do Ensino Superior - Campus de Guarulhos,2010,2013,Projeto,Funcionamento de universidades em implantação e expansão
+1H86,Expansão do Ensino Superior - Campus de Santos,2010,2013,Projeto,Funcionamento de universidades em implantação e expansão
+1H91,Expansão do Ensino Superior - Campus de São Mateus,2010,2011,Projeto,Funcionamento de universidades em implantação e expansão
+1H92,Expansão do Ensino Superior - Campus de Alegre,2010,2014,Projeto,Funcionamento de universidades em implantação e expansão
+1H93,Expansão do Ensino Superior - Campus de Marabá,2010,2015,Projeto,Funcionamento de universidades em implantação e expansão
+1H94,Expansão do Ensino Superior - Campus de Castanhal,2010,2015,Projeto,Funcionamento de universidades em implantação e expansão
+2004,"Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes",2010,2027,Atividade,Benefícios a servidores
+2010,"Assistência Pré-Escolar aos Dependentes dos Servidores Civis, Empregados e Militares",2010,2019,Atividade,Benefícios a servidores
+2011,"Auxílio-Transporte aos Servidores Civis, Empregados e Militares",2010,2019,Atividade,Benefícios a servidores
+2012,"Auxílio-Alimentação aos Servidores Civis, Empregados e Militares",2010,2019,Atividade,Benefícios a servidores
+20CE,"Participação dos Servidores, Empregados e Militares na Assistência Médica e Odontológica",2011,2013,Atividade,Benefícios a servidores
+20CW,Assistência Médica aos Servidores e Empregados - Exames Periódicos,2010,2017,Atividade,Benefícios a servidores
+20GK,"Fomento às Ações de Graduação, Pós-Graduação, Ensino, Pesquisa e Extensão",2012,2027,Atividade,Ações acadêmicas
+20RG,"Reestruturação e Modernização das Instituições da Rede Federal de Educação Profissional, Científica e Tecnológica",2012,2027,Atividade,Educação básica e educação técnica e tecnológica
+20RI,Funcionamento das Instituições Federais de Educação Básica,2012,2027,Atividade,Educação básica e educação técnica e tecnológica
+20RJ,Apoio à Capacitação e Formação Inicial e Continuada para a Educação Básica,2012,2019,Atividade,Ações acadêmicas
+20RK,Funcionamento de Instituições Federais de Ensino Superior,2012,2027,Atividade,Funcionamento e manutenção
+20RL,"Funcionamento das Instituições da Rede Federal de Educação Profissional, Científica e Tecnológica",2012,2027,Atividade,Educação básica e educação técnica e tecnológica
+20RX,Reestruturação e Modernização de Instituições Hospitalares Federais,2013,2018,Atividade,Hospitais universitários
+20TP,Ativos Civis da União,2012,2027,Atividade,Pessoal e encargos
+212B,"Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes",2014,2027,Atividade,Benefícios a servidores
+212H,"Manutenção de Contrato de Gestão com Organizações Sociais (Lei nº 9.637, de 15 de maio de 1998)",2016,2022,Atividade,Contribuições a entidades
+216H,Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos,2016,2027,Atividade,Benefícios a servidores
+21B3,"Fomento às Ações de Ensino, Pesquisa, Extensão, Inovação e Sustentabilidade na Educação Profissional e Tecnológica",2021,2027,Atividade,Educação básica e educação técnica e tecnológica
+21C0,Enfrentamento da Emergência de Saúde Pública de Importância Internacional Decorrente do Coronavirus,2020,2021,Atividade,Outras
+21D7,Apoio à Educação a Distância,2024,2027,Atividade,Ações acadêmicas
+21GK,"Funcionamento, Manutenção e Conservação do Museu Nacional",2024,2027,Atividade,Museu Nacional
+21GS,Internacionalização da Educação Superior,2024,2027,Atividade,Ações acadêmicas
+21IH,Assistência para Atendimento a Pessoas com Deficiência,2026,2027,Atividade,Assistência estudantil
+21IV,"Apoio à Alimentação do Estudante da Rede Federal de Educação Profissional, Científica e Tecnológica –RFEPCT",2026,2027,Atividade,Educação básica e educação técnica e tecnológica
+2319,Prestação de Serviços à Comunidade,2011,2013,Atividade,Ações acadêmicas
+2522,"Produção de Fármacos, Medicamentos e Fitoterápicos",2010,2017,Atividade,Outras
+2991,Funcionamento do Ensino Médio na Rede Federal,2010,2019,Atividade,Educação básica e educação técnica e tecnológica
+2992,Funcionamento da Educação Profissional,2010,2019,Atividade,Educação básica e educação técnica e tecnológica
+2994,"Assistência aos Estudantes da Rede Federal de Educação Profissional, Científica e Tecnológica",2010,2027,Atividade,Educação básica e educação técnica e tecnológica
+2E13,Reforma e Modernização de Infra-estrutura Física das Instituições Federais de Educação Tecnológica,2010,2013,Atividade,Educação básica e educação técnica e tecnológica
+2E14,Reforma e Modernização de Infra-estrutura Física das Instituições Federais de Ensino Superior,2010,2019,Atividade,Reestruturação e modernização
+2E20,Veículos e Transporte Escolar para as Instituições Federais de Ensino Superior,2010,2013,Atividade,Educação básica e educação técnica e tecnológica
+4001,Funcionamento do Ensino Fundamental na Rede Federal,2010,2019,Atividade,Educação básica e educação técnica e tecnológica
+4002,Assistência ao Estudante de Ensino Superior,2010,2027,Atividade,Assistência estudantil
+4004,Serviços à Comunidade por meio da Extensão Universitária,2010,2019,Atividade,Ações acadêmicas
+4006,Funcionamento de Cursos de Pós-Graduação,2010,2019,Atividade,Funcionamento e manutenção
+4008,Acervo Bibliográfico Destinado às Instituições Federais de Ensino Superior e Hospitais de Ensino,2010,2019,Atividade,Ações acadêmicas
+4009,Funcionamento de Cursos de Graduação,2010,2019,Atividade,Funcionamento e manutenção
+4086,Funcionamento dos Hospitais de Ensino,2010,2015,Atividade,Hospitais universitários
+4572,Capacitação de Servidores Públicos Federais em Processo de Qualificação e Requalificação,2010,2027,Atividade,Pessoal e encargos
+4641,Publicidade de Utilidade Pública,2016,2027,Atividade,Outras
+6301,Acervo Bibliográfico para as Instituições da Rede Federal de Educação Profissional,2010,2012,Atividade,Educação básica e educação técnica e tecnológica
+6328,Universidade Aberta e a Distância,2010,2019,Atividade,Ações acadêmicas
+6333,Apoio à Capacitação e Formação Inicial e Continuada de Professores e Profissionais da Educação Básica,2010,2015,Atividade,Ações acadêmicas
+6358,Capacitação de Recursos Humanos da Educação Profissional,2012,2015,Atividade,Educação básica e educação técnica e tecnológica
+6368,Instrumental para Ensino e Pesquisa Destinado a Instituições Federais de Ensino Superior e Hospitais de Ensino,2010,2019,Atividade,Ações acadêmicas
+6380,Fomento ao Desenvolvimento da Educação Profissional e Tecnológica,2014,2016,Atividade,Educação básica e educação técnica e tecnológica
+7F37,Expansão do Ensino Superior - Campus de Frederico Westphalen,2010,2012,Projeto,Funcionamento de universidades em implantação e expansão
+7F38,Expansão do Ensino Superior - Campus de Palmeira das Missões,2010,2016,Projeto,Funcionamento de universidades em implantação e expansão
+7J02,Expansão do Ensino Superior - Campus de  Lagarto - Sergipe,2011,2012,Projeto,Funcionamento de universidades em implantação e expansão
+7K81,Expansão do Ensino Superior - Campus de Mazagão,2010,2012,Projeto,Funcionamento de universidades em implantação e expansão
+7L83,Ampliação da Infra-Estrutura Física de Instituições Federais de Ensino Superior,2010,2015,Projeto,Obras e infraestrutura
+7L90,Ampliação da Infra-Estrutura Física de Instituições Federais de Educação Profissional,2010,2010,Projeto,Educação básica e educação técnica e tecnológica
+7U08,Implantação do Hospital Universitário da Universidade Federal de Roraima,2013,2013,Projeto,Hospitais universitários
+7X74,Implantação do Campus de Jandaia,2017,2017,Projeto,Funcionamento de universidades em implantação e expansão
+7XE1,Reconstrução e Modernização do Museu Nacional,2019,2027,Projeto,Museu Nacional
+7XE2,Implantação do Hospital da Mulher,2019,2019,Projeto,Hospitais universitários
+7XE3,Construção do Hospital Universitário do Sertão (HUS),2019,2021,Projeto,Hospitais universitários
+8282,Reestruturação e Modernização das Instituições Federais de Ensino Superior,2010,2027,Atividade,Reestruturação e modernização
+8429,Formação Inicial e Continuada a Distância,2010,2019,Atividade,Ações acadêmicas
+8667,Pesquisa Universitária e Difusão de seus Resultados,2010,2019,Atividade,Ações acadêmicas
