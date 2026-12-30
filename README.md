@@ -116,9 +116,9 @@ As notas estão na ordem de leitura do `guia_notas.pdf`. Versão de 29 de dezemb
 
 Diretoria de Modelos de Financiamento da Rede de IFES (DMF/SESu/MEC), com a Coordenação-Geral de Planejamento e Orçamento das Instituições Federais de Educação Superior (CGPO), coordenada por Aline Pereira Leal, e a Coordenação-Geral de Estudos e Estratégias de Financiamento (CGEEF), coordenada por Wescley de Freitas Barbosa.
 
-## Valores de 2027
+## Dados de 2026 e de 2027
 
-Os valores de 2027 em `tb_f_ploa_matriz_ies.csv` são os do PLOA enviado ao Congresso Nacional e podem mudar na tramitação.
+Os valores de 2027 em `tb_f_ploa_matriz_ies.csv` e em `tb_f_orcamento_ifes_ano.csv` são os do PLOA enviado ao Congresso Nacional e podem mudar na tramitação. Os de 2026 em `tb_f_orcamento_ifes_ano.csv` e em `tb_f_rap_ifes_ano.csv` ainda podem mudar, porque o exercício não estava encerrado na data da extração.
 
 ## Licença e citação
 
