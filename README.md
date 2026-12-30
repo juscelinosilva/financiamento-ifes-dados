@@ -85,7 +85,7 @@ A origem de cada base e as regras de construção estão na nota `nt_bases_dados
 
 ## Notas técnicas
 
-As notas estão na ordem de leitura do `guia_notas.pdf`. Versão de 29 de dezembro de 2026.
+As notas estão na ordem de leitura do `guia_notas.pdf`. Versão de 29 de dezembro de 2026, exceto a `nt_pesos_curso`, de 30 de dezembro de 2026.
 
 | Nº | Arquivo (`notas/`) | Título |
 |---|---|---|
